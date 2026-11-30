@@ -2860,6 +2860,16 @@
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
+    "name": "LEGO Batman 2",
+    "category": "Microsoft Xbox 360",
+    "version": "derzhivkurse/ lego-batman2-nx",
+    "last_updated": "",
+    "status": "",
+    "project_url": "https://github.com/derzhivkurse/lego-batman2-nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
     "name": "Lost Odyssey",
     "category": "Microsoft Xbox 360",
     "version": "1.2.0",
@@ -2890,7 +2900,7 @@
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
-    "name": "Metal Gear Rising: Revengeance",
+    "name": "Metal Gear Rising: Revengeance (tuacapoo)",
     "category": "Microsoft Xbox 360",
     "version": "0.2.2",
     "last_updated": "23/10/2026",
@@ -2946,16 +2956,6 @@
     "last_updated": "08/11/2026",
     "status": "",
     "project_url": "https://github.com/malinkin-s/naruto-rise-of-a-ninja-nx",
-    "discussion_url": "",
-    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
-  },
-  {
-    "name": "Need for Speed: Carbon (Kaays)",
-    "category": "Microsoft Xbox 360",
-    "version": "0.7.0",
-    "last_updated": "14/11/2026",
-    "status": "",
-    "project_url": "https://github.com/Kaays/nfscarbon-nx",
     "discussion_url": "",
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
@@ -3380,12 +3380,32 @@
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
+    "name": "🟢 Metal Gear Rising: Revengeance (Spawnn-7)",
+    "category": "Microsoft Xbox 360",
+    "version": "0.4",
+    "last_updated": "27/11/2026",
+    "status": "",
+    "project_url": "https://github.com/Spawnn-7/Mgrr-nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
     "name": "🟢 Midnight Club Los Angeles",
     "category": "Microsoft Xbox 360",
     "version": "0.3.0-c230",
     "last_updated": "19/11/2026",
     "status": "",
     "project_url": "https://github.com/Wivi2013/mcla-nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "🟢 Need for Speed: Carbon (Kaays)",
+    "category": "Microsoft Xbox 360",
+    "version": "1.0.0",
+    "last_updated": "27/11/2026",
+    "status": "🟩",
+    "project_url": "https://github.com/Kaays/nfscarbon-nx",
     "discussion_url": "",
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
@@ -3456,6 +3476,16 @@
     "last_updated": "22/11/2026",
     "status": "",
     "project_url": "https://github.com/FurryLilManChild/S4ep2-XBLA-nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "🟢 The Bourne Conspiracy",
+    "category": "Microsoft Xbox 360",
+    "version": "0.1.0 beta",
+    "last_updated": "28/11/2026",
+    "status": "",
+    "project_url": "https://github.com/zhtipu/Bourne-NX",
     "discussion_url": "",
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
@@ -3840,10 +3870,20 @@
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
+    "name": "🟢 Pokemon Pinball",
+    "category": "Nintendo Gameboy",
+    "version": "0.2.0",
+    "last_updated": "24/11/2026",
+    "status": "",
+    "project_url": "https://github.com/Niecks90/pinball-nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
     "name": "Mario Kart: Super Circuit",
     "category": "Nintendo Gameboy Advance",
-    "version": "0.2.1",
-    "last_updated": "14/11/2026",
+    "version": "0.3.0",
+    "last_updated": "25/11/2026",
     "status": "",
     "project_url": "https://github.com/Niecks90/mksc-nx",
     "discussion_url": "",
@@ -3916,6 +3956,16 @@
     "last_updated": "21/11/2026",
     "status": "",
     "project_url": "https://github.com/FurryLilManChild/SonAdvance-nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "🟢 Wario Land 4",
+    "category": "Nintendo Gameboy Advance",
+    "version": "0.1.1",
+    "last_updated": "25/11/2026",
+    "status": "",
+    "project_url": "https://github.com/Niecks90/warioland4-nx",
     "discussion_url": "",
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
@@ -4157,6 +4207,16 @@
     "status": "",
     "project_url": "https://github.com/centollOS/SwitchWakerHD",
     "discussion_url": "https://gbatemp.net/threads/zelda-the-wind-waker-switch-port.685126/",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "🟢 Splinter Cell: Blacklist",
+    "category": "Nintendo Wii U",
+    "version": "0.5.0",
+    "last_updated": "30/11/2026",
+    "status": "",
+    "project_url": "https://github.com/itouchdennis/scbl-nx",
+    "discussion_url": "",
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
