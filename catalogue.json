@@ -23,7 +23,7 @@
           "filename": "tasm2_nx.nro",
           "download_url": "https://github.com/boraeskicioglu/tasm2_nx/releases/download/1.0.0/tasm2_nx.nro",
           "size": 4150070,
-          "downloads": 461,
+          "downloads": 465,
           "type": ".nro"
         }
       ]
@@ -48,7 +48,7 @@
           "filename": "abforever_nx.zip",
           "download_url": "https://github.com/aks796/abforever_nx/releases/download/1.0.0/abforever_nx.zip",
           "size": 3075354,
-          "downloads": 134,
+          "downloads": 135,
           "type": ".zip"
         }
       ]
@@ -73,7 +73,7 @@
           "filename": "abspace_nx.zip",
           "download_url": "https://github.com/aks796/abspace_nx/releases/download/1.0.2/abspace_nx.zip",
           "size": 4479636,
-          "downloads": 224,
+          "downloads": 225,
           "type": ".zip"
         }
       ]
@@ -98,7 +98,82 @@
           "filename": "abstarwars2_nx.nro",
           "download_url": "https://github.com/markaurel13/abstarwars2_nx/releases/download/1.0.2/abstarwars2_nx.nro",
           "size": 4208681,
-          "downloads": 181,
+          "downloads": 183,
+          "type": ".nro"
+        }
+      ]
+    },
+    {
+      "name": "Asphalt 5 HD",
+      "category": "Android 32bit",
+      "version": "0.3.0",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/7UNC46/a5_nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": {
+        "version": "0.3.0",
+        "name": "first release 0.3.0",
+        "url": "https://github.com/7UNC46/a5_nx/releases/tag/0.3.0",
+        "published_at": "2026-11-21T22:09:53Z"
+      },
+      "release_assets": [
+        {
+          "filename": "a5_nx.nro",
+          "download_url": "https://github.com/7UNC46/a5_nx/releases/download/0.3.0/a5_nx.nro",
+          "size": 4078053,
+          "downloads": 16,
+          "type": ".nro"
+        }
+      ]
+    },
+    {
+      "name": "Asphalt 6: Adrenaline",
+      "category": "Android 32bit",
+      "version": "0.8.0",
+      "last_updated": "18/11/2026",
+      "status": "",
+      "project_url": "https://github.com/7UNC46/a6_nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": {
+        "version": "0.8.0",
+        "name": "Bugs fixed, audio player, controls (v0.8.0)",
+        "url": "https://github.com/7UNC46/a6_nx/releases/tag/0.8.0",
+        "published_at": "2026-11-18T17:49:00Z"
+      },
+      "release_assets": [
+        {
+          "filename": "a6_nx.nro",
+          "download_url": "https://github.com/7UNC46/a6_nx/releases/download/0.8.0/a6_nx.nro",
+          "size": 4082547,
+          "downloads": 31,
+          "type": ".nro"
+        }
+      ]
+    },
+    {
+      "name": "Asphalt 7: Heat",
+      "category": "Android 32bit",
+      "version": "0.2.0",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/7UNC46/a7_nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": {
+        "version": "0.2.0",
+        "name": "first release 0.2.0",
+        "url": "https://github.com/7UNC46/a7_nx/releases/tag/0.2.0",
+        "published_at": "2026-11-21T22:40:46Z"
+      },
+      "release_assets": [
+        {
+          "filename": "a7_nx.nro",
+          "download_url": "https://github.com/7UNC46/a7_nx/releases/download/0.2.0/a7_nx.nro",
+          "size": 4057226,
+          "downloads": 15,
           "type": ".nro"
         }
       ]
@@ -148,14 +223,14 @@
           "filename": "assassinscreed_nx.nro",
           "download_url": "https://github.com/iqbalriz/assassinscreed_nx/releases/download/0.1.1/assassinscreed_nx.nro",
           "size": 5029324,
-          "downloads": 49,
+          "downloads": 52,
           "type": ".nro"
         },
         {
           "filename": "assassinscreed_nx_0.1.1.zip",
           "download_url": "https://github.com/iqbalriz/assassinscreed_nx/releases/download/0.1.1/assassinscreed_nx_0.1.1.zip",
           "size": 3696837,
-          "downloads": 48,
+          "downloads": 50,
           "type": ".zip"
         }
       ]
@@ -180,7 +255,7 @@
           "filename": "codboz.nro",
           "download_url": "https://github.com/r4lix/codboz-nx/releases/download/v1.0.0/codboz.nro",
           "size": 9128133,
-          "downloads": 518,
+          "downloads": 520,
           "type": ".nro"
         }
       ]
@@ -205,7 +280,7 @@
           "filename": "cod_st_nx-v0.1.0.zip",
           "download_url": "https://github.com/Zumoly/cod-strike-team-nx/releases/download/v0.1.0/cod_st_nx-v0.1.0.zip",
           "size": 860462,
-          "downloads": 89,
+          "downloads": 90,
           "type": ".zip"
         }
       ]
@@ -262,7 +337,7 @@
           "filename": "dantheman_nx-0.2.0.zip",
           "download_url": "https://github.com/hazevauks/dantheman_nx/releases/download/v0.2.0/dantheman_nx-0.2.0.zip",
           "size": 2970395,
-          "downloads": 75,
+          "downloads": 77,
           "type": ".zip"
         },
         {
@@ -351,7 +426,7 @@
           "filename": "dcr_sea_nx.zip",
           "download_url": "https://github.com/aks796/dcr_sea_nx/releases/download/1.0.2/dcr_sea_nx.zip",
           "size": 4911695,
-          "downloads": 91,
+          "downloads": 92,
           "type": ".zip"
         }
       ]
@@ -376,7 +451,7 @@
           "filename": "ducktales_nx.nro",
           "download_url": "https://github.com/Thorhax/Ducktales-NX/releases/download/v1.3.0/ducktales_nx.nro",
           "size": 4061583,
-          "downloads": 270,
+          "downloads": 271,
           "type": ".nro"
         }
       ]
@@ -426,7 +501,7 @@
           "filename": "JSR_NX.zip",
           "download_url": "https://github.com/lemasterxar5/jet-set-radio-nx/releases/download/1.2.0/JSR_NX.zip",
           "size": 2802488,
-          "downloads": 185,
+          "downloads": 191,
           "type": ".zip"
         }
       ]
@@ -476,7 +551,7 @@
           "filename": "mc3_nx.nro",
           "download_url": "https://github.com/Kaays/mc3_nx/releases/download/v1.0.1/mc3_nx.nro",
           "size": 5435339,
-          "downloads": 98,
+          "downloads": 99,
           "type": ".nro"
         }
       ]
@@ -501,7 +576,7 @@
           "filename": "mc4_nx.nro",
           "download_url": "https://github.com/Kaays/mc4_nx/releases/download/v1.0.1/mc4_nx.nro",
           "size": 5438367,
-          "downloads": 124,
+          "downloads": 126,
           "type": ".nro"
         }
       ]
@@ -551,14 +626,14 @@
           "filename": "NFSMostWanted2012-0.3.2-symbols.elf",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.3.2/NFSMostWanted2012-0.3.2-symbols.elf",
           "size": 12615664,
-          "downloads": 199,
+          "downloads": 203,
           "type": ".elf"
         },
         {
           "filename": "NFSMostWanted2012-0.3.2.zip",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.3.2/NFSMostWanted2012-0.3.2.zip",
           "size": 8049625,
-          "downloads": 405,
+          "downloads": 412,
           "type": ".zip"
         }
       ]
@@ -583,7 +658,7 @@
           "filename": "pvz_touch_nx.zip",
           "download_url": "https://github.com/aks796/pvz_touch_nx/releases/download/1.0.2/pvz_touch_nx.zip",
           "size": 26592287,
-          "downloads": 182,
+          "downloads": 183,
           "type": ".zip"
         }
       ]
@@ -653,6 +728,31 @@
       ]
     },
     {
+      "name": "Samurai II: Vengeance",
+      "category": "Android 32bit",
+      "version": "0.1.0",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/Zumoly/samurai-ii-android-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": {
+        "version": "v0.1.0",
+        "name": "Samurai II Android NX v0.1.0",
+        "url": "https://github.com/Zumoly/samurai-ii-android-nx/releases/tag/v0.1.0",
+        "published_at": "2026-11-21T07:34:29Z"
+      },
+      "release_assets": [
+        {
+          "filename": "samurai-ii-android-nx-v0.1.0.zip",
+          "download_url": "https://github.com/Zumoly/samurai-ii-android-nx/releases/download/v0.1.0/samurai-ii-android-nx-v0.1.0.zip",
+          "size": 596096,
+          "downloads": 14,
+          "type": ".zip"
+        }
+      ]
+    },
+    {
       "name": "Smash Hit",
       "category": "Android 32bit",
       "version": "0.1.3",
@@ -672,7 +772,7 @@
           "filename": "smashhit_nx-0.1.3.zip",
           "download_url": "https://github.com/hazevauks/smashhit_nx/releases/download/v0.1.3/smashhit_nx-0.1.3.zip",
           "size": 3060989,
-          "downloads": 37,
+          "downloads": 39,
           "type": ".zip"
         },
         {
@@ -704,7 +804,7 @@
           "filename": "sonic_allstars_nx.zip",
           "download_url": "https://github.com/aks796/sonic_allstars_nx/releases/download/1.0.3/sonic_allstars_nx.zip",
           "size": 4387276,
-          "downloads": 174,
+          "downloads": 175,
           "type": ".zip"
         }
       ]
@@ -729,7 +829,7 @@
           "filename": "spacehulk_nx-v0.1.5.zip",
           "download_url": "https://github.com/liartes/spacehulk-nx/releases/download/0.1.5/spacehulk_nx-v0.1.5.zip",
           "size": 5953862,
-          "downloads": 32,
+          "downloads": 34,
           "type": ".zip"
         }
       ]
@@ -754,14 +854,14 @@
           "filename": "stevenrpg_nx.nro",
           "download_url": "https://github.com/iqbalriz/stevenrpg_nx/releases/download/0.1.0/stevenrpg_nx.nro",
           "size": 5630621,
-          "downloads": 40,
+          "downloads": 42,
           "type": ".nro"
         },
         {
           "filename": "stevenrpg_nx_0.1.0.zip",
           "download_url": "https://github.com/iqbalriz/stevenrpg_nx/releases/download/0.1.0/stevenrpg_nx_0.1.0.zip",
           "size": 4147630,
-          "downloads": 52,
+          "downloads": 53,
           "type": ".zip"
         }
       ]
@@ -831,6 +931,31 @@
       ]
     },
     {
+      "name": "Titan Souls",
+      "category": "Android 32bit",
+      "version": "1.0.1",
+      "last_updated": "20/11/2026",
+      "status": "",
+      "project_url": "https://github.com/siiiimooooon/TitanSouls-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "v1.0.1",
+        "url": "https://github.com/siiiimooooon/TitanSouls-nx/releases/tag/v1.0.1",
+        "published_at": "2026-11-21T01:00:22Z"
+      },
+      "release_assets": [
+        {
+          "filename": "titansouls_nx.nro",
+          "download_url": "https://github.com/siiiimooooon/TitanSouls-nx/releases/download/v1.0.1/titansouls_nx.nro",
+          "size": 4093526,
+          "downloads": 24,
+          "type": ".nro"
+        }
+      ]
+    },
+    {
       "name": "Ultimate Spider-man: Total Mayhem",
       "category": "Android 32bit",
       "version": "1.0.0",
@@ -858,8 +983,8 @@
     {
       "name": "🟢 Adventure Time: Card Wars",
       "category": "Android 32bit",
-      "version": "1.0",
-      "last_updated": "21/11/2026",
+      "version": "1.1",
+      "last_updated": "25/11/2026",
       "status": "",
       "project_url": "https://github.com/simplePsyduck/CardWars_nx",
       "discussion_url": "",
@@ -881,126 +1006,211 @@
       ]
     },
     {
-      "name": "🟢 Asphalt 5 HD",
-      "category": "Android 32bit",
-      "version": "0.3.0",
-      "last_updated": "21/11/2026",
-      "status": "",
-      "project_url": "https://github.com/7UNC46/a5_nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.3.0",
-        "name": "first release 0.3.0",
-        "url": "https://github.com/7UNC46/a5_nx/releases/tag/0.3.0",
-        "published_at": "2026-11-21T22:09:53Z"
-      },
-      "release_assets": [
-        {
-          "filename": "a5_nx.nro",
-          "download_url": "https://github.com/7UNC46/a5_nx/releases/download/0.3.0/a5_nx.nro",
-          "size": 4078053,
-          "downloads": 16,
-          "type": ".nro"
-        }
-      ]
-    },
-    {
-      "name": "🟢 Asphalt 6: Adrenaline",
-      "category": "Android 32bit",
-      "version": "0.8.0",
-      "last_updated": "18/11/2026",
-      "status": "",
-      "project_url": "https://github.com/7UNC46/a6_nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.8.0",
-        "name": "Bugs fixed, audio player, controls (v0.8.0)",
-        "url": "https://github.com/7UNC46/a6_nx/releases/tag/0.8.0",
-        "published_at": "2026-11-18T17:49:00Z"
-      },
-      "release_assets": [
-        {
-          "filename": "a6_nx.nro",
-          "download_url": "https://github.com/7UNC46/a6_nx/releases/download/0.8.0/a6_nx.nro",
-          "size": 4082547,
-          "downloads": 30,
-          "type": ".nro"
-        }
-      ]
-    },
-    {
-      "name": "🟢 Asphalt 7: Heat",
-      "category": "Android 32bit",
-      "version": "0.2.0",
-      "last_updated": "21/11/2026",
-      "status": "",
-      "project_url": "https://github.com/7UNC46/a7_nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.2.0",
-        "name": "first release 0.2.0",
-        "url": "https://github.com/7UNC46/a7_nx/releases/tag/0.2.0",
-        "published_at": "2026-11-21T22:40:46Z"
-      },
-      "release_assets": [
-        {
-          "filename": "a7_nx.nro",
-          "download_url": "https://github.com/7UNC46/a7_nx/releases/download/0.2.0/a7_nx.nro",
-          "size": 4057226,
-          "downloads": 14,
-          "type": ".nro"
-        }
-      ]
-    },
-    {
-      "name": "🟢 Samurai II: Vengeance",
+      "name": "🟢 Dungeon Hunter",
       "category": "Android 32bit",
       "version": "0.1.0",
-      "last_updated": "21/11/2026",
+      "last_updated": "28/11/2026",
       "status": "",
-      "project_url": "https://github.com/Zumoly/samurai-ii-android-nx",
+      "project_url": "https://github.com/iqbalriz/dungeonhunter_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": {
-        "version": "v0.1.0",
-        "name": "Samurai II Android NX v0.1.0",
-        "url": "https://github.com/Zumoly/samurai-ii-android-nx/releases/tag/v0.1.0",
-        "published_at": "2026-11-21T07:34:29Z"
+        "version": "0.1.0",
+        "name": "0.1.0",
+        "url": "https://github.com/iqbalriz/dungeonhunter_nx/releases/tag/0.1.0",
+        "published_at": "2026-11-28T15:37:51Z"
       },
       "release_assets": [
         {
-          "filename": "samurai-ii-android-nx-v0.1.0.zip",
-          "download_url": "https://github.com/Zumoly/samurai-ii-android-nx/releases/download/v0.1.0/samurai-ii-android-nx-v0.1.0.zip",
-          "size": 596096,
-          "downloads": 14,
+          "filename": "dungeonhunter_nx.nro",
+          "download_url": "https://github.com/iqbalriz/dungeonhunter_nx/releases/download/0.1.0/dungeonhunter_nx.nro",
+          "size": 5047413,
+          "downloads": 3,
+          "type": ".nro"
+        },
+        {
+          "filename": "dungeonhunter_nx_0.1.0.zip",
+          "download_url": "https://github.com/iqbalriz/dungeonhunter_nx/releases/download/0.1.0/dungeonhunter_nx_0.1.0.zip",
+          "size": 3717787,
+          "downloads": 6,
           "type": ".zip"
         }
       ]
     },
     {
-      "name": "🟢 Titan Souls",
+      "name": "🟢 Dungeon Hunter 2",
       "category": "Android 32bit",
-      "version": "1.0.1",
-      "last_updated": "20/11/2026",
+      "version": "0.1.0",
+      "last_updated": "28/11/2026",
       "status": "",
-      "project_url": "https://github.com/siiiimooooon/TitanSouls-nx",
+      "project_url": "https://github.com/iqbalriz/dungeonhunter2_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": {
-        "version": "v1.0.1",
-        "name": "v1.0.1",
-        "url": "https://github.com/siiiimooooon/TitanSouls-nx/releases/tag/v1.0.1",
-        "published_at": "2026-11-21T01:00:22Z"
+        "version": "0.1.0",
+        "name": "0.1.0",
+        "url": "https://github.com/iqbalriz/dungeonhunter2_nx/releases/tag/0.1.0",
+        "published_at": "2026-11-28T15:41:26Z"
       },
       "release_assets": [
         {
-          "filename": "titansouls_nx.nro",
-          "download_url": "https://github.com/siiiimooooon/TitanSouls-nx/releases/download/v1.0.1/titansouls_nx.nro",
-          "size": 4093526,
-          "downloads": 24,
+          "filename": "dungeonhunter2_nx.nro",
+          "download_url": "https://github.com/iqbalriz/dungeonhunter2_nx/releases/download/0.1.0/dungeonhunter2_nx.nro",
+          "size": 5544469,
+          "downloads": 2,
+          "type": ".nro"
+        },
+        {
+          "filename": "dungeonhunter2_nx_0.1.0.zip",
+          "download_url": "https://github.com/iqbalriz/dungeonhunter2_nx/releases/download/0.1.0/dungeonhunter2_nx_0.1.0.zip",
+          "size": 4090210,
+          "downloads": 5,
+          "type": ".zip"
+        }
+      ]
+    },
+    {
+      "name": "🟢 Gangstar: Miami Vindication",
+      "category": "Android 32bit",
+      "version": "0.1.0",
+      "last_updated": "27/11/2026",
+      "status": "",
+      "project_url": "https://github.com/iqbalriz/gangstarmiami_nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": {
+        "version": "0.1.0",
+        "name": "0.1.0",
+        "url": "https://github.com/iqbalriz/gangstarmiami_nx/releases/tag/0.1.0",
+        "published_at": "2026-11-27T13:27:53Z"
+      },
+      "release_assets": [
+        {
+          "filename": "gangstarmiami_nx.nro",
+          "download_url": "https://github.com/iqbalriz/gangstarmiami_nx/releases/download/0.1.0/gangstarmiami_nx.nro",
+          "size": 5075354,
+          "downloads": 3,
+          "type": ".nro"
+        },
+        {
+          "filename": "gangstarmiami_nx_0.1.0.zip",
+          "download_url": "https://github.com/iqbalriz/gangstarmiami_nx/releases/download/0.1.0/gangstarmiami_nx_0.1.0.zip",
+          "size": 3741996,
+          "downloads": 7,
+          "type": ".zip"
+        }
+      ]
+    },
+    {
+      "name": "🟢 James Cameron's Avatar",
+      "category": "Android 32bit",
+      "version": "0.1.0",
+      "last_updated": "27/11/2026",
+      "status": "",
+      "project_url": "https://github.com/iqbalriz/avatar_nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": {
+        "version": "0.1.0",
+        "name": "0.1.0",
+        "url": "https://github.com/iqbalriz/avatar_nx/releases/tag/0.1.0",
+        "published_at": "2026-11-27T07:04:53Z"
+      },
+      "release_assets": [
+        {
+          "filename": "avatar_nx.nro",
+          "download_url": "https://github.com/iqbalriz/avatar_nx/releases/download/0.1.0/avatar_nx.nro",
+          "size": 5051848,
+          "downloads": 4,
+          "type": ".nro"
+        },
+        {
+          "filename": "avatar_nx_0.1.0.zip",
+          "download_url": "https://github.com/iqbalriz/avatar_nx/releases/download/0.1.0/avatar_nx_0.1.0.zip",
+          "size": 3723837,
+          "downloads": 4,
+          "type": ".zip"
+        }
+      ]
+    },
+    {
+      "name": "🟢 Modern Combat 2: Black Pegasus",
+      "category": "Android 32bit",
+      "version": "1.0.0",
+      "last_updated": "28/11/2026",
+      "status": "",
+      "project_url": "https://github.com/mzy1996/mc2bp_nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": {
+        "version": "v1.0.0",
+        "name": "v1.0.0",
+        "url": "https://github.com/mzy1996/mc2bp_nx/releases/tag/v1.0.0",
+        "published_at": "2026-11-28T19:46:42Z"
+      },
+      "release_assets": [
+        {
+          "filename": "mc2bp_nx_v1.0.0.zip",
+          "download_url": "https://github.com/mzy1996/mc2bp_nx/releases/download/v1.0.0/mc2bp_nx_v1.0.0.zip",
+          "size": 93846146,
+          "downloads": 1,
+          "type": ".zip"
+        }
+      ]
+    },
+    {
+      "name": "🟢 Modern Combat: Sandstorm",
+      "category": "Android 32bit",
+      "version": "0.1.0",
+      "last_updated": "28/11/2026",
+      "status": "",
+      "project_url": "https://github.com/iqbalriz/mcsandstorm_nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": {
+        "version": "0.1.0",
+        "name": "0.1.0",
+        "url": "https://github.com/iqbalriz/mcsandstorm_nx/releases/tag/0.1.0",
+        "published_at": "2026-11-29T04:32:15Z"
+      },
+      "release_assets": [
+        {
+          "filename": "mcsandstorm_nx.nro",
+          "download_url": "https://github.com/iqbalriz/mcsandstorm_nx/releases/download/0.1.0/mcsandstorm_nx.nro",
+          "size": 5057003,
+          "downloads": 3,
+          "type": ".nro"
+        },
+        {
+          "filename": "mcsandstorm_nx_0.1.0.zip",
+          "download_url": "https://github.com/iqbalriz/mcsandstorm_nx/releases/download/0.1.0/mcsandstorm_nx_0.1.0.zip",
+          "size": 3726420,
+          "downloads": 5,
+          "type": ".zip"
+        }
+      ]
+    },
+    {
+      "name": "🟢 Pivvot",
+      "category": "Android 32bit",
+      "version": "0.9.0",
+      "last_updated": "29/11/2026",
+      "status": "",
+      "project_url": "https://github.com/vipotaenko02/pivvot_nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": {
+        "version": "v0.9.0",
+        "name": "pivvot_nx 0.9.0",
+        "url": "https://github.com/vipotaenko02/pivvot_nx/releases/tag/v0.9.0",
+        "published_at": "2026-11-29T21:10:41Z"
+      },
+      "release_assets": [
+        {
+          "filename": "pivvot_nx.nro",
+          "download_url": "https://github.com/vipotaenko02/pivvot_nx/releases/download/v0.9.0/pivvot_nx.nro",
+          "size": 4134999,
+          "downloads": 2,
           "type": ".nro"
         }
       ]
@@ -1025,7 +1235,7 @@
           "filename": "aom_nx.nro",
           "download_url": "https://github.com/NaGaa95/aom_nx/releases/download/1.0.4/aom_nx.nro",
           "size": 7893667,
-          "downloads": 45,
+          "downloads": 46,
           "type": ".nro"
         }
       ]
@@ -1075,7 +1285,7 @@
           "filename": "angrybird2_nx.nro",
           "download_url": "https://github.com/NaGaa95/angrybirds2_nx/releases/download/1.0.3/angrybird2_nx.nro",
           "size": 6560615,
-          "downloads": 103,
+          "downloads": 105,
           "type": ".nro"
         }
       ]
@@ -1100,7 +1310,7 @@
           "filename": "angrybirdsclassic_nx.nro",
           "download_url": "https://github.com/ChanseyIsTheBest/angrybirdsclassic_nx/releases/download/1.0.2/angrybirdsclassic_nx.nro",
           "size": 6512503,
-          "downloads": 395,
+          "downloads": 396,
           "type": ".nro"
         }
       ]
@@ -1125,7 +1335,7 @@
           "filename": "angrybirdas_nx.nro",
           "download_url": "https://github.com/xflipperkast/angrybirdsas_nx/releases/download/v1.0.4/angrybirdas_nx.nro",
           "size": 6278863,
-          "downloads": 289,
+          "downloads": 290,
           "type": ".nro"
         }
       ]
@@ -1225,7 +1435,7 @@
           "filename": "badpiggies_nx.nro",
           "download_url": "https://github.com/ChanseyIsTheBest/badpiggies_nx/releases/download/1.0.5/badpiggies_nx.nro",
           "size": 6646661,
-          "downloads": 226,
+          "downloads": 227,
           "type": ".nro"
         }
       ]
@@ -1250,7 +1460,7 @@
           "filename": "baldi_nx.nro",
           "download_url": "https://github.com/ChanseyIsTheBest/baldi_nx/releases/download/1.0.0/baldi_nx.nro",
           "size": 6721976,
-          "downloads": 281,
+          "downloads": 283,
           "type": ".nro"
         }
       ]
@@ -1300,7 +1510,7 @@
           "filename": "battd_nx.nro",
           "download_url": "https://github.com/ChanseyIsTheBest/battd_nx/releases/download/1.0.3/battd_nx.nro",
           "size": 20899746,
-          "downloads": 54,
+          "downloads": 55,
           "type": ".nro"
         }
       ]
@@ -1389,21 +1599,8 @@
       "project_url": "https://github.com/aks796/bombsquad_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "v1.0.0",
-        "url": "https://github.com/aks796/bombsquad_nx/releases/tag/1.0.0",
-        "published_at": "2026-09-07T06:03:16Z"
-      },
-      "release_assets": [
-        {
-          "filename": "bombsquad_nx.zip",
-          "download_url": "https://github.com/aks796/bombsquad_nx/releases/download/1.0.0/bombsquad_nx.zip",
-          "size": 3454966,
-          "downloads": 72,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Bombsquad Explodinary",
@@ -1414,21 +1611,8 @@
       "project_url": "https://github.com/aks796/bse_rebombed_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "v1.0.0",
-        "url": "https://github.com/aks796/bse_rebombed_nx/releases/tag/1.0.0",
-        "published_at": "2026-09-07T11:23:41Z"
-      },
-      "release_assets": [
-        {
-          "filename": "bse_rebombed_nx.zip",
-          "download_url": "https://github.com/aks796/bse_rebombed_nx/releases/download/1.0.0/bse_rebombed_nx.zip",
-          "size": 3456042,
-          "downloads": 25,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Bombsquad: Joyride",
@@ -1439,21 +1623,8 @@
       "project_url": "https://github.com/aks796/bs_joyride_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "v1.0.0",
-        "url": "https://github.com/aks796/bs_joyride_nx/releases/tag/1.0.0",
-        "published_at": "2026-09-14T09:22:50Z"
-      },
-      "release_assets": [
-        {
-          "filename": "bs_joyride_nx.zip",
-          "download_url": "https://github.com/aks796/bs_joyride_nx/releases/download/1.0.0/bs_joyride_nx.zip",
-          "size": 3458106,
-          "downloads": 19,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Bouncemasters",
@@ -1464,21 +1635,8 @@
       "project_url": "https://github.com/ChanseyIsTheBest/bouncemasters_nx",
       "discussion_url": "https://gbatemp.net/threads/bouncemasters-switch-port.684181/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "1.0.0 initial release",
-        "url": "https://github.com/ChanseyIsTheBest/bouncemasters_nx/releases/tag/1.0.0",
-        "published_at": "2026-09-03T09:43:46Z"
-      },
-      "release_assets": [
-        {
-          "filename": "bouncemasters_nx.nro",
-          "download_url": "https://github.com/ChanseyIsTheBest/bouncemasters_nx/releases/download/1.0.0/bouncemasters_nx.nro",
-          "size": 6665485,
-          "downloads": 29,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Burger Shop",
@@ -1489,21 +1647,8 @@
       "project_url": "https://github.com/ChanseyIsTheBest/burgershop_nx",
       "discussion_url": "https://gbatemp.net/threads/burger-shop-switch-port.682910/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "release2",
-        "name": "1.0.1",
-        "url": "https://github.com/ChanseyIsTheBest/burgershop_nx/releases/tag/release2",
-        "published_at": "2026-07-15T13:37:22Z"
-      },
-      "release_assets": [
-        {
-          "filename": "burgershop_nx.nro",
-          "download_url": "https://github.com/ChanseyIsTheBest/burgershop_nx/releases/download/release2/burgershop_nx.nro",
-          "size": 6442816,
-          "downloads": 72,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Burger Shop 2",
@@ -1514,21 +1659,8 @@
       "project_url": "https://github.com/ChanseyIsTheBest/burgershop2_nx",
       "discussion_url": "https://gbatemp.net/threads/burger-shop-2-switch-port.682912/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "release2",
-        "name": "1.0.1",
-        "url": "https://github.com/ChanseyIsTheBest/burgershop2_nx/releases/tag/release2",
-        "published_at": "2026-07-15T13:47:16Z"
-      },
-      "release_assets": [
-        {
-          "filename": "burgershop2.nro",
-          "download_url": "https://github.com/ChanseyIsTheBest/burgershop2_nx/releases/download/release2/burgershop2.nro",
-          "size": 6446671,
-          "downloads": 58,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Call of Duty - Black Ops: Zombies",
@@ -1539,21 +1671,8 @@
       "project_url": "https://github.com/seamusduncmcgrath/cod-boz-arm64-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "Release 1.0.0",
-        "url": "https://github.com/seamusduncmcgrath/cod-boz-arm64-nx/releases/tag/1.0.0",
-        "published_at": "2026-10-08T05:27:50Z"
-      },
-      "release_assets": [
-        {
-          "filename": "boz.nro",
-          "download_url": "https://github.com/seamusduncmcgrath/cod-boz-arm64-nx/releases/download/1.0.0/boz.nro",
-          "size": 7162053,
-          "downloads": 479,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Castle of Illusion",
@@ -1564,21 +1683,8 @@
       "project_url": "https://github.com/NaGaa95/coi_nx",
       "discussion_url": "https://gbatemp.net/threads/castle-of-illusion-switch-port.682811/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.2",
-        "name": "coi_nx 1.0.2",
-        "url": "https://github.com/NaGaa95/coi_nx/releases/tag/1.0.2",
-        "published_at": "2026-11-03T20:34:55Z"
-      },
-      "release_assets": [
-        {
-          "filename": "coi_nx.nro",
-          "download_url": "https://github.com/NaGaa95/coi_nx/releases/download/1.0.2/coi_nx.nro",
-          "size": 6031368,
-          "downloads": 77,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Castlevania Symphony of the Night",
@@ -2001,6 +2107,18 @@
       "release_assets": []
     },
     {
+      "name": "Granny 3",
+      "category": "Android 64bit",
+      "version": "1.0",
+      "last_updated": "16/11/2026",
+      "status": "",
+      "project_url": "https://github.com/xflipperkast/granny3_nx",
+      "discussion_url": "https://gbatemp.net/threads/granny-1-2-and-3-switch-port.686577/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Granny: Chapter 2",
       "category": "Android 64bit",
       "version": "1.0.0",
@@ -2373,6 +2491,18 @@
       "release_assets": []
     },
     {
+      "name": "PewDiePie: Legend of Brofist",
+      "category": "Android 64bit",
+      "version": "1.0.2",
+      "last_updated": "18/11/2026",
+      "status": "",
+      "project_url": "https://github.com/xflipperkast/PewDiePie_NX",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Phigros",
       "category": "Android 64bit",
       "version": "1.0.3",
@@ -2632,6 +2762,18 @@
       "status": "",
       "project_url": "https://github.com/ChanseyIsTheBest/sonicboomdash_nx",
       "discussion_url": "https://gbatemp.net/threads/sonic-dash-sonic-dash-2-sonic-boom-switch-port.684613/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Sonic Dream Team (Thorhax)",
+      "category": "Android 64bit",
+      "version": "1.10.3",
+      "last_updated": "20/11/2026",
+      "status": "",
+      "project_url": "https://github.com/Thorhax/SonicDreamTeam-NX",
+      "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -2949,24 +3091,12 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Granny 3",
+      "name": "🟢 Afro Samurai",
       "category": "Android 64bit",
-      "version": "1.0",
-      "last_updated": "16/11/2026",
+      "version": "0.1.2",
+      "last_updated": "27/11/2026",
       "status": "",
-      "project_url": "https://github.com/xflipperkast/granny3_nx",
-      "discussion_url": "https://gbatemp.net/threads/granny-1-2-and-3-switch-port.686577/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 PewDiePie: Legend of Brofist",
-      "category": "Android 64bit",
-      "version": "1.0.2",
-      "last_updated": "18/11/2026",
-      "status": "",
-      "project_url": "https://github.com/xflipperkast/PewDiePie_NX",
+      "project_url": "https://github.com/BWDB07/afro-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -2975,22 +3105,10 @@
     {
       "name": "🟢 Sonic Dream Team (aks796)",
       "category": "Android 64bit",
-      "version": "1.0.1",
-      "last_updated": "20/11/2026",
+      "version": "1.0.2",
+      "last_updated": "23/11/2026",
       "status": "",
       "project_url": "https://github.com/aks796/projectdream_nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Sonic Dream Team (Thorhax)",
-      "category": "Android 64bit",
-      "version": "1.10.3",
-      "last_updated": "20/11/2026",
-      "status": "",
-      "project_url": "https://github.com/Thorhax/SonicDreamTeam-NX",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -3057,18 +3175,6 @@
       "release_assets": []
     },
     {
-      "name": "Outrunners",
-      "category": "Arcade",
-      "version": "1.3.2",
-      "last_updated": "15/11/2026",
-      "status": "",
-      "project_url": "https://github.com/cheviman/outrunners-port",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "Sega Rally",
       "category": "Arcade",
       "version": "switch-v0.5.3",
@@ -3105,6 +3211,18 @@
       "release_assets": []
     },
     {
+      "name": "The Simpsons (Thorhax)",
+      "category": "Arcade",
+      "version": "1.2.0",
+      "last_updated": "20/11/2026",
+      "status": "",
+      "project_url": "https://github.com/Thorhax/Simpsons-NX-Modern",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Virtua Fighter 2",
       "category": "Arcade",
       "version": "1.1.0",
@@ -3117,10 +3235,34 @@
       "release_assets": []
     },
     {
+      "name": "Wangan Midnight Maximum Tune 3DX+",
+      "category": "Arcade",
+      "version": "1.0.1",
+      "last_updated": "20/11/2026",
+      "status": "",
+      "project_url": "https://github.com/Holymagi/Super3DXPlus-NX",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Outrunners",
+      "category": "Arcade",
+      "version": "1.4.2",
+      "last_updated": "27/11/2026",
+      "status": "",
+      "project_url": "https://github.com/cheviman/outrunners-port",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "🟢 Teenage Mutant Ninja Turtles",
       "category": "Arcade",
-      "version": "1.1.1",
-      "last_updated": "21/11/2026",
+      "version": "1.1.2",
+      "last_updated": "24/11/2026",
       "status": "",
       "project_url": "https://github.com/cheviman/tmnt-port",
       "discussion_url": "",
@@ -3131,22 +3273,10 @@
     {
       "name": "🟢 The Simpsons (cheviman)",
       "category": "Arcade",
-      "version": "1.0.2",
-      "last_updated": "19/11/2026",
+      "version": "1.0.4",
+      "last_updated": "23/11/2026",
       "status": "",
       "project_url": "https://github.com/cheviman/simpsons-port",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 The Simpsons (Thorhax)",
-      "category": "Arcade",
-      "version": "1.2.0",
-      "last_updated": "20/11/2026",
-      "status": "",
-      "project_url": "https://github.com/Thorhax/Simpsons-NX-Modern",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -3201,13 +3331,13 @@
       "release_assets": []
     },
     {
-      "name": "Dolphin",
+      "name": "DrasticDS",
       "category": "Emulators",
       "version": "1.2.2",
-      "last_updated": "12/11/2026",
+      "last_updated": "22/11/2026",
       "status": "",
-      "project_url": "https://github.com/NaGaa95/dolphin-nx",
-      "discussion_url": "https://gbatemp.net/threads/dolphin-gc-wii-emulator-switch-port.683359/",
+      "project_url": "https://github.com/NaGaa95/DrasticDS_nx",
+      "discussion_url": "https://gbatemp.net/threads/drasticds-emulator-switch-port.683280/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -3321,6 +3451,18 @@
       "release_assets": []
     },
     {
+      "name": "PPSSPP-NX",
+      "category": "Emulators",
+      "version": "1.1.2",
+      "last_updated": "20/11/2026",
+      "status": "",
+      "project_url": "https://github.com/NaGaa95/ppsspp-nx",
+      "discussion_url": "https://gbatemp.net/threads/ppsspp-nx.684504/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Raika Azahar",
       "category": "Emulators",
       "version": "2.5.0",
@@ -3357,6 +3499,18 @@
       "release_assets": []
     },
     {
+      "name": "Tico",
+      "category": "Emulators",
+      "version": "0.8.2",
+      "last_updated": "16/11/2026",
+      "status": "",
+      "project_url": "https://github.com/ticohq/tico",
+      "discussion_url": "https://gbatemp.net/threads/tico-gamecube-wii-psp-and-3ds-on-switch-hos.681231/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "UAE4ALL2 HD",
       "category": "Emulators",
       "version": "1.07",
@@ -3364,6 +3518,18 @@
       "status": "",
       "project_url": "https://github.com/theheroGAC/UAE4ALL2-HD-SWITCH/",
       "discussion_url": "https://gbatemp.net/threads/release-amiga-emulator-uae4all2-for-switch.522539/post-10914616",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "YabaSanshiro",
+      "category": "Emulators",
+      "version": "1.3.3",
+      "last_updated": "16/11/2026",
+      "status": "",
+      "project_url": "https://github.com/Thorhax/yabasanshiro-nx",
+      "discussion_url": "https://gbatemp.net/threads/yabasanshiro-nx-sega-saturn-emulator.686378/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -3383,8 +3549,8 @@
     {
       "name": "🟢 Cemu",
       "category": "Emulators",
-      "version": "1.3.3",
-      "last_updated": "20/11/2026",
+      "version": "1.3.4",
+      "last_updated": "24/11/2026",
       "status": "",
       "project_url": "https://github.com/NaGaa95/Cemu-nx",
       "discussion_url": "https://gbatemp.net/threads/cemu-wii-u-emulator-switch-port.683219/",
@@ -3393,13 +3559,13 @@
       "release_assets": []
     },
     {
-      "name": "🟢 DrasticDS",
+      "name": "🟢 Dolphin",
       "category": "Emulators",
-      "version": "1.2.2",
-      "last_updated": "22/11/2026",
+      "version": "1.2.3",
+      "last_updated": "24/11/2026",
       "status": "",
-      "project_url": "https://github.com/NaGaa95/DrasticDS_nx",
-      "discussion_url": "https://gbatemp.net/threads/drasticds-emulator-switch-port.683280/",
+      "project_url": "https://github.com/NaGaa95/dolphin-nx",
+      "discussion_url": "https://gbatemp.net/threads/dolphin-gc-wii-emulator-switch-port.683359/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -3407,8 +3573,8 @@
     {
       "name": "🟢 Flycast",
       "category": "Emulators",
-      "version": "commit 105324d",
-      "last_updated": "22/11/2026",
+      "version": "commit 12a7f18",
+      "last_updated": "24/11/2026",
       "status": "",
       "project_url": "https://flyinghead.github.io/flycast-builds/",
       "discussion_url": "https://gbatemp.net/threads/flycast-standalone-for-nintendo-switch.593111/",
@@ -3419,8 +3585,8 @@
     {
       "name": "🟢 Hollycast",
       "category": "Emulators",
-      "version": "1.3",
-      "last_updated": "22/11/2026",
+      "version": "1.4",
+      "last_updated": "29/11/2026",
       "status": "",
       "project_url": "https://github.com/nexus382/Hollycast",
       "discussion_url": "",
@@ -3429,13 +3595,13 @@
       "release_assets": []
     },
     {
-      "name": "🟢 PPSSPP-NX",
+      "name": "🟢 MKXP-Z-NX",
       "category": "Emulators",
-      "version": "1.1.2",
-      "last_updated": "20/11/2026",
+      "version": "1.1.0",
+      "last_updated": "27/11/2026",
       "status": "",
-      "project_url": "https://github.com/NaGaa95/ppsspp-nx",
-      "discussion_url": "https://gbatemp.net/threads/ppsspp-nx.684504/",
+      "project_url": "https://github.com/eonlynx/mkxp-z-nx",
+      "discussion_url": "https://gbatemp.net/threads/release-mkxp-z-switch-a-new-native-rpg-maker-player-for-nintendo-switch-with-zip-games-support.686975/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -3453,37 +3619,13 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Tico",
-      "category": "Emulators",
-      "version": "0.8.2",
-      "last_updated": "16/11/2026",
-      "status": "",
-      "project_url": "https://github.com/ticohq/tico",
-      "discussion_url": "https://gbatemp.net/threads/tico-gamecube-wii-psp-and-3ds-on-switch-hos.681231/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "🟢 Vita3K",
       "category": "Emulators",
-      "version": "1.4.2",
-      "last_updated": "19/11/2026",
+      "version": "1.4.3",
+      "last_updated": "24/11/2026",
       "status": "",
       "project_url": "https://github.com/NaGaa95/Vita3K-nx",
       "discussion_url": "https://gbatemp.net/threads/vita3k-playstation-vita.684076/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 YabaSanshiro",
-      "category": "Emulators",
-      "version": "1.3.3",
-      "last_updated": "16/11/2026",
-      "status": "",
-      "project_url": "https://github.com/Thorhax/yabasanshiro-nx",
-      "discussion_url": "https://gbatemp.net/threads/yabasanshiro-nx-sega-saturn-emulator.686378/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -3567,6 +3709,18 @@
       "last_updated": "07/11/2026",
       "status": "",
       "project_url": "https://github.com/rashevskyv/conker-lr-recomp",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Crazy Taxi 3: High Roller",
+      "category": "Microsoft Xbox",
+      "version": "0.5.0",
+      "last_updated": "16/11/2026",
+      "status": "",
+      "project_url": "https://github.com/FurryLilManChild/CT3-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -3657,18 +3811,6 @@
       "release_assets": []
     },
     {
-      "name": "Halo: Combat Evolved (thelinkin3000)",
-      "category": "Microsoft Xbox",
-      "version": "Build 143",
-      "last_updated": "15/11/2026",
-      "status": "",
-      "project_url": "https://github.com/thelinkin3000/halo-ce-universal",
-      "discussion_url": "https://gbatemp.net/threads/halo-ce-for-switch.684926/#post-10917594",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "Ice Age 2: The Meltdown",
       "category": "Microsoft Xbox",
       "version": "0.3.2",
@@ -3681,12 +3823,36 @@
       "release_assets": []
     },
     {
+      "name": "Jet Set Radio Future",
+      "category": "Microsoft Xbox",
+      "version": "0.5.6",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/Eladerino/JetSetRadioFuture-Unleashed-NX",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Madagascar",
       "category": "Microsoft Xbox",
       "version": "0.1.8",
       "last_updated": "12/11/2026",
       "status": "",
       "project_url": "https://github.com/gerisson1996/MADAGASCAR-NX-PORT",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Manhunt",
+      "category": "Microsoft Xbox",
+      "version": "1.0.0",
+      "last_updated": "20/11/2026",
+      "status": "",
+      "project_url": "https://github.com/marmota94/manhunt1_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -3741,6 +3907,18 @@
       "release_assets": []
     },
     {
+      "name": "Shadow the Hedgehog",
+      "category": "Microsoft Xbox",
+      "version": "0.5.0",
+      "last_updated": "19/11/2026",
+      "status": "",
+      "project_url": "https://github.com/FurryLilManChild/Shadow-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Sonic Heroes",
       "category": "Microsoft Xbox",
       "version": "0.5.0",
@@ -3748,6 +3926,18 @@
       "status": "",
       "project_url": "https://github.com/FurryLilManChild/sheroes-nx",
       "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Soulcalibur II",
+      "category": "Microsoft Xbox",
+      "version": "0.5.0",
+      "last_updated": "20/11/2026",
+      "status": "",
+      "project_url": "https://github.com/markaurel13/soulcalibur2-nx",
+      "discussion_url": "https://gbatemp.net/threads/soulcalibur-ii-for-nintendo-switch-includes-all-the-console-exclusive-characters-switch-port.686581/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -3789,13 +3979,25 @@
       "release_assets": []
     },
     {
+      "name": "Splinter Cell: Pandora Tomorrow",
+      "category": "Microsoft Xbox",
+      "version": "0.3.7",
+      "last_updated": "22/11/2026",
+      "status": "",
+      "project_url": "https://github.com/itouchdennis/scpt-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "SSX Tricky",
       "category": "Microsoft Xbox",
       "version": "0.1.1",
       "last_updated": "22/10/2026",
       "status": "",
       "project_url": "https://github.com/DevCrashDay/OpenTrickyNX",
-      "discussion_url": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10930586",
+      "discussion_url": "https://gbatemp.net/threads/ssx-tricky-opentricky-switch-port.687004",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -3825,37 +4027,13 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Crazy Taxi 3: High Roller",
+      "name": "🟢 Halo: Combat Evolved (thelinkin3000)",
       "category": "Microsoft Xbox",
-      "version": "0.5.0",
-      "last_updated": "16/11/2026",
+      "version": "Build 144",
+      "last_updated": "29/11/2026",
       "status": "",
-      "project_url": "https://github.com/FurryLilManChild/CT3-nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Jet Set Radio Future",
-      "category": "Microsoft Xbox",
-      "version": "0.5.6",
-      "last_updated": "21/11/2026",
-      "status": "",
-      "project_url": "https://github.com/Eladerino/JetSetRadioFuture-Unleashed-NX",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Manhunt",
-      "category": "Microsoft Xbox",
-      "version": "1.0.0",
-      "last_updated": "20/11/2026",
-      "status": "",
-      "project_url": "https://github.com/marmota94/manhunt1_nx",
-      "discussion_url": "",
+      "project_url": "https://github.com/thelinkin3000/halo-ce-universal",
+      "discussion_url": "https://gbatemp.net/threads/halo-ce-for-switch.684926/#post-10917594",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -3873,36 +4051,48 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Shadow the Hedgehog",
+      "name": "🟢 NBA Street: Vol 2",
       "category": "Microsoft Xbox",
-      "version": "0.5.0",
-      "last_updated": "19/11/2026",
+      "version": "1.1.2",
+      "last_updated": "28/11/2026",
       "status": "",
-      "project_url": "https://github.com/FurryLilManChild/Shadow-nx",
+      "project_url": "https://github.com/sBananz/STREETV2-NX",
+      "discussion_url": "https://gbatemp.net/threads/streetv2-nx-nba-street-v2-native-switch-port.686932/unread",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Poker Smash",
+      "category": "Microsoft Xbox",
+      "version": "1.0.0",
+      "last_updated": "26/11/2026",
+      "status": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/pokersmash-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Soulcalibur II",
+      "name": "🟢 SSX 3",
       "category": "Microsoft Xbox",
-      "version": "0.5.0",
-      "last_updated": "20/11/2026",
+      "version": "1.2.0",
+      "last_updated": "28/11/2026",
       "status": "",
-      "project_url": "https://github.com/markaurel13/soulcalibur2-nx",
-      "discussion_url": "https://gbatemp.net/threads/soulcalibur-ii-for-nintendo-switch-includes-all-the-console-exclusive-characters-switch-port.686581/",
+      "project_url": "https://github.com/sBananz/SSX3NX",
+      "discussion_url": "https://gbatemp.net/threads/ssx3-native-switch-port.686920",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Splinter Cell: Pandora Tomorrow",
+      "name": "🟢 Tony Hawk's Underground 2",
       "category": "Microsoft Xbox",
-      "version": "0.3.7",
-      "last_updated": "22/11/2026",
+      "version": "pre-release",
+      "last_updated": "28/11/2026",
       "status": "",
-      "project_url": "https://github.com/itouchdennis/scpt-nx",
+      "project_url": "https://github.com/ip-xc/thug2-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -3927,6 +4117,18 @@
       "last_updated": "05/11/2026",
       "status": "",
       "project_url": "https://github.com/adumah/alice-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Angry Birds Trilogy",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0",
+      "last_updated": "16/11/2026",
+      "status": "",
+      "project_url": "https://github.com/slicey64/rehatched-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -3969,30 +4171,6 @@
       "release_assets": []
     },
     {
-      "name": "Beautiful Katamari",
-      "category": "Microsoft Xbox 360",
-      "version": "1.0.1",
-      "last_updated": "04/11/2026",
-      "status": "",
-      "project_url": "https://github.com/ChanseyIsTheBest/katamari-nx",
-      "discussion_url": "https://gbatemp.net/threads/beautiful-katamari-switch-port.686128/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "Bejeweled 3",
-      "category": "Microsoft Xbox 360",
-      "version": "1.0.1",
-      "last_updated": "25/10/2026",
-      "status": "",
-      "project_url": "https://github.com/ChanseyIsTheBest/bejeweled3-nx",
-      "discussion_url": "https://gbatemp.net/threads/bejeweled-3-xbox-360-ver-switch-port.685689/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "Blue Dragon",
       "category": "Microsoft Xbox 360",
       "version": "1.3.6",
@@ -4017,6 +4195,18 @@
       "release_assets": []
     },
     {
+      "name": "CastleMiner Z",
+      "category": "Microsoft Xbox 360",
+      "version": "0.5.2",
+      "last_updated": "22/11/2026",
+      "status": "",
+      "project_url": "https://github.com/Bizzerowasnotavailable/castleminerz-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Castlevania: Harmony of Despair",
       "category": "Microsoft Xbox 360",
       "version": "0.311",
@@ -4024,6 +4214,18 @@
       "status": "",
       "project_url": "https://github.com/rashevskyv/cvhd-recomp",
       "discussion_url": "https://gbatemp.net/threads/castlevania-harmony-of-despair-xbla-xbox-360-on-switch-windows-and-linux-static-recompilation.686177/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Castlevania: Lords of Shadow",
+      "category": "Microsoft Xbox 360",
+      "version": "0.5.1",
+      "last_updated": "19/11/2026",
+      "status": "",
+      "project_url": "https://github.com/FurryLilManChild/LoS1-nx",
+      "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -4048,6 +4250,18 @@
       "status": "",
       "project_url": "https://github.com/ipungsx/condemnedCOx360-Port-Switch",
       "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Culdcept Saga",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.1",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/culdcept-nx",
+      "discussion_url": "https://gbatemp.net/threads/culdcept-saga-switch-port.686771/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -4113,6 +4327,30 @@
       "release_assets": []
     },
     {
+      "name": "Dishonored (cznn999)",
+      "category": "Microsoft Xbox 360",
+      "version": "0.50",
+      "last_updated": "15/11/2026",
+      "status": "",
+      "project_url": "https://github.com/cznn999/dishonored-nx",
+      "discussion_url": "https://gbatemp.net/threads/release-dishonored-2012-xbox-360-nintendo-switch-native-port.686432/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Dishonored (VibePorter)",
+      "category": "Microsoft Xbox 360",
+      "version": "released",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/VibePorter/Dunwall",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Dragon Ball Raging Blast 2",
       "category": "Microsoft Xbox 360",
       "version": "0.2.0",
@@ -4161,25 +4399,25 @@
       "release_assets": []
     },
     {
-      "name": "Feeding Frenzy",
+      "name": "Final Fantasy XIII",
       "category": "Microsoft Xbox 360",
-      "version": "1.0.0",
-      "last_updated": "26/10/2026",
+      "version": "1.0.1",
+      "last_updated": "20/11/2026",
       "status": "",
-      "project_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy-nx",
-      "discussion_url": "https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/",
+      "project_url": "https://github.com/recomp-nx/fnxf_xiii",
+      "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "Feeding Frenzy 2: Shipwreck Showdown",
+      "name": "Final Fantasy XIII-2",
       "category": "Microsoft Xbox 360",
-      "version": "1.0.0",
-      "last_updated": "26/10/2026",
+      "version": "1.1.1",
+      "last_updated": "19/11/2026",
       "status": "",
-      "project_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx",
-      "discussion_url": "https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/",
+      "project_url": "https://github.com/BlackDes1/FFXIII-2-NX",
+      "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -4209,18 +4447,6 @@
       "release_assets": []
     },
     {
-      "name": "Guardian Heroes",
-      "category": "Microsoft Xbox 360",
-      "version": "0.79",
-      "last_updated": "03/11/2026",
-      "status": "",
-      "project_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public",
-      "discussion_url": "https://gbatemp.net/threads/guardian-heroes-xbla-xbox-360-for-switch-static-recompilation-port.685995/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "Guitar Hero III: Legends of Rock",
       "category": "Microsoft Xbox 360",
       "version": "released",
@@ -4240,6 +4466,18 @@
       "status": "",
       "project_url": "https://github.com/ChanseyIsTheBest/guwange-nx",
       "discussion_url": "https://gbatemp.net/threads/guwange-xbox-360-ver-switch-port.685699/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Hard Corps: Uprising",
+      "category": "Microsoft Xbox 360",
+      "version": "0.431 pre-release",
+      "last_updated": "22/11/2026",
+      "status": "",
+      "project_url": "https://github.com/rashevskyv/hard-corps-uprising-recompiled",
+      "discussion_url": "https://gbatemp.net/threads/hard-corps-uprising-xbla-xbox-360-on-switch-windows-and-linux-static-recompilation-port.686230/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -4293,12 +4531,12 @@
       "release_assets": []
     },
     {
-      "name": "LEGO Batman 2",
+      "name": "LEGO Batman: The Videogame",
       "category": "Microsoft Xbox 360",
-      "version": "derzhivkurse/ lego-batman2-nx",
-      "last_updated": "",
+      "version": "0.1.2",
+      "last_updated": "18/11/2026",
       "status": "",
-      "project_url": "https://github.com/derzhivkurse/lego-batman2-nx",
+      "project_url": "https://github.com/surblazer/legobatman-recomp",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -4324,6 +4562,18 @@
       "status": "",
       "project_url": "https://github.com/nebadasSwifty/masseffect-nx",
       "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Mass Effect 2",
+      "category": "Microsoft Xbox 360",
+      "version": "pre-release",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/VibePorter/Lazarus",
+      "discussion_url": "https://gbatemp.net/threads/mass-effect-2-2010-xbox-360-nintendo-switch-native-port.686606/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -4449,30 +4699,6 @@
       "release_assets": []
     },
     {
-      "name": "PAC-MAN Championship Edition DX",
-      "category": "Microsoft Xbox 360",
-      "version": "1.0.0",
-      "last_updated": "02/11/2026",
-      "status": "",
-      "project_url": "https://github.com/ChanseyIsTheBest/pacman-nx/",
-      "discussion_url": "https://gbatemp.net/threads/pac-man-championship-edition-dx-switch-port.686167/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "Peggle",
-      "category": "Microsoft Xbox 360",
-      "version": "1.0.2",
-      "last_updated": "22/10/2026",
-      "status": "",
-      "project_url": "https://github.com/ChanseyIsTheBest/peggle1-nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "Peggle 2",
       "category": "Microsoft Xbox 360",
       "version": "1.0.2",
@@ -4569,6 +4795,18 @@
       "release_assets": []
     },
     {
+      "name": "Singularity",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.1",
+      "last_updated": "22/11/2026",
+      "status": "",
+      "project_url": "https://github.com/panalexeu/singularity-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Skate 3",
       "category": "Microsoft Xbox 360",
       "version": "0.1.5",
@@ -4581,18 +4819,6 @@
       "release_assets": []
     },
     {
-      "name": "Sonic Adventure 2",
-      "category": "Microsoft Xbox 360",
-      "version": "1.0.6",
-      "last_updated": "04/11/2026",
-      "status": "",
-      "project_url": "https://github.com/ChanseyIsTheBest/sa2-nx",
-      "discussion_url": "https://gbatemp.net/threads/sonic-adventure-2-xbox-360-ver-switch-port.685092/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "Sonic The Hedgehog (2006)",
       "category": "Microsoft Xbox 360",
       "version": "1.0.3",
@@ -4600,6 +4826,30 @@
       "status": "",
       "project_url": "https://github.com/ChanseyIsTheBest/MarathonRecomp-NX",
       "discussion_url": "https://gbatemp.net/threads/marathon-recompiled-sonic-the-hedgehog-2006-switch-port.682907/post-10916486",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Sonic the Hedgehog 4: Episode 1",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0",
+      "last_updated": "20/11/2026",
+      "status": "",
+      "project_url": "https://github.com/FurryLilManChild/S4ep1-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Sonic the Hedgehog 4: Episode 2",
+      "category": "Microsoft Xbox 360",
+      "version": "0.5.1",
+      "last_updated": "22/11/2026",
+      "status": "",
+      "project_url": "https://github.com/FurryLilManChild/S4ep2-XBLA-nx",
+      "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -4629,6 +4879,18 @@
       "release_assets": []
     },
     {
+      "name": "Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled",
+      "category": "Microsoft Xbox 360",
+      "version": "0.1.1",
+      "last_updated": "19/11/2026",
+      "status": "",
+      "project_url": "https://github.com/rashevskyv/tmnt-turtles-in-time-reshelled-recompiled/tree/switch-port",
+      "discussion_url": "https://gbatemp.net/threads/tmnt-turtles-in-time-re-shelled-for-switch-xbox-360-static-recompilation-nro.686712/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "The King of Fighters 2002 Unlimited Match",
       "category": "Microsoft Xbox 360",
       "version": "0.1.2",
@@ -4653,12 +4915,36 @@
       "release_assets": []
     },
     {
-      "name": "The Witcher 2: Assassins of Kings",
+      "name": "The Sims 3",
       "category": "Microsoft Xbox 360",
-      "version": "pre-release",
-      "last_updated": "13/11/2026",
+      "version": "0.1.1",
+      "last_updated": "16/11/2026",
       "status": "",
-      "project_url": "https://github.com/v1ab1/witcher2nx",
+      "project_url": "https://github.com/Zumoly/sims3-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "The Witcher 2: Definitive Edition",
+      "category": "Microsoft Xbox 360",
+      "version": "0.2.0",
+      "last_updated": "20/11/2026",
+      "status": "",
+      "project_url": "https://github.com/recomp-nx/tw2de_nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Timeshift",
+      "category": "Microsoft Xbox 360",
+      "version": "released",
+      "last_updated": "25/11/2026",
+      "status": "🟩",
+      "project_url": "https://github.com/Vasin228/timeshift-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -4677,6 +4963,30 @@
       "release_assets": []
     },
     {
+      "name": "Torchlight (GreenSwampDweller)",
+      "category": "Microsoft Xbox 360",
+      "version": "1.2.0",
+      "last_updated": "18/11/2026",
+      "status": "",
+      "project_url": "https://github.com/GreenSwampDweller/torchlight-rekindled",
+      "discussion_url": "https://gbatemp.net/threads/torchlight-rekindled-port-of-torchlight-2009-on-switch-android.685627/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Torchlight (liartes)",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.6",
+      "last_updated": "18/11/2026",
+      "status": "",
+      "project_url": "https://github.com/liartes/torchlight-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Ultra Street Fighter IV",
       "category": "Microsoft Xbox 360",
       "version": "0.8.1",
@@ -4689,46 +4999,10 @@
       "release_assets": []
     },
     {
-      "name": "Zuma",
-      "category": "Microsoft Xbox 360",
-      "version": "1.0.1",
-      "last_updated": "28/10/2026",
-      "status": "",
-      "project_url": "https://github.com/ChanseyIsTheBest/zuma-nx",
-      "discussion_url": "https://gbatemp.net/threads/zuma-zumas-revenge-xbox-360-ver-switch-port.685928/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "Zuma's Revenge",
-      "category": "Microsoft Xbox 360",
-      "version": "1.0.1",
-      "last_updated": "28/10/2026",
-      "status": "",
-      "project_url": "https://github.com/ChanseyIsTheBest/zumasrevenge-nx",
-      "discussion_url": "https://gbatemp.net/threads/zuma-zumas-revenge-xbox-360-ver-switch-port.685928/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Angry Birds Trilogy",
-      "category": "Microsoft Xbox 360",
-      "version": "1.0",
-      "last_updated": "16/11/2026",
-      "status": "",
-      "project_url": "https://github.com/slicey64/rehatched-nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "🟢 Asura's Wrath",
       "category": "Microsoft Xbox 360",
-      "version": "1.0.1",
-      "last_updated": "22/11/2026",
+      "version": "1.0.2",
+      "last_updated": "23/11/2026",
       "status": "",
       "project_url": "https://github.com/BanhMi93P/asura-nx",
       "discussion_url": "https://gbatemp.net/threads/asuras-wrath-2012-native-nintendo-switch-port.686821/",
@@ -4739,8 +5013,8 @@
     {
       "name": "🟢 Banjo-Kazooie: Nuts & Bolts",
       "category": "Microsoft Xbox 360",
-      "version": "1.0.3",
-      "last_updated": "23/11/2026",
+      "version": "1.0.4",
+      "last_updated": "24/11/2026",
       "status": "",
       "project_url": "https://github.com/ChanseyIsTheBest/renut-nx",
       "discussion_url": "https://gbatemp.net/threads/banjo-kazooie-nuts-bolts-renut-switch-port.686095/",
@@ -4749,10 +5023,34 @@
       "release_assets": []
     },
     {
+      "name": "🟢 Beautiful Katamari",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.2",
+      "last_updated": "24/11/2026",
+      "status": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/katamari-nx",
+      "discussion_url": "https://gbatemp.net/threads/beautiful-katamari-switch-port.686128/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Bejeweled 3",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.2",
+      "last_updated": "24/11/2026",
+      "status": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/bejeweled3-nx",
+      "discussion_url": "https://gbatemp.net/threads/bejeweled-3-xbox-360-ver-switch-port.685689/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "🟢 Blur",
       "category": "Microsoft Xbox 360",
-      "version": "1.0.0",
-      "last_updated": "18/11/2026",
+      "version": "1.0.2",
+      "last_updated": "26/11/2026",
       "status": "",
       "project_url": "https://github.com/ChanseyIsTheBest/blur-nx",
       "discussion_url": "https://gbatemp.net/threads/blur-xbox-360-ver-switch-port.686647/",
@@ -4763,8 +5061,8 @@
     {
       "name": "🟢 Call of Duty: Modern Warfare 2",
       "category": "Microsoft Xbox 360",
-      "version": "1.0.1",
-      "last_updated": "21/11/2026",
+      "version": "1.0.3",
+      "last_updated": "29/11/2026",
       "status": "",
       "project_url": "https://github.com/kyokoxdev/mw2nx",
       "discussion_url": "",
@@ -4773,46 +5071,10 @@
       "release_assets": []
     },
     {
-      "name": "🟢 CastleMiner Z",
-      "category": "Microsoft Xbox 360",
-      "version": "0.5.2",
-      "last_updated": "22/11/2026",
-      "status": "",
-      "project_url": "https://github.com/Bizzerowasnotavailable/castleminerz-nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Castlevania: Lords of Shadow",
-      "category": "Microsoft Xbox 360",
-      "version": "0.5.1",
-      "last_updated": "19/11/2026",
-      "status": "",
-      "project_url": "https://github.com/FurryLilManChild/LoS1-nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Culdcept Saga",
-      "category": "Microsoft Xbox 360",
-      "version": "1.0.1",
-      "last_updated": "21/11/2026",
-      "status": "",
-      "project_url": "https://github.com/ChanseyIsTheBest/culdcept-nx",
-      "discussion_url": "https://gbatemp.net/threads/culdcept-saga-switch-port.686771/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "🟢 Deadpool",
       "category": "Microsoft Xbox 360",
-      "version": "1.0.1",
-      "last_updated": "23/11/2026",
+      "version": "1.0.2",
+      "last_updated": "25/11/2026",
       "status": "",
       "project_url": "https://github.com/BanhMi93P/deadpool-nx",
       "discussion_url": "https://gbatemp.net/threads/deadpool-2013-native-nintendo-switch-port.686679/",
@@ -4821,25 +5083,13 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Dishonored (cznn999)",
+      "name": "🟢 Devil May Cry",
       "category": "Microsoft Xbox 360",
-      "version": "0.50",
-      "last_updated": "15/11/2026",
+      "version": "1.0.0",
+      "last_updated": "25/11/2026",
       "status": "",
-      "project_url": "https://github.com/cznn999/dishonored-nx",
-      "discussion_url": "https://gbatemp.net/threads/release-dishonored-2012-xbox-360-nintendo-switch-native-port.686432/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Dishonored (VibePorter)",
-      "category": "Microsoft Xbox 360",
-      "version": "released",
-      "last_updated": "21/11/2026",
-      "status": "",
-      "project_url": "https://github.com/VibePorter/Dunwall",
-      "discussion_url": "",
+      "project_url": "https://github.com/BanhMi93P/dmc_devil-nx",
+      "discussion_url": "https://gbatemp.net/threads/dmc-devil-may-cry-2013-native-nintendo-switch-port.686910/unread",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -4847,8 +5097,8 @@
     {
       "name": "🟢 Dragon Ball Z: Budokai 3 HD (ramonDias07)",
       "category": "Microsoft Xbox 360",
-      "version": "0.1.56",
-      "last_updated": "17/11/2026",
+      "version": "0.1.62",
+      "last_updated": "26/11/2026",
       "status": "",
       "project_url": "https://github.com/ramonDias07/Budokai3-nx",
       "discussion_url": "https://gbatemp.net/threads/release-dragon-ball-z-budokai-3-hd-for-nintendo-switch-budokai3-nx.686629/",
@@ -4857,61 +5107,73 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Final Fantasy XIII",
+      "name": "🟢 Feeding Frenzy",
       "category": "Microsoft Xbox 360",
       "version": "1.0.1",
-      "last_updated": "20/11/2026",
+      "last_updated": "24/11/2026",
       "status": "",
-      "project_url": "https://github.com/recomp-nx/fnxf_xiii",
-      "discussion_url": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy-nx",
+      "discussion_url": "https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Final Fantasy XIII-2",
+      "name": "🟢 Feeding Frenzy 2: Shipwreck Showdown",
       "category": "Microsoft Xbox 360",
-      "version": "1.1.1",
-      "last_updated": "19/11/2026",
+      "version": "1.0.1",
+      "last_updated": "24/11/2026",
       "status": "",
-      "project_url": "https://github.com/BlackDes1/FFXIII-2-NX",
-      "discussion_url": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx",
+      "discussion_url": "https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Hard Corps: Uprising",
+      "name": "🟢 Gears of War",
       "category": "Microsoft Xbox 360",
-      "version": "0.431 pre-release",
-      "last_updated": "22/11/2026",
+      "version": "1.0.0",
+      "last_updated": "28/11/2026",
       "status": "",
-      "project_url": "https://github.com/rashevskyv/hard-corps-uprising-recompiled",
-      "discussion_url": "https://gbatemp.net/threads/hard-corps-uprising-xbla-xbox-360-on-switch-windows-and-linux-static-recompilation-port.686230/",
+      "project_url": "https://github.com/StevensND/Gears-NX",
+      "discussion_url": "https://gbatemp.net/threads/release-gears-nx-gears-of-war-1-xbox-360-recomp-to-nintendo-switch.687065/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 LEGO Batman: The Videogame",
+      "name": "🟢 Guardian Heroes",
       "category": "Microsoft Xbox 360",
-      "version": "0.1.2",
-      "last_updated": "18/11/2026",
+      "version": "0.118.8",
+      "last_updated": "26/11/2026",
       "status": "",
-      "project_url": "https://github.com/surblazer/legobatman-recomp",
-      "discussion_url": "",
+      "project_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public",
+      "discussion_url": "https://gbatemp.net/threads/guardian-heroes-xbla-xbox-360-for-switch-static-recompilation-port.685995/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Mass Effect 2",
+      "name": "🟢 Ilomilo",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.0",
+      "last_updated": "25/11/2026",
+      "status": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/ilomilo-nx",
+      "discussion_url": "https://gbatemp.net/threads/ilomilo-360-ver-switch-port.686923/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Lost Planet 3",
       "category": "Microsoft Xbox 360",
       "version": "pre-release",
-      "last_updated": "21/11/2026",
+      "last_updated": "30/11/2026",
       "status": "",
-      "project_url": "https://github.com/VibePorter/Lazarus",
-      "discussion_url": "https://gbatemp.net/threads/mass-effect-2-2010-xbox-360-nintendo-switch-native-port.686606/",
+      "project_url": "https://github.com/ramonDias07/LP3-nx",
+      "discussion_url": "https://gbatemp.net/threads/wip-lost-planet-3-for-nintendo-switch-lp3-nx.686895/#post-10956669",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -4920,7 +5182,7 @@
       "name": "🟢 Metal Gear Rising: Revengeance (Spawnn-7)",
       "category": "Microsoft Xbox 360",
       "version": "0.4",
-      "last_updated": "27/11/2026",
+      "last_updated": "26/11/2026",
       "status": "",
       "project_url": "https://github.com/Spawnn-7/Mgrr-nx",
       "discussion_url": "",
@@ -4931,8 +5193,8 @@
     {
       "name": "🟢 Midnight Club Los Angeles",
       "category": "Microsoft Xbox 360",
-      "version": "0.3.0-c230",
-      "last_updated": "19/11/2026",
+      "version": "0.3.0-c330",
+      "last_updated": "30/11/2026",
       "status": "",
       "project_url": "https://github.com/Wivi2013/mcla-nx",
       "discussion_url": "",
@@ -4953,13 +5215,13 @@
       "release_assets": []
     },
     {
-      "name": "🟢 NieR",
+      "name": "🟢 NieR Gestalt",
       "category": "Microsoft Xbox 360",
       "version": "released",
-      "last_updated": "25/11/2026",
+      "last_updated": "29/11/2026",
       "status": "",
       "project_url": "https://github.com/LoLrD/nier-nx",
-      "discussion_url": "",
+      "discussion_url": "https://gbatemp.net/threads/nier-gestalt-xbox-360-native-port-for-switch.686902/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -4971,6 +5233,30 @@
       "last_updated": "23/11/2026",
       "status": "",
       "project_url": "https://github.com/ChanseyIsTheBest/nights-nx",
+      "discussion_url": "https://gbatemp.net/threads/nights-into-dreams-xbox-360-ver-switch-port.685961/unread",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 PAC-MAN Championship Edition DX",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.1",
+      "last_updated": "25/11/2026",
+      "status": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/pacman-nx/",
+      "discussion_url": "https://gbatemp.net/threads/pac-man-championship-edition-dx-switch-port.686167/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Peggle",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.3",
+      "last_updated": "24/11/2026",
+      "status": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/peggle1-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -4989,12 +5275,24 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Singularity",
+      "name": "🟢 Rock Band: The Beatles",
       "category": "Microsoft Xbox 360",
-      "version": "1.0.1",
-      "last_updated": "22/11/2026",
+      "version": "1.0.0",
+      "last_updated": "27/11/2026",
       "status": "",
-      "project_url": "https://github.com/panalexeu/singularity-nx",
+      "project_url": "https://github.com/SantiBros/Pepperland-NX",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Sleeping Dogs",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.3",
+      "last_updated": "11/28/2026",
+      "status": "",
+      "project_url": "https://github.com/BanhMi93P/sleeping-dogs-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -5003,34 +5301,46 @@
     {
       "name": "🟢 Sonic & All-Stars Racing Transformed",
       "category": "Microsoft Xbox 360",
-      "version": "1.0.0",
-      "last_updated": "22/11/2026",
+      "version": "1.0.1",
+      "last_updated": "23/11/2026",
       "status": "",
       "project_url": "https://github.com/ChanseyIsTheBest/sasrt-nx",
-      "discussion_url": "",
+      "discussion_url": "https://gbatemp.net/threads/sonic-all-stars-racing-transformed-xbox-360-ver-switch-port.686820/unread",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Sonic the Hedgehog 4: Episode 1",
+      "name": "🟢 Sonic & SEGA All-Stars Racing",
       "category": "Microsoft Xbox 360",
-      "version": "1.0",
-      "last_updated": "20/11/2026",
+      "version": "1.0.0",
+      "last_updated": "28/11/2026",
       "status": "",
-      "project_url": "https://github.com/FurryLilManChild/S4ep1-nx",
-      "discussion_url": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/ssasr-nx",
+      "discussion_url": "https://gbatemp.net/threads/sonic-sega-all-stars-racing-xbox-360-ver-switch-port.686999/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Sonic the Hedgehog 4: Episode 2",
+      "name": "🟢 Sonic Adventure 2",
       "category": "Microsoft Xbox 360",
-      "version": "0.5.1",
-      "last_updated": "22/11/2026",
+      "version": "1.0.8",
+      "last_updated": "24/11/2026",
       "status": "",
-      "project_url": "https://github.com/FurryLilManChild/S4ep2-XBLA-nx",
+      "project_url": "https://github.com/ChanseyIsTheBest/sa2-nx",
+      "discussion_url": "https://gbatemp.net/threads/sonic-adventure-2-xbox-360-ver-switch-port.685092/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Tekken 6",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.1",
+      "last_updated": "27/11/2026",
+      "status": "",
+      "project_url": "https://github.com/xsaja/tekken6-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -5049,61 +5359,13 @@
       "release_assets": []
     },
     {
-      "name": "🟢 The Sims 3",
+      "name": "🟢 Ultimate Marvel vs Capcom 3",
       "category": "Microsoft Xbox 360",
-      "version": "0.1.1",
-      "last_updated": "16/11/2026",
+      "version": "1.3",
+      "last_updated": "28/11/2026",
       "status": "",
-      "project_url": "https://github.com/Zumoly/sims3-nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 The Witcher 2: Definitive Edition",
-      "category": "Microsoft Xbox 360",
-      "version": "0.2.0",
-      "last_updated": "20/11/2026",
-      "status": "",
-      "project_url": "https://github.com/recomp-nx/tw2de_nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Timeshift",
-      "category": "Microsoft Xbox 360",
-      "version": "pre-release",
-      "last_updated": "22/11/2026",
-      "status": "🟩",
-      "project_url": "https://github.com/Vasin228/timeshift-nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Torchlight (GreenSwampDweller)",
-      "category": "Microsoft Xbox 360",
-      "version": "1.2.0",
-      "last_updated": "18/11/2026",
-      "status": "",
-      "project_url": "https://github.com/GreenSwampDweller/torchlight-rekindled",
-      "discussion_url": "https://gbatemp.net/threads/torchlight-rekindled-port-of-torchlight-2009-on-switch-android.685627/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Torchlight (liartes)",
-      "category": "Microsoft Xbox 360",
-      "version": "1.0.6",
-      "last_updated": "18/11/2026",
-      "status": "",
-      "project_url": "https://github.com/liartes/torchlight-nx",
-      "discussion_url": "",
+      "project_url": "https://github.com/woerldonz-pixel/UMVC3_NX",
+      "discussion_url": "https://gbatemp.net/threads/ultimate-marvel-vs-capcom-3-nx-xbox-360-ver.686870/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -5111,11 +5373,35 @@
     {
       "name": "🟢 X-Men Origins: Wolverine - Uncaged Edition",
       "category": "Microsoft Xbox 360",
-      "version": "0.1.16",
-      "last_updated": "22/11/2026",
+      "version": "0.1.34s",
+      "last_updated": "28/11/2026",
       "status": "",
       "project_url": "https://github.com/ramonDias07/XMOW-nx",
-      "discussion_url": "",
+      "discussion_url": "https://gbatemp.net/threads/release-x-men-origins-wolverine-for-nintendo-switch-xmow-nx.686816/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Zuma",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.2",
+      "last_updated": "24/11/2026",
+      "status": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/zuma-nx",
+      "discussion_url": "https://gbatemp.net/threads/zuma-zumas-revenge-xbox-360-ver-switch-port.685928/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Zuma's Revenge",
+      "category": "Microsoft Xbox 360",
+      "version": "1.0.2",
+      "last_updated": "25/11/2026",
+      "status": "",
+      "project_url": "https://github.com/ChanseyIsTheBest/zumasrevenge-nx",
+      "discussion_url": "https://gbatemp.net/threads/zuma-zumas-revenge-xbox-360-ver-switch-port.685928/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -5145,7 +5431,7 @@
       "release_assets": []
     },
     {
-      "name": "🟢 The Legend of Zelda: Ocarina of Time 3D",
+      "name": "The Legend of Zelda: Ocarina of Time 3D",
       "category": "Nintendo 3DS",
       "version": "0.2.7",
       "last_updated": "16/11/2026",
@@ -5241,6 +5527,18 @@
       "release_assets": []
     },
     {
+      "name": "GoldenEye 007",
+      "category": "Nintendo 64",
+      "version": "0.4.0",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/christphe/project-dam-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Mario Kart 64",
       "category": "Nintendo 64",
       "version": "1.0.0",
@@ -5296,6 +5594,18 @@
       "status": "",
       "project_url": "https://github.com/perfect-dark-pc-port/perfect_dark/",
       "discussion_url": "https://gbatemp.net/threads/perfect-dark-switch-port.663322/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Star Wars: Rogue Squadron",
+      "category": "Nintendo 64",
+      "version": "1.0.1",
+      "last_updated": "19/11/2026",
+      "status": "",
+      "project_url": "https://github.com/FurryLilManChild/rs64-nx",
+      "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -5421,22 +5731,10 @@
       "release_assets": []
     },
     {
-      "name": "🟢 GoldenEye 007",
-      "category": "Nintendo 64",
-      "version": "0.4.0",
-      "last_updated": "21/11/2026",
-      "status": "",
-      "project_url": "https://github.com/christphe/project-dam-nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "🟢 Mystical Ninja Starring Goemon",
       "category": "Nintendo 64",
-      "version": "1.0.0-alpha.1",
-      "last_updated": "23/11/2026",
+      "version": "1.1.1-alpha.1",
+      "last_updated": "29/11/2026",
       "status": "",
       "project_url": "https://github.com/guiwege/goemon64recomp-nx",
       "discussion_url": "",
@@ -5445,24 +5743,24 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Snowboard Kids 2",
+      "name": "🟢 Pokémon Stadium Trilogy",
       "category": "Nintendo 64",
-      "version": "1.1.0",
-      "last_updated": "18/11/2026",
+      "version": "1.0.0",
+      "last_updated": "27/11/2026",
       "status": "",
-      "project_url": "https://github.com/D35P4C1T0/snowboardkids2-recomp-switch",
-      "discussion_url": "",
+      "project_url": "https://github.com/clearmoon247/kyujo-trilogy",
+      "discussion_url": "https://gbatemp.net/threads/release-pokemon-stadium-trilogy-switch-port.686992/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Star Wars: Rogue Squadron",
+      "name": "🟢 Snowboard Kids 2",
       "category": "Nintendo 64",
-      "version": "1.0.1",
-      "last_updated": "19/11/2026",
+      "version": "1.2.0",
+      "last_updated": "26/11/2026",
       "status": "",
-      "project_url": "https://github.com/FurryLilManChild/rs64-nx",
+      "project_url": "https://github.com/D35P4C1T0/snowboardkids2-recomp-switch",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -5481,19 +5779,19 @@
       "release_assets": []
     },
     {
-      "name": "Pokemon Gen 2",
-      "category": "Nintendo Gameboy",
-      "version": "0.8.58",
-      "last_updated": "12/11/2026",
+      "name": "🟢 Sonic Rush",
+      "category": "Nintendo DS",
+      "version": "0.5.0",
+      "last_updated": "23/11/2026",
       "status": "",
-      "project_url": "https://github.com/UNDERdecoded/Gen2Recomped",
+      "project_url": "https://github.com/FurryLilManChild/SonicRush-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Pokemon Gen 1",
+      "name": "Pokémon Gen 1",
       "category": "Nintendo Gameboy",
       "version": "0.4.8",
       "last_updated": "16/11/2026",
@@ -5505,7 +5803,19 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Pokemon Pinball",
+      "name": "🟢 Pokémon Gen 2",
+      "category": "Nintendo Gameboy",
+      "version": "0.8.62",
+      "last_updated": "29/11/2026",
+      "status": "",
+      "project_url": "https://github.com/UNDERdecoded/Gen2Recomped",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Pokémon Pinball",
       "category": "Nintendo Gameboy",
       "version": "0.2.0",
       "last_updated": "24/11/2026",
@@ -5517,24 +5827,36 @@
       "release_assets": []
     },
     {
-      "name": "Mario Kart: Super Circuit",
+      "name": "Medabots: Rokusho and Metabee",
       "category": "Nintendo Gameboy Advance",
-      "version": "0.3.0",
-      "last_updated": "25/11/2026",
+      "version": "0.2.0",
+      "last_updated": "18/11/2026",
       "status": "",
-      "project_url": "https://github.com/Niecks90/mksc-nx",
-      "discussion_url": "",
+      "project_url": "https://github.com/Niecks90/medabots-nx",
+      "discussion_url": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10950792",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "Pokemon: FullDex",
+      "name": "Metroid: Zero Mission",
       "category": "Nintendo Gameboy Advance",
-      "version": "1.6",
-      "last_updated": "16/11/2026",
+      "version": "1.4",
+      "last_updated": "19/11/2026",
       "status": "",
-      "project_url": "https://github.com/mamesj/pokemon-fulldex/releases/tag/all-games-v2",
+      "project_url": "https://github.com/JJTapiaXX/Metroid-Zero-Mission-NX",
+      "discussion_url": "https://gbatemp.net/threads/metroid-zero-mission-nx.685276/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Sonic Advance",
+      "category": "Nintendo Gameboy Advance",
+      "version": "0.5.0",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/FurryLilManChild/SonAdvance-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -5553,18 +5875,6 @@
       "release_assets": []
     },
     {
-      "name": "The Legend of Zelda: The Minish Cap (Alexgg1014)",
-      "category": "Nintendo Gameboy Advance",
-      "version": "2.0.1",
-      "last_updated": "17/10/2026",
-      "status": "",
-      "project_url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
-      "discussion_url": "https://gbatemp.net/threads/release-the-minish-cap-aleks-ultimate-nx-edition-dual-screen-flip-grip-support-touch-retroachievements.683892/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "The Legend of Zelda: The Minish Cap (HayatoG)",
       "category": "Nintendo Gameboy Advance",
       "version": "v0.25",
@@ -5577,37 +5887,49 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Medabots: Rokusho and Metabee",
+      "name": "🟢 Mario Kart: Super Circuit",
       "category": "Nintendo Gameboy Advance",
-      "version": "0.2.0",
-      "last_updated": "18/11/2026",
+      "version": "0.3.0",
+      "last_updated": "25/11/2026",
       "status": "",
-      "project_url": "https://github.com/Niecks90/medabots-nx",
-      "discussion_url": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10950792",
+      "project_url": "https://github.com/Niecks90/mksc-nx",
+      "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Metroid: Zero Mission",
-      "category": "Nintendo Gameboy Advance",
-      "version": "1.4",
-      "last_updated": "19/11/2026",
-      "status": "",
-      "project_url": "https://github.com/JJTapiaXX/Metroid-Zero-Mission-NX",
-      "discussion_url": "https://gbatemp.net/threads/metroid-zero-mission-nx.685276/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Sonic Advance",
+      "name": "🟢 Pokémon Emerald",
       "category": "Nintendo Gameboy Advance",
       "version": "0.5.0",
-      "last_updated": "21/11/2026",
+      "last_updated": "26/11/2026",
       "status": "",
-      "project_url": "https://github.com/FurryLilManChild/SonAdvance-nx",
+      "project_url": "https://github.com/eonlynx/emerald-nx",
+      "discussion_url": "https://gbatemp.net/threads/release-emerald-nx-native-pokemon-emerald-port-for-nintendo-switch-3d-voxel-mode-single-screen-ui-720p-1080p.686974/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Pokémon: FullDex",
+      "category": "Nintendo Gameboy Advance",
+      "version": "1.8",
+      "last_updated": "16/11/2026",
+      "status": "",
+      "project_url": "https://github.com/mamesj/fulldex",
       "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 The Legend of Zelda: The Minish Cap (Alexgg1014)",
+      "category": "Nintendo Gameboy Advance",
+      "version": "2.0.2",
+      "last_updated": "27/11/2026",
+      "status": "",
+      "project_url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
+      "discussion_url": "https://gbatemp.net/threads/release-the-minish-cap-aleks-ultimate-nx-edition-dual-screen-flip-grip-support-touch-retroachievements.683892/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -5709,6 +6031,18 @@
       "release_assets": []
     },
     {
+      "name": "Metroid Prime 2: Echoes",
+      "category": "Nintendo GameCube",
+      "version": "0.5.1",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/FurryLilManChild/MP2-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Super Mario Strikers",
       "category": "Nintendo GameCube",
       "version": "2.0.0",
@@ -5728,18 +6062,6 @@
       "status": "",
       "project_url": "https://github.com/KawaiiBunga/Melee-NX",
       "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "The Legend of Zelda: Twilight Princess (Alexgg1014)",
-      "category": "Nintendo GameCube",
-      "version": "1.1.3",
-      "last_updated": "09/11/2026",
-      "status": "",
-      "project_url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
-      "discussion_url": "https://gbatemp.net/threads/release-twilight-princess-on-switch-dusklight-aleks-ultimate-nx-edition-1-0-0-deko3d-pc-mods-co-op-cross-save.685740/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -5783,8 +6105,8 @@
     {
       "name": "🟢 Mario Kart: Double Dash!",
       "category": "Nintendo GameCube",
-      "version": "2.0.3",
-      "last_updated": "21/11/2026",
+      "version": "2.0.4",
+      "last_updated": "29/11/2026",
       "status": "",
       "project_url": "https://github.com/digdat0/mkdd-nx",
       "discussion_url": "https://gbatemp.net/threads/mario-kart-double-dash-nx-switch-port.685843/",
@@ -5796,7 +6118,7 @@
       "name": "🟢 Metal Gear Solid: The Twin Snakes",
       "category": "Nintendo GameCube",
       "version": "pre-release",
-      "last_updated": "22/11/2026",
+      "last_updated": "30/11/2026",
       "status": "",
       "project_url": "https://github.com/ramonDias07/MGSTTS-nx",
       "discussion_url": "https://gbatemp.net/threads/wip-metal-gear-solid-the-twin-snakes-for-nintendo-switch-mgstts-nx.686817/",
@@ -5805,12 +6127,12 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Metroid Prime 2: Echoes",
+      "name": "🟢 Phantasy Star Online Episode I & II Plus",
       "category": "Nintendo GameCube",
-      "version": "0.5.1",
-      "last_updated": "21/11/2026",
+      "version": "1.1.1",
+      "last_updated": "27/11/2026",
       "status": "",
-      "project_url": "https://github.com/FurryLilManChild/MP2-nx",
+      "project_url": "https://github.com/FurryLilManChild/PSOPlus-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -5819,11 +6141,11 @@
     {
       "name": "🟢 Sonic Riders",
       "category": "Nintendo GameCube",
-      "version": "0.9.0",
-      "last_updated": "20/11/2026",
+      "version": "0.10.2",
+      "last_updated": "26/11/2026",
       "status": "",
       "project_url": "https://github.com/teclilla18/sonic-riders-recomp",
-      "discussion_url": "https://gbatemp.net/threads/release-wip-sonic-riders-native-port-switch-pc-static-recompilation-needs-testers.685760/",
+      "discussion_url": "https://gbatemp.net/threads/release-sonic-riders-rebuilt-online-multiplayer-crossplay-are-here.686996/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -5831,11 +6153,23 @@
     {
       "name": "🟢 Starfox Adventures",
       "category": "Nintendo GameCube",
-      "version": "1.0.0",
-      "last_updated": "22/11/2026",
+      "version": "1.0.6",
+      "last_updated": "29/11/2026",
       "status": "",
       "project_url": "https://github.com/digdat0/sfa-nx",
-      "discussion_url": "",
+      "discussion_url": "https://gbatemp.net/threads/starfox-adventures-gamecube-port-of-foxhollow.686822/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 The Legend of Zelda: Twilight Princess (Alexgg1014)",
+      "category": "Nintendo GameCube",
+      "version": "1.1.5",
+      "last_updated": "29/11/2026",
+      "status": "",
+      "project_url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
+      "discussion_url": "https://gbatemp.net/threads/release-twilight-princess-on-switch-dusklight-aleks-ultimate-nx-edition-1-0-0-deko3d-pc-mods-co-op-cross-save.685740/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -5844,7 +6178,7 @@
       "name": "🟢 The SpongeBob SquarePants Movie",
       "category": "Nintendo GameCube",
       "version": "released",
-      "last_updated": "23/11/2026",
+      "last_updated": "24/11/2026",
       "status": "",
       "project_url": "https://github.com/csskillbad/Spongebob_movie-switch",
       "discussion_url": "",
@@ -5865,7 +6199,7 @@
       "release_assets": []
     },
     {
-      "name": "🟢 New Super Mario Bros. Wii (schuler-ph)",
+      "name": "New Super Mario Bros. Wii (schuler-ph)",
       "category": "Nintendo Wii",
       "version": "0.2.0",
       "last_updated": "22/11/2026",
@@ -5879,8 +6213,8 @@
     {
       "name": "🟢 New Super Mario Bros. Wii (timschneeb)",
       "category": "Nintendo Wii",
-      "version": "1.0.0",
-      "last_updated": "20/11/2026",
+      "version": "1.3.0",
+      "last_updated": "27/11/2026",
       "status": "",
       "project_url": "https://github.com/timschneeb/nsmbw-nx",
       "discussion_url": "https://gbatemp.net/threads/port-new-super-mario-bros-wii-for-switch-with-newersmbw-mod-support.686745/",
@@ -5891,8 +6225,8 @@
     {
       "name": "🟢 Super Paper Mario",
       "category": "Nintendo Wii",
-      "version": "0.5.0",
-      "last_updated": "16/11/2026",
+      "version": "0.5.2",
+      "last_updated": "27/11/2026",
       "status": "",
       "project_url": "https://github.com/Eladerino/spm-nx",
       "discussion_url": "",
@@ -5915,7 +6249,7 @@
     {
       "name": "🟢 Splinter Cell: Blacklist",
       "category": "Nintendo Wii U",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "last_updated": "30/11/2026",
       "status": "",
       "project_url": "https://github.com/itouchdennis/scbl-nx",
@@ -5951,8 +6285,8 @@
     {
       "name": "🟢 Sonic Adventure",
       "category": "Sega Dreamcast",
-      "version": "0.5.0",
-      "last_updated": "22/11/2026",
+      "version": "1.0.0",
+      "last_updated": "26/11/2026",
       "status": "",
       "project_url": "https://github.com/FurryLilManChild/SonicAdventureRe-NX",
       "discussion_url": "",
@@ -5961,12 +6295,48 @@
       "release_assets": []
     },
     {
-      "name": "---",
+      "name": "Arcus Odyssey",
       "category": "Sega Genesis",
-      "version": "---",
-      "last_updated": "---",
-      "status": "---",
-      "project_url": "",
+      "version": "1.0.0",
+      "last_updated": "16/11/2026",
+      "status": "",
+      "project_url": "https://github.com/sixtyeightk/AODX-Recomp",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Mickey & Donald Collection",
+      "category": "Sega Genesis",
+      "version": "1.1.2",
+      "last_updated": "17/11/2026",
+      "status": "",
+      "project_url": "https://github.com/simplePsyduck/MickeyAndDonaldCollection-NX",
+      "discussion_url": "https://gbatemp.net/threads/mickey-donald-collection-castle-of-illusion-quackshot-world-of-illusion.686415/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Ristar",
+      "category": "Sega Genesis",
+      "version": "beta-v1",
+      "last_updated": "17/11/2026",
+      "status": "",
+      "project_url": "https://github.com/simplePsyduck/Ristar_nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Tiny Toon Adventures: Buster's Hidden Treasure",
+      "category": "Sega Genesis",
+      "version": "v1.0",
+      "last_updated": "17/11/2026",
+      "status": "",
+      "project_url": "https://github.com/simplePsyduck/BustersHiddenTreasure-NX",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -5985,48 +6355,24 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Arcus Odyssey",
-      "category": "Sega Genesis",
-      "version": "1.0.0",
-      "last_updated": "16/11/2026",
-      "status": "",
-      "project_url": "https://github.com/sixtyeightk/AODX-Recomp",
+      "name": "---",
+      "category": "Sega Saturn",
+      "version": "---",
+      "last_updated": "---",
+      "status": "---",
+      "project_url": "",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Mickey & Donald Collection",
-      "category": "Sega Genesis",
-      "version": "1.1.2",
-      "last_updated": "17/11/2026",
+      "name": "🟢 Sonic 3D Blast",
+      "category": "Sega Saturn",
+      "version": "1.0",
+      "last_updated": "25/11/2026",
       "status": "",
-      "project_url": "https://github.com/simplePsyduck/MickeyAndDonaldCollection-NX",
-      "discussion_url": "https://gbatemp.net/threads/mickey-donald-collection-castle-of-illusion-quackshot-world-of-illusion.686415/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Ristar",
-      "category": "Sega Genesis",
-      "version": "beta-v1",
-      "last_updated": "17/11/2026",
-      "status": "",
-      "project_url": "https://github.com/simplePsyduck/Ristar_nx",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Tiny Toon Adventures: Buster's Hidden Treasure",
-      "category": "Sega Genesis",
-      "version": "v1.0",
-      "last_updated": "17/11/2026",
-      "status": "",
-      "project_url": "https://github.com/simplePsyduck/BustersHiddenTreasure-NX",
+      "project_url": "https://github.com/simplePsyduck/OpenSpinDrift_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -6069,18 +6415,6 @@
       "release_assets": []
     },
     {
-      "name": "Tekken 3",
-      "category": "Sony Playstation",
-      "version": "1.3",
-      "last_updated": "08/11/2026",
-      "status": "",
-      "project_url": "https://github.com/markaurel13/tekken3-nx",
-      "discussion_url": "https://gbatemp.net/threads/tekken-3-definitive-edition-native-port.686192/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "WipEout",
       "category": "Sony Playstation",
       "version": "released",
@@ -6088,6 +6422,30 @@
       "status": "",
       "project_url": "https://github.com/emuman100/wipeout-rewrite-nintendo-switch-homebrew",
       "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Castlevania: Symphony of the Night",
+      "category": "Sony Playstation",
+      "version": "0.8.128",
+      "last_updated": "26/11/2026",
+      "status": "",
+      "project_url": "https://github.com/rashevskyv/sotn-decomp/tree/v0.8.128",
+      "discussion_url": "https://gbatemp.net/threads/castlevania-symphony-of-the-night-sotn-native.686948/#post-10956284",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Tekken 3",
+      "category": "Sony Playstation",
+      "version": "1.5.1",
+      "last_updated": "23/11/2026",
+      "status": "",
+      "project_url": "https://github.com/markaurel13/tekken3-nx",
+      "discussion_url": "https://gbatemp.net/threads/tekken-3-definitive-edition-native-port.686192/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -6105,6 +6463,18 @@
       "release_assets": []
     },
     {
+      "name": "Need for Speed: Hot Pursuit 2",
+      "category": "Sony Playstation 2",
+      "version": "1.0",
+      "last_updated": "18/11/2026",
+      "status": "",
+      "project_url": "https://github.com/HDErick/NFSHP2_Switch_Port",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "Rampage: Total Destruction",
       "category": "Sony Playstation 2",
       "version": "1.2.8",
@@ -6112,6 +6482,18 @@
       "status": "",
       "project_url": "https://github.com/jjmhalew/RampageRE",
       "discussion_url": "https://gbatemp.net/threads/rampage-total-destruction-port-with-optional-content-from-wii.685951/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Resident Evil Code: Veronica X",
+      "category": "Sony Playstation 2",
+      "version": "1.1",
+      "last_updated": "16/11/2026",
+      "status": "",
+      "project_url": "https://github.com/gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT",
+      "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -6132,7 +6514,7 @@
       "name": "🟢 Downhill Domination (marmota94)",
       "category": "Sony Playstation 2",
       "version": "0.8.10",
-      "last_updated": "20/11/2026",
+      "last_updated": "23/11/2026",
       "status": "",
       "project_url": "https://github.com/marmota94/downhill-revived",
       "discussion_url": "",
@@ -6143,8 +6525,8 @@
     {
       "name": "🟢 Dragonball Z: Budokai Tenkaichi 3",
       "category": "Sony Playstation 2",
-      "version": "2.0",
-      "last_updated": "20/11/2026",
+      "version": "2.1",
+      "last_updated": "29/11/2026",
       "status": "",
       "project_url": "https://gitlab.com/alexyt2021es/DBT-NX/-/blob/main/README_EN.md",
       "discussion_url": "",
@@ -6155,8 +6537,8 @@
     {
       "name": "🟢 Dragonball Z: Budokai Tenkaichi 4",
       "category": "Sony Playstation 2",
-      "version": "1.2",
-      "last_updated": "22/11/2026",
+      "version": "1.3",
+      "last_updated": "29/11/2026",
       "status": "",
       "project_url": "https://gitlab.com/alexyt2021es/Tenkaichi4-NX/-/blob/main/README_EN.md",
       "discussion_url": "",
@@ -6167,8 +6549,8 @@
     {
       "name": "🟢 Jak and Daxter Trilogy",
       "category": "Sony Playstation 2",
-      "version": "1.1.3-beta",
-      "last_updated": "19/11/2026",
+      "version": "1.1.4-beta",
+      "last_updated": "23/11/2026",
       "status": "",
       "project_url": "https://github.com/fildicio/jak-project-switch",
       "discussion_url": "https://gbatemp.net/threads/opengoal-port-on-nintendo-switch.684945/",
@@ -6177,24 +6559,12 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Need for Speed: Hot Pursuit 2",
+      "name": "🟢 Resident Evil Outbreak",
       "category": "Sony Playstation 2",
-      "version": "1.0",
-      "last_updated": "18/11/2026",
+      "version": "1.0.0",
+      "last_updated": "27/11/2026",
       "status": "",
-      "project_url": "https://github.com/HDErick/NFSHP2_Switch_Port",
-      "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Resident Evil Code: Veronica X",
-      "category": "Sony Playstation 2",
-      "version": "1.1",
-      "last_updated": "16/11/2026",
-      "status": "",
-      "project_url": "https://github.com/gerisson1996/RESIDENT-CODE-VERONICA-NX-PORT",
+      "project_url": "https://gitlab.com/alexyt2021es/REO-NX",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -6203,8 +6573,8 @@
     {
       "name": "🟢 Shadow of the Colossus",
       "category": "Sony Playstation 2",
-      "version": "released",
-      "last_updated": "21/11/2026",
+      "version": "0.2.0",
+      "last_updated": "25/11/2026",
       "status": "",
       "project_url": "https://github.com/lemasterxar5/celosia-nx",
       "discussion_url": "",
@@ -6215,10 +6585,22 @@
     {
       "name": "🟢 Sly Cooper",
       "category": "Sony Playstation 2",
-      "version": "0.2.144",
-      "last_updated": "22/11/2026",
+      "version": "0.4.165",
+      "last_updated": "29/11/2026",
       "status": "",
       "project_url": "https://github.com/FridiNaTor1/SafeHouse",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "🟢 Twisted Metal: Black",
+      "category": "Sony Playstation 2",
+      "version": "1.0.0",
+      "last_updated": "23/11/2026",
+      "status": "",
+      "project_url": "https://gitlab.com/alexyt2021es/TMB-NX",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
@@ -6261,13 +6643,37 @@
       "release_assets": []
     },
     {
+      "name": "🟢 Dragons Crown Pro",
+      "category": "Sony Playstation Vita",
+      "version": "1.0.0",
+      "last_updated": "24/11/2026",
+      "status": "",
+      "project_url": "https://github.com/DevCrashDay/dragons-crown-pro-nx",
+      "discussion_url": "",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "🟢 God of War Collection",
       "category": "Sony Playstation Vita",
-      "version": "v1.3",
-      "last_updated": "18/11/2026",
+      "version": "v1.4",
+      "last_updated": "23/11/2026",
       "status": "",
       "project_url": "https://github.com/gerisson1996/gow-collection-nx",
       "discussion_url": "https://gbatemp.net/threads/release-god-of-war-collection-nx-v1-2-native-switch-port-of-god-of-war-i-ii-ps-vita-static-recompilation.686632/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Disney's Magical Quest Trilogy",
+      "category": "Super Nintendo Entertainment System",
+      "version": "beta-v1",
+      "last_updated": "17/11/2026",
+      "status": "",
+      "project_url": "https://github.com/simplePsyduck/MagicalQuestTrilogy-NX",
+      "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -6297,18 +6703,6 @@
       "release_assets": []
     },
     {
-      "name": "Donkey Kong Country 2",
-      "category": "Super Nintendo Entertainment System",
-      "version": "0.0.5-NX",
-      "last_updated": "09/09/2026",
-      "status": "",
-      "project_url": "https://github.com/souldbminerr/DKC2Recomp-NX",
-      "discussion_url": "https://gbatemp.net/threads/donkey-kong-country-trilogy-port-16-9-widescreen-2-player-support.684319/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
       "name": "Donkey Kong Country 3 (1weell)",
       "category": "Super Nintendo Entertainment System",
       "version": "1.1",
@@ -6316,18 +6710,6 @@
       "status": "",
       "project_url": "https://github.com/1weell/DKC2Recomp-Switch",
       "discussion_url": "",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "Donkey Kong Country 3 (souldbminerr)",
-      "category": "Super Nintendo Entertainment System",
-      "version": "0.0.5-NX1",
-      "last_updated": "30/09/2026",
-      "status": "",
-      "project_url": "https://github.com/souldbminerr/DKC3Recomp-NX",
-      "discussion_url": "https://gbatemp.net/threads/donkey-kong-country-trilogy-port-16-9-widescreen-2-player-support.684319/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -6345,13 +6727,13 @@
       "release_assets": []
     },
     {
-      "name": "Illusion of Gaia",
+      "name": "Mega Man X",
       "category": "Super Nintendo Entertainment System",
-      "version": "1.0.0",
-      "last_updated": "16/10/2026",
+      "version": "1.3.0",
+      "last_updated": "18/11/2026",
       "status": "",
-      "project_url": "https://github.com/mrOt4/babel-recomp",
-      "discussion_url": "",
+      "project_url": "https://github.com/Thorhax/MegaManX-NX",
+      "discussion_url": "https://gbatemp.net/threads/megaman-x-recomp-nx.685184/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
@@ -6369,6 +6751,30 @@
       "release_assets": []
     },
     {
+      "name": "Super Mario All-Stars",
+      "category": "Super Nintendo Entertainment System",
+      "version": "1.1.2",
+      "last_updated": "21/11/2026",
+      "status": "",
+      "project_url": "https://github.com/simplePsyduck/SuperMarioAllStars-NX",
+      "discussion_url": "https://gbatemp.net/threads/super-mario-all-stars-for-nintendo-switch-true-widescreen-co-op-multiplayer-msu-1-support-cheats-achievements-more.686444/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
+      "name": "Super Mario World",
+      "category": "Super Nintendo Entertainment System",
+      "version": "1.0.2",
+      "last_updated": "22/11/2026",
+      "status": "",
+      "project_url": "https://gitlab.com/wiredlainn/wide-snes-NX",
+      "discussion_url": "https://gbatemp.net/threads/super-mario-world-16-9-wide-snes-port-for-the-nintendo-switch.686814/",
+      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
+      "latest_release": null,
+      "release_assets": []
+    },
+    {
       "name": "The Legend of Zelda: A Link to the Past",
       "category": "Super Nintendo Entertainment System",
       "version": "1.3.0",
@@ -6381,48 +6787,36 @@
       "release_assets": []
     },
     {
-      "name": "🟢 Disney's Magical Quest Trilogy",
+      "name": "🟢 Donkey Kong Country 2",
       "category": "Super Nintendo Entertainment System",
-      "version": "beta-v1",
-      "last_updated": "17/11/2026",
+      "version": "0.0.5.1-NX",
+      "last_updated": "27/11/2026",
       "status": "",
-      "project_url": "https://github.com/simplePsyduck/MagicalQuestTrilogy-NX",
-      "discussion_url": "",
+      "project_url": "https://github.com/souldbminerr/DKC2Recomp-NX",
+      "discussion_url": "https://gbatemp.net/threads/donkey-kong-country-trilogy-port-16-9-widescreen-2-player-support.684319/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Mega Man X",
+      "name": "🟢 Donkey Kong Country 3 (souldbminerr)",
       "category": "Super Nintendo Entertainment System",
-      "version": "1.3.0",
-      "last_updated": "18/11/2026",
+      "version": "0.0.5.1-NX1",
+      "last_updated": "28/11/2026",
       "status": "",
-      "project_url": "https://github.com/Thorhax/MegaManX-NX",
-      "discussion_url": "https://gbatemp.net/threads/megaman-x-recomp-nx.685184/",
+      "project_url": "https://github.com/souldbminerr/DKC3Recomp-NX",
+      "discussion_url": "https://gbatemp.net/threads/donkey-kong-country-trilogy-port-16-9-widescreen-2-player-support.684319/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
       "release_assets": []
     },
     {
-      "name": "🟢 Super Mario All-Stars",
+      "name": "🟢 Illusion of Gaia",
       "category": "Super Nintendo Entertainment System",
-      "version": "1.1.2",
-      "last_updated": "21/11/2026",
+      "version": "1.0.1",
+      "last_updated": "29/11/2026",
       "status": "",
-      "project_url": "https://github.com/simplePsyduck/SuperMarioAllStars-NX",
-      "discussion_url": "https://gbatemp.net/threads/super-mario-all-stars-for-nintendo-switch-true-widescreen-co-op-multiplayer-msu-1-support-cheats-achievements-more.686444/",
-      "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
-    },
-    {
-      "name": "🟢 Super Mario World",
-      "category": "Super Nintendo Entertainment System",
-      "version": "1.0.2",
-      "last_updated": "22/11/2026",
-      "status": "",
-      "project_url": "https://gitlab.com/wiredlainn/wide-snes-NX",
+      "project_url": "https://github.com/mrOt4/babel-recomp",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": null,
