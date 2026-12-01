@@ -1,5 +1,15 @@
 [
   {
+    "name": "Amateur Surgeon 4",
+    "category": "Android 32bit",
+    "version": "v1.0",
+    "last_updated": "19/11/2026",
+    "status": "",
+    "project_url": "https://github.com/simplePsyduck/AmatuerSurgeon4_nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
     "name": "Amazing Spider-Man 2",
     "category": "Android 32bit",
     "version": "1.0.0",
@@ -300,12 +310,32 @@
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
+    "name": "SoulCalibur",
+    "category": "Android 32bit",
+    "version": "beta-v1",
+    "last_updated": "19/11/2026",
+    "status": "",
+    "project_url": "https://github.com/simplePsyduck/SoulCalibur_nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
     "name": "Space Hulk",
     "category": "Android 32bit",
     "version": "0.1.5",
     "last_updated": "06/11/2026",
     "status": "",
     "project_url": "https://github.com/liartes/spacehulk-nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "SSX",
+    "category": "Android 32bit",
+    "version": "released",
+    "last_updated": "19/11/2026",
+    "status": "",
+    "project_url": "https://github.com/maafeu/SSX-nx",
     "discussion_url": "",
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
@@ -1750,6 +1780,16 @@
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
+    "name": "The Simpsons: Tapped Out",
+    "category": "Android 64bit",
+    "version": "v0.1.0",
+    "last_updated": "21/11/2026",
+    "status": "",
+    "project_url": "https://github.com/neverlless/tsto-nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
     "name": "Ticket to Earth",
     "category": "Android 64bit",
     "version": "1.0.0",
@@ -2920,6 +2960,16 @@
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
+    "name": "FarCry 3",
+    "category": "Microsoft Xbox 360",
+    "version": "v1.0.0",
+    "last_updated": "22/11/2026",
+    "status": "",
+    "project_url": "https://github.com/plv890/F-Cry3-NX",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
     "name": "FarCry 4",
     "category": "Microsoft Xbox 360",
     "version": "pre-release",
@@ -3480,6 +3530,16 @@
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
+    "name": "🟢 Call of Duty: Advanced Warfare",
+    "category": "Microsoft Xbox 360",
+    "version": "v0.3.0",
+    "last_updated": "28/11/2026",
+    "status": "",
+    "project_url": "https://github.com/yassinsolim/aw-nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
     "name": "🟢 Call of Duty: Modern Warfare 2",
     "category": "Microsoft Xbox 360",
     "version": "1.0.3",
@@ -3567,6 +3627,16 @@
     "status": "",
     "project_url": "https://github.com/ChanseyIsTheBest/ilomilo-nx",
     "discussion_url": "https://gbatemp.net/threads/ilomilo-360-ver-switch-port.686923/",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "🟢 Import Tuner Challenge",
+    "category": "Microsoft Xbox 360",
+    "version": "v0.5.0",
+    "last_updated": "29/11/2026",
+    "status": "",
+    "project_url": "https://github.com/EN07Z/itc-nx",
+    "discussion_url": "",
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
@@ -3796,6 +3866,16 @@
     "last_updated": "16/11/2026",
     "status": "",
     "project_url": "https://github.com/JohnUzoka/TriAevum-Switch",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "🟢 Kid Icarus: Uprising",
+    "category": "Nintendo 3DS",
+    "version": "v0.1.2",
+    "last_updated": "25/11/2026",
+    "status": "",
+    "project_url": "https://github.com/Angle-Brackets/UprisingNX",
     "discussion_url": "",
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
@@ -4350,6 +4430,26 @@
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
+    "name": "🟢 F-Zero GX",
+    "category": "Nintendo GameCube",
+    "version": "released",
+    "last_updated": "30/11/2026",
+    "status": "",
+    "project_url": "https://github.com/Thaolia/FZeroGX-nx",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "🟢 Harvest Moon: Magical Melody",
+    "category": "Nintendo GameCube",
+    "version": "0.1.0",
+    "last_updated": "25/11/2026",
+    "status": "",
+    "project_url": "https://github.com/zxkzxx/HMMMGC-NX",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
     "name": "🟢 Mario Kart: Double Dash!",
     "category": "Nintendo GameCube",
     "version": "2.0.4",
@@ -4407,6 +4507,26 @@
     "status": "",
     "project_url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
     "discussion_url": "https://gbatemp.net/threads/release-twilight-princess-on-switch-dusklight-aleks-ultimate-nx-edition-1-0-0-deko3d-pc-mods-co-op-cross-save.685740/",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "🟢 The Lord of the Rings: The Return of the King",
+    "category": "Nintendo GameCube",
+    "version": "0.1.0",
+    "last_updated": "29/11/2026",
+    "status": "",
+    "project_url": "https://github.com/NiceneNerd/Reditus-Regis-NX",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "🟢 The Lord of the Rings: The Two Towers",
+    "category": "Nintendo GameCube",
+    "version": "0.1.0",
+    "last_updated": "29/11/2026",
+    "status": "",
+    "project_url": "https://github.com/NiceneNerd/Turres-Duae-NX",
+    "discussion_url": "",
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
@@ -4560,6 +4680,16 @@
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
   {
+    "name": "🟢 Knuckles Chaotix",
+    "category": "Sega Genesis",
+    "version": "1.0.3",
+    "last_updated": "24/11/2026",
+    "status": "",
+    "project_url": "https://github.com/Thorhax/ChaotixRecompiled",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
     "name": "---",
     "category": "Sega Saturn",
     "version": "---",
@@ -4686,6 +4816,16 @@
     "last_updated": "16/10/2026",
     "status": "",
     "project_url": "https://github.com/matthewperiut/night100",
+    "discussion_url": "",
+    "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
+  },
+  {
+    "name": "🟢 Crash Tag Team Racing",
+    "category": "Sony Playstation 2",
+    "version": "0.1.0",
+    "last_updated": "29/11/2026",
+    "status": "",
+    "project_url": "https://github.com/Eladerino/cttr-nx",
     "discussion_url": "",
     "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md"
   },
