@@ -48,7 +48,7 @@
           "filename": "tasm2_nx.nro",
           "download_url": "https://github.com/boraeskicioglu/tasm2_nx/releases/download/1.0.0/tasm2_nx.nro",
           "size": 4150070,
-          "downloads": 512,
+          "downloads": 513,
           "type": ".nro"
         }
       ]
@@ -123,7 +123,7 @@
           "filename": "abstarwars2_nx.nro",
           "download_url": "https://github.com/markaurel13/abstarwars2_nx/releases/download/1.0.2/abstarwars2_nx.nro",
           "size": 4208681,
-          "downloads": 203,
+          "downloads": 204,
           "type": ".nro"
         }
       ]
@@ -173,7 +173,7 @@
           "filename": "a6_nx.nro",
           "download_url": "https://github.com/7UNC46/a6_nx/releases/download/0.8.0/a6_nx.nro",
           "size": 4082547,
-          "downloads": 42,
+          "downloads": 43,
           "type": ".nro"
         }
       ]
@@ -362,14 +362,14 @@
           "filename": "dantheman_nx-0.2.0.zip",
           "download_url": "https://github.com/hazevauks/dantheman_nx/releases/download/v0.2.0/dantheman_nx-0.2.0.zip",
           "size": 2970395,
-          "downloads": 87,
+          "downloads": 88,
           "type": ".zip"
         },
         {
           "filename": "dantheman_nx.nro",
           "download_url": "https://github.com/hazevauks/dantheman_nx/releases/download/v0.2.0/dantheman_nx.nro",
           "size": 4062868,
-          "downloads": 58,
+          "downloads": 59,
           "type": ".nro"
         }
       ]
@@ -394,7 +394,7 @@
           "filename": "tdkr_nx-release.1.1.0.zip",
           "download_url": "https://github.com/lemasterxar5/tdkr_nx/releases/download/1.1.0/tdkr_nx-release.1.1.0.zip",
           "size": 2997106,
-          "downloads": 150,
+          "downloads": 151,
           "type": ".zip"
         }
       ]
@@ -419,7 +419,7 @@
           "filename": "deadspace_nx-0.1.5.zip",
           "download_url": "https://github.com/hazevauks/deadspace_nx/releases/download/v0.1.5/deadspace_nx-0.1.5.zip",
           "size": 2956445,
-          "downloads": 181,
+          "downloads": 182,
           "type": ".zip"
         },
         {
@@ -476,7 +476,7 @@
           "filename": "ducktales_nx.nro",
           "download_url": "https://github.com/Thorhax/Ducktales-NX/releases/download/v1.3.0/ducktales_nx.nro",
           "size": 4061583,
-          "downloads": 284,
+          "downloads": 285,
           "type": ".nro"
         }
       ]
@@ -526,7 +526,7 @@
           "filename": "JSR_NX.zip",
           "download_url": "https://github.com/lemasterxar5/jet-set-radio-nx/releases/download/1.2.0/JSR_NX.zip",
           "size": 2802488,
-          "downloads": 237,
+          "downloads": 239,
           "type": ".zip"
         }
       ]
@@ -626,7 +626,7 @@
           "filename": "nova3.nro",
           "download_url": "https://github.com/markaurel13/nova3-nx/releases/download/1.0.1/nova3.nro",
           "size": 4138677,
-          "downloads": 230,
+          "downloads": 232,
           "type": ".nro"
         }
       ]
@@ -651,14 +651,14 @@
           "filename": "NFSMostWanted2012-0.3.2-symbols.elf",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.3.2/NFSMostWanted2012-0.3.2-symbols.elf",
           "size": 12615664,
-          "downloads": 283,
+          "downloads": 297,
           "type": ".elf"
         },
         {
           "filename": "NFSMostWanted2012-0.3.2.zip",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.3.2/NFSMostWanted2012-0.3.2.zip",
           "size": 8049625,
-          "downloads": 583,
+          "downloads": 605,
           "type": ".zip"
         }
       ]
@@ -866,7 +866,7 @@
           "filename": "spacehulk_nx-v0.1.5.zip",
           "download_url": "https://github.com/liartes/spacehulk-nx/releases/download/0.1.5/spacehulk_nx-v0.1.5.zip",
           "size": 5953862,
-          "downloads": 47,
+          "downloads": 48,
           "type": ".zip"
         }
       ]
@@ -1065,21 +1065,8 @@
       "project_url": "https://github.com/simplePsyduck/CardWars_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.2",
-        "name": "v1.2 ~ Fionna & Cake Level 24 Fix",
-        "url": "https://github.com/simplePsyduck/CardWars_nx/releases/tag/v1.2",
-        "published_at": "2026-12-03T19:15:42Z"
-      },
-      "release_assets": [
-        {
-          "filename": "cardwars_nx.nro",
-          "download_url": "https://github.com/simplePsyduck/CardWars_nx/releases/download/v1.2/cardwars_nx.nro",
-          "size": 4254191,
-          "downloads": 41,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Dungeon Hunter",
@@ -1090,28 +1077,8 @@
       "project_url": "https://github.com/iqbalriz/dungeonhunter_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.1.0",
-        "name": "0.1.0",
-        "url": "https://github.com/iqbalriz/dungeonhunter_nx/releases/tag/0.1.0",
-        "published_at": "2026-11-28T15:37:51Z"
-      },
-      "release_assets": [
-        {
-          "filename": "dungeonhunter_nx.nro",
-          "download_url": "https://github.com/iqbalriz/dungeonhunter_nx/releases/download/0.1.0/dungeonhunter_nx.nro",
-          "size": 5047413,
-          "downloads": 7,
-          "type": ".nro"
-        },
-        {
-          "filename": "dungeonhunter_nx_0.1.0.zip",
-          "download_url": "https://github.com/iqbalriz/dungeonhunter_nx/releases/download/0.1.0/dungeonhunter_nx_0.1.0.zip",
-          "size": 3717787,
-          "downloads": 10,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Dungeon Hunter 2",
@@ -1122,28 +1089,8 @@
       "project_url": "https://github.com/iqbalriz/dungeonhunter2_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.1.0",
-        "name": "0.1.0",
-        "url": "https://github.com/iqbalriz/dungeonhunter2_nx/releases/tag/0.1.0",
-        "published_at": "2026-11-28T15:41:26Z"
-      },
-      "release_assets": [
-        {
-          "filename": "dungeonhunter2_nx.nro",
-          "download_url": "https://github.com/iqbalriz/dungeonhunter2_nx/releases/download/0.1.0/dungeonhunter2_nx.nro",
-          "size": 5544469,
-          "downloads": 7,
-          "type": ".nro"
-        },
-        {
-          "filename": "dungeonhunter2_nx_0.1.0.zip",
-          "download_url": "https://github.com/iqbalriz/dungeonhunter2_nx/releases/download/0.1.0/dungeonhunter2_nx_0.1.0.zip",
-          "size": 4090210,
-          "downloads": 14,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Gangstar: Miami Vindication",
@@ -1154,28 +1101,8 @@
       "project_url": "https://github.com/iqbalriz/gangstarmiami_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.1.0",
-        "name": "0.1.0",
-        "url": "https://github.com/iqbalriz/gangstarmiami_nx/releases/tag/0.1.0",
-        "published_at": "2026-11-27T13:27:53Z"
-      },
-      "release_assets": [
-        {
-          "filename": "gangstarmiami_nx.nro",
-          "download_url": "https://github.com/iqbalriz/gangstarmiami_nx/releases/download/0.1.0/gangstarmiami_nx.nro",
-          "size": 5075354,
-          "downloads": 6,
-          "type": ".nro"
-        },
-        {
-          "filename": "gangstarmiami_nx_0.1.0.zip",
-          "download_url": "https://github.com/iqbalriz/gangstarmiami_nx/releases/download/0.1.0/gangstarmiami_nx_0.1.0.zip",
-          "size": 3741996,
-          "downloads": 15,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 James Cameron's Avatar",
@@ -1186,28 +1113,8 @@
       "project_url": "https://github.com/iqbalriz/avatar_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.1.0",
-        "name": "0.1.0",
-        "url": "https://github.com/iqbalriz/avatar_nx/releases/tag/0.1.0",
-        "published_at": "2026-11-27T07:04:53Z"
-      },
-      "release_assets": [
-        {
-          "filename": "avatar_nx.nro",
-          "download_url": "https://github.com/iqbalriz/avatar_nx/releases/download/0.1.0/avatar_nx.nro",
-          "size": 5051848,
-          "downloads": 8,
-          "type": ".nro"
-        },
-        {
-          "filename": "avatar_nx_0.1.0.zip",
-          "download_url": "https://github.com/iqbalriz/avatar_nx/releases/download/0.1.0/avatar_nx_0.1.0.zip",
-          "size": 3723837,
-          "downloads": 9,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Modern Combat 2: Black Pegasus",
@@ -1218,21 +1125,8 @@
       "project_url": "https://github.com/mzy1996/mc2bp_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.0.0",
-        "name": "v1.0.0",
-        "url": "https://github.com/mzy1996/mc2bp_nx/releases/tag/v1.0.0",
-        "published_at": "2026-11-28T19:46:42Z"
-      },
-      "release_assets": [
-        {
-          "filename": "mc2bp_nx_v1.0.0.zip",
-          "download_url": "https://github.com/mzy1996/mc2bp_nx/releases/download/v1.0.0/mc2bp_nx_v1.0.0.zip",
-          "size": 93846146,
-          "downloads": 12,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Modern Combat: Sandstorm",
@@ -1243,28 +1137,8 @@
       "project_url": "https://github.com/iqbalriz/mcsandstorm_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.1.0",
-        "name": "0.1.0",
-        "url": "https://github.com/iqbalriz/mcsandstorm_nx/releases/tag/0.1.0",
-        "published_at": "2026-11-29T04:32:15Z"
-      },
-      "release_assets": [
-        {
-          "filename": "mcsandstorm_nx.nro",
-          "download_url": "https://github.com/iqbalriz/mcsandstorm_nx/releases/download/0.1.0/mcsandstorm_nx.nro",
-          "size": 5057003,
-          "downloads": 5,
-          "type": ".nro"
-        },
-        {
-          "filename": "mcsandstorm_nx_0.1.0.zip",
-          "download_url": "https://github.com/iqbalriz/mcsandstorm_nx/releases/download/0.1.0/mcsandstorm_nx_0.1.0.zip",
-          "size": 3726420,
-          "downloads": 13,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Pivvot",
@@ -1275,21 +1149,8 @@
       "project_url": "https://github.com/vipotaenko02/pivvot_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v0.9.0",
-        "name": "pivvot_nx 0.9.0",
-        "url": "https://github.com/vipotaenko02/pivvot_nx/releases/tag/v0.9.0",
-        "published_at": "2026-11-29T21:10:41Z"
-      },
-      "release_assets": [
-        {
-          "filename": "pivvot_nx.nro",
-          "download_url": "https://github.com/vipotaenko02/pivvot_nx/releases/download/v0.9.0/pivvot_nx.nro",
-          "size": 4134999,
-          "downloads": 5,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Adventures of Mana",
@@ -1300,28 +1161,8 @@
       "project_url": "https://github.com/NaGaa95/aom_nx",
       "discussion_url": "https://gbatemp.net/threads/adventures-of-mana-switch-port.682785/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.5",
-        "name": "aom_nx 1.0.5",
-        "url": "https://github.com/NaGaa95/aom_nx/releases/tag/1.0.5",
-        "published_at": "2026-12-03T18:01:21Z"
-      },
-      "release_assets": [
-        {
-          "filename": "aom_nx.nro",
-          "download_url": "https://github.com/NaGaa95/aom_nx/releases/download/1.0.5/aom_nx.nro",
-          "size": 7893667,
-          "downloads": 13,
-          "type": ".nro"
-        },
-        {
-          "filename": "aom_nx2.nro",
-          "download_url": "https://github.com/NaGaa95/aom_nx/releases/download/1.0.5/aom_nx2.nro",
-          "size": 20923043,
-          "downloads": 6,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "After Burner Climax",
@@ -1332,28 +1173,8 @@
       "project_url": "https://github.com/NaGaa95/abc_nx",
       "discussion_url": "https://gbatemp.net/threads/after-burner-climax-switch-port.682933/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.2",
-        "name": "abc_nx 1.0.2",
-        "url": "https://github.com/NaGaa95/abc_nx/releases/tag/1.0.2",
-        "published_at": "2026-12-03T18:11:07Z"
-      },
-      "release_assets": [
-        {
-          "filename": "abc_nx.nro",
-          "download_url": "https://github.com/NaGaa95/abc_nx/releases/download/1.0.2/abc_nx.nro",
-          "size": 19893455,
-          "downloads": 8,
-          "type": ".nro"
-        },
-        {
-          "filename": "abc_nx2.nro",
-          "download_url": "https://github.com/NaGaa95/abc_nx/releases/download/1.0.2/abc_nx2.nro",
-          "size": 32664783,
-          "downloads": 4,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Angry Birds 2",
@@ -1364,21 +1185,8 @@
       "project_url": "https://github.com/NaGaa95/angrybirds2_nx",
       "discussion_url": "https://gbatemp.net/threads/angry-birds-2-switch-port.683461/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.3",
-        "name": "angrybirds2_nx 1.0.3",
-        "url": "https://github.com/NaGaa95/angrybirds2_nx/releases/tag/1.0.3",
-        "published_at": "2026-11-03T20:34:30Z"
-      },
-      "release_assets": [
-        {
-          "filename": "angrybird2_nx.nro",
-          "download_url": "https://github.com/NaGaa95/angrybirds2_nx/releases/download/1.0.3/angrybird2_nx.nro",
-          "size": 6560615,
-          "downloads": 130,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Angry Birds Classic",
@@ -1389,21 +1197,8 @@
       "project_url": "https://github.com/ChanseyIsTheBest/angrybirdsclassic_nx",
       "discussion_url": "https://gbatemp.net/threads/angry-birds-classic-switch-port.682955/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.2",
-        "name": "1.0.2",
-        "url": "https://github.com/ChanseyIsTheBest/angrybirdsclassic_nx/releases/tag/1.0.2",
-        "published_at": "2026-09-24T11:21:12Z"
-      },
-      "release_assets": [
-        {
-          "filename": "angrybirdsclassic_nx.nro",
-          "download_url": "https://github.com/ChanseyIsTheBest/angrybirdsclassic_nx/releases/download/1.0.2/angrybirdsclassic_nx.nro",
-          "size": 6512503,
-          "downloads": 427,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Angry Birds Epic: All Stars",
@@ -1414,21 +1209,8 @@
       "project_url": "https://github.com/xflipperkast/angrybirdsas_nx",
       "discussion_url": "https://gbatemp.net/threads/angry-birds-epic-all-stars-switch-port.684031/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.0.4",
-        "name": "v1.0.4",
-        "url": "https://github.com/xflipperkast/angrybirdsas_nx/releases/tag/v1.0.4",
-        "published_at": "2026-08-30T11:26:54Z"
-      },
-      "release_assets": [
-        {
-          "filename": "angrybirdas_nx.nro",
-          "download_url": "https://github.com/xflipperkast/angrybirdsas_nx/releases/download/v1.0.4/angrybirdas_nx.nro",
-          "size": 6278863,
-          "downloads": 308,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Angry Birds Journey",
@@ -1439,21 +1221,8 @@
       "project_url": "https://github.com/NaGaa95/angrybirdsjourney_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.1",
-        "name": "angrybirdsjourney_nx 1.0.1",
-        "url": "https://github.com/NaGaa95/angrybirdsjourney_nx/releases/tag/1.0.1",
-        "published_at": "2026-11-03T20:34:32Z"
-      },
-      "release_assets": [
-        {
-          "filename": "angrybirdsjourney_nx.nro",
-          "download_url": "https://github.com/NaGaa95/angrybirdsjourney_nx/releases/download/1.0.1/angrybirdsjourney_nx.nro",
-          "size": 6612501,
-          "downloads": 28,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Angry Birds Reloaded",
@@ -1464,21 +1233,8 @@
       "project_url": "https://github.com/aks796/abreloaded_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "v1.0.0",
-        "url": "https://github.com/aks796/abreloaded_nx/releases/tag/1.0.0",
-        "published_at": "2026-08-31T07:23:01Z"
-      },
-      "release_assets": [
-        {
-          "filename": "abreloaded.zip",
-          "download_url": "https://github.com/aks796/abreloaded_nx/releases/download/1.0.0/abreloaded.zip",
-          "size": 3046380,
-          "downloads": 173,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Animal Crossing: Pocket Camp",
@@ -1489,21 +1245,8 @@
       "project_url": "https://github.com/NaGaa95/acpc_nx",
       "discussion_url": "https://gbatemp.net/threads/animal-crossing-pocket-camp-complete-switch-port.683187/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.2",
-        "name": "acpc_nx 1.0.2",
-        "url": "https://github.com/NaGaa95/acpc_nx/releases/tag/1.0.2",
-        "published_at": "2026-11-03T20:34:22Z"
-      },
-      "release_assets": [
-        {
-          "filename": "acpc_nx.nro",
-          "download_url": "https://github.com/NaGaa95/acpc_nx/releases/download/1.0.2/acpc_nx.nro",
-          "size": 6778276,
-          "downloads": 73,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Bad Piggies",
@@ -1514,21 +1257,8 @@
       "project_url": "https://github.com/ChanseyIsTheBest/badpiggies_nx",
       "discussion_url": "https://gbatemp.net/threads/bad-piggies-switch-port.683056/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.5",
-        "name": "1.0.5",
-        "url": "https://github.com/ChanseyIsTheBest/badpiggies_nx/releases/tag/1.0.5",
-        "published_at": "2026-09-23T03:44:58Z"
-      },
-      "release_assets": [
-        {
-          "filename": "badpiggies_nx.nro",
-          "download_url": "https://github.com/ChanseyIsTheBest/badpiggies_nx/releases/download/1.0.5/badpiggies_nx.nro",
-          "size": 6646661,
-          "downloads": 235,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Baldi's Basic Classic",
@@ -1539,21 +1269,8 @@
       "project_url": "https://github.com/ChanseyIsTheBest/baldi_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "1.0.0 initial release",
-        "url": "https://github.com/ChanseyIsTheBest/baldi_nx/releases/tag/1.0.0",
-        "published_at": "2026-08-15T22:55:13Z"
-      },
-      "release_assets": [
-        {
-          "filename": "baldi_nx.nro",
-          "download_url": "https://github.com/ChanseyIsTheBest/baldi_nx/releases/download/1.0.0/baldi_nx.nro",
-          "size": 6721976,
-          "downloads": 304,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Banana Kong",
@@ -1564,21 +1281,8 @@
       "project_url": "https://github.com/ChanseyIsTheBest/bananakong_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "1.0.0 initial release",
-        "url": "https://github.com/ChanseyIsTheBest/bananakong_nx/releases/tag/1.0.0",
-        "published_at": "2026-09-18T02:12:49Z"
-      },
-      "release_assets": [
-        {
-          "filename": "bananakong_nx.nro",
-          "download_url": "https://github.com/ChanseyIsTheBest/bananakong_nx/releases/download/1.0.0/bananakong_nx.nro",
-          "size": 6150686,
-          "downloads": 112,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Bloons Adventure Time TD",
