@@ -23,7 +23,7 @@
           "filename": "cardwars_nx.nro",
           "download_url": "https://github.com/simplePsyduck/CardWars_nx/releases/download/v1.2/cardwars_nx.nro",
           "size": 4254191,
-          "downloads": 90,
+          "downloads": 91,
           "type": ".nro"
         }
       ]
@@ -123,7 +123,7 @@
           "filename": "abforever_nx.zip",
           "download_url": "https://github.com/aks796/abforever_nx/releases/download/1.0.0/abforever_nx.zip",
           "size": 3075354,
-          "downloads": 157,
+          "downloads": 158,
           "type": ".zip"
         }
       ]
@@ -198,7 +198,7 @@
           "filename": "a6_nx.nro",
           "download_url": "https://github.com/7UNC46/a6_nx/releases/download/0.8.0/a6_nx.nro",
           "size": 4082547,
-          "downloads": 57,
+          "downloads": 58,
           "type": ".nro"
         }
       ]
@@ -476,7 +476,7 @@
           "filename": "deadspace_nx.nro",
           "download_url": "https://github.com/hazevauks/deadspace_nx/releases/download/v0.1.5/deadspace_nx.nro",
           "size": 4042343,
-          "downloads": 135,
+          "downloads": 136,
           "type": ".nro"
         }
       ]
@@ -526,7 +526,7 @@
           "filename": "ducktales_nx.nro",
           "download_url": "https://github.com/Thorhax/Ducktales-NX/releases/download/v1.3.0/ducktales_nx.nro",
           "size": 4061583,
-          "downloads": 306,
+          "downloads": 307,
           "type": ".nro"
         }
       ]
@@ -583,7 +583,7 @@
           "filename": "dungeonhunter2_nx.nro",
           "download_url": "https://github.com/iqbalriz/dungeonhunter2_nx/releases/download/0.1.0/dungeonhunter2_nx.nro",
           "size": 5544469,
-          "downloads": 11,
+          "downloads": 12,
           "type": ".nro"
         },
         {
@@ -811,7 +811,7 @@
           "filename": "mc3_nx.nro",
           "download_url": "https://github.com/Kaays/mc3_nx/releases/download/v1.0.1/mc3_nx.nro",
           "size": 5435339,
-          "downloads": 191,
+          "downloads": 192,
           "type": ".nro"
         }
       ]
@@ -893,7 +893,7 @@
           "filename": "nova_nx-1.0.0.zip",
           "download_url": "https://github.com/mzy1996/nova_nx/releases/download/v1.0.0/nova_nx-1.0.0.zip",
           "size": 29299060,
-          "downloads": 15,
+          "downloads": 16,
           "type": ".zip"
         }
       ]
@@ -943,21 +943,21 @@
           "filename": "NFSMostWanted2012-0.4.0-symbols.elf",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0-symbols.elf",
           "size": 15306344,
-          "downloads": 70,
+          "downloads": 76,
           "type": ".elf"
         },
         {
           "filename": "NFSMostWanted2012-0.4.0.nro",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.nro",
           "size": 12000173,
-          "downloads": 40,
+          "downloads": 41,
           "type": ".nro"
         },
         {
           "filename": "NFSMostWanted2012-0.4.0.zip",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.zip",
           "size": 5107662,
-          "downloads": 112,
+          "downloads": 117,
           "type": ".zip"
         }
       ]
@@ -1570,8 +1570,21 @@
       "project_url": "https://github.com/Kaays/warband_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.3",
+        "name": "warband_nx v1.0.3",
+        "url": "https://github.com/Kaays/warband_nx/releases/tag/v1.0.3",
+        "published_at": "2026-12-16T18:28:57Z"
+      },
+      "release_assets": [
+        {
+          "filename": "warband_nx.nro",
+          "download_url": "https://github.com/Kaays/warband_nx/releases/download/v1.0.3/warband_nx.nro",
+          "size": 7302608,
+          "downloads": 10,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "🟢 Rainbow Six: Shadow Vanguard",
