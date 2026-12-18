@@ -23,7 +23,7 @@
           "filename": "cardwars_nx.nro",
           "download_url": "https://github.com/simplePsyduck/CardWars_nx/releases/download/v1.2/cardwars_nx.nro",
           "size": 4254191,
-          "downloads": 94,
+          "downloads": 95,
           "type": ".nro"
         }
       ]
@@ -48,7 +48,7 @@
           "filename": "cwkingdom_nx.nro",
           "download_url": "https://github.com/simplePsyduck/cwkingdom_nx/releases/download/v1.0/cwkingdom_nx.nro",
           "size": 20024004,
-          "downloads": 31,
+          "downloads": 33,
           "type": ".nro"
         }
       ]
@@ -73,7 +73,7 @@
           "filename": "amateursurgeon4_nx.nro",
           "download_url": "https://github.com/simplePsyduck/AmateurSurgeon4_nx/releases/download/v1.0/amateursurgeon4_nx.nro",
           "size": 7967397,
-          "downloads": 9,
+          "downloads": 11,
           "type": ".nro"
         }
       ]
@@ -98,7 +98,7 @@
           "filename": "tasm2_nx.nro",
           "download_url": "https://github.com/boraeskicioglu/tasm2_nx/releases/download/1.0.0/tasm2_nx.nro",
           "size": 4150070,
-          "downloads": 591,
+          "downloads": 592,
           "type": ".nro"
         }
       ]
@@ -123,7 +123,7 @@
           "filename": "abforever_nx.zip",
           "download_url": "https://github.com/aks796/abforever_nx/releases/download/1.0.0/abforever_nx.zip",
           "size": 3075354,
-          "downloads": 159,
+          "downloads": 160,
           "type": ".zip"
         }
       ]
@@ -148,7 +148,7 @@
           "filename": "abstarwars2_nx.nro",
           "download_url": "https://github.com/markaurel13/abstarwars2_nx/releases/download/1.0.2/abstarwars2_nx.nro",
           "size": 4208681,
-          "downloads": 221,
+          "downloads": 222,
           "type": ".nro"
         }
       ]
@@ -198,7 +198,7 @@
           "filename": "a6_nx.nro",
           "download_url": "https://github.com/7UNC46/a6_nx/releases/download/0.8.0/a6_nx.nro",
           "size": 4082547,
-          "downloads": 58,
+          "downloads": 59,
           "type": ".nro"
         }
       ]
@@ -419,7 +419,7 @@
           "filename": "dantheman_nx.nro",
           "download_url": "https://github.com/hazevauks/dantheman_nx/releases/download/v0.2.0/dantheman_nx.nro",
           "size": 4062868,
-          "downloads": 64,
+          "downloads": 65,
           "type": ".nro"
         }
       ]
@@ -476,7 +476,7 @@
           "filename": "deadspace_nx.nro",
           "download_url": "https://github.com/hazevauks/deadspace_nx/releases/download/v0.1.5/deadspace_nx.nro",
           "size": 4042343,
-          "downloads": 136,
+          "downloads": 137,
           "type": ".nro"
         }
       ]
@@ -672,7 +672,7 @@
           "filename": "heroofsparta_nx.nro",
           "download_url": "https://github.com/iqbalriz/heroofsparta_nx/releases/download/0.1.0/heroofsparta_nx.nro",
           "size": 5053224,
-          "downloads": 5,
+          "downloads": 6,
           "type": ".nro"
         },
         {
@@ -943,21 +943,21 @@
           "filename": "NFSMostWanted2012-0.4.0-symbols.elf",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0-symbols.elf",
           "size": 15306344,
-          "downloads": 91,
+          "downloads": 92,
           "type": ".elf"
         },
         {
           "filename": "NFSMostWanted2012-0.4.0.nro",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.nro",
           "size": 12000173,
-          "downloads": 49,
+          "downloads": 50,
           "type": ".nro"
         },
         {
           "filename": "NFSMostWanted2012-0.4.0.zip",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.zip",
           "size": 5107662,
-          "downloads": 144,
+          "downloads": 149,
           "type": ".zip"
         }
       ]
@@ -1311,14 +1311,14 @@
           "filename": "teenytitans_nx.nro",
           "download_url": "https://github.com/iqbalriz/teenytitans_nx/releases/download/0.1.0/teenytitans_nx.nro",
           "size": 5609263,
-          "downloads": 44,
+          "downloads": 45,
           "type": ".nro"
         },
         {
           "filename": "teenytitans_nx_0.1.0.zip",
           "download_url": "https://github.com/iqbalriz/teenytitans_nx/releases/download/0.1.0/teenytitans_nx_0.1.0.zip",
           "size": 4130363,
-          "downloads": 54,
+          "downloads": 55,
           "type": ".zip"
         }
       ]
@@ -1442,7 +1442,7 @@
           "filename": "abrio_nx.zip",
           "download_url": "https://github.com/aks796/abrio_nx/releases/download/1.0.0/abrio_nx.zip",
           "size": 3078414,
-          "downloads": 35,
+          "downloads": 36,
           "type": ".zip"
         }
       ]
@@ -1467,7 +1467,7 @@
           "filename": "abseasons_nx.zip",
           "download_url": "https://github.com/aks796/abseasons_nx/releases/download/1.0.0/abseasons_nx.zip",
           "size": 3124958,
-          "downloads": 25,
+          "downloads": 28,
           "type": ".zip"
         }
       ]
@@ -1492,7 +1492,7 @@
           "filename": "abspace_nx.zip",
           "download_url": "https://github.com/aks796/abspace_nx/releases/download/1.1.0/abspace_nx.zip",
           "size": 4497923,
-          "downloads": 38,
+          "downloads": 39,
           "type": ".zip"
         },
         {
@@ -1581,7 +1581,7 @@
           "filename": "warband_nx.nro",
           "download_url": "https://github.com/Kaays/warband_nx/releases/download/v1.0.3/warband_nx.nro",
           "size": 7302608,
-          "downloads": 16,
+          "downloads": 17,
           "type": ".nro"
         }
       ]
