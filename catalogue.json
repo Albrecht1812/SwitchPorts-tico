@@ -23,7 +23,7 @@
           "filename": "cardwars_nx.nro",
           "download_url": "https://github.com/simplePsyduck/CardWars_nx/releases/download/v1.2/cardwars_nx.nro",
           "size": 4254191,
-          "downloads": 95,
+          "downloads": 96,
           "type": ".nro"
         }
       ]
@@ -501,7 +501,7 @@
           "filename": "dcr_sea_nx.zip",
           "download_url": "https://github.com/aks796/dcr_sea_nx/releases/download/1.0.2/dcr_sea_nx.zip",
           "size": 4911695,
-          "downloads": 108,
+          "downloads": 109,
           "type": ".zip"
         }
       ]
@@ -811,7 +811,7 @@
           "filename": "mc3_nx.nro",
           "download_url": "https://github.com/Kaays/mc3_nx/releases/download/v1.0.1/mc3_nx.nro",
           "size": 5435339,
-          "downloads": 196,
+          "downloads": 197,
           "type": ".nro"
         }
       ]
@@ -957,7 +957,7 @@
           "filename": "NFSMostWanted2012-0.4.0.zip",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.zip",
           "size": 5107662,
-          "downloads": 149,
+          "downloads": 150,
           "type": ".zip"
         }
       ]
@@ -4687,8 +4687,21 @@
       "project_url": "https://github.com/yassinsolim/aw-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v0.3.3",
+        "name": "v0.3.3",
+        "url": "https://github.com/yassinsolim/aw-nx/releases/tag/v0.3.3",
+        "published_at": "2026-12-11T21:23:36Z"
+      },
+      "release_assets": [
+        {
+          "filename": "aw-nx.nro",
+          "download_url": "https://github.com/yassinsolim/aw-nx/releases/download/v0.3.3/aw-nx.nro",
+          "size": 502750,
+          "downloads": 87,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Call of Duty: Black Ops II",
@@ -4699,8 +4712,35 @@
       "project_url": "https://github.com/AlvaroEPena/bo2-360-nx",
       "discussion_url": "https://gbatemp.net/threads/black-ops-ii-switch-port.686105/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "Release-1.1.0",
+        "name": "bo2-360-nx Release 1.1.0",
+        "url": "https://github.com/AlvaroEPena/bo2-360-nx/releases/tag/Release-1.1.0",
+        "published_at": "2026-11-04T01:02:44Z"
+      },
+      "release_assets": [
+        {
+          "filename": "bo2-360-nx-gamefiles-shader-extractor.zip",
+          "download_url": "https://github.com/AlvaroEPena/bo2-360-nx/releases/download/Release-1.1.0/bo2-360-nx-gamefiles-shader-extractor.zip",
+          "size": 16022186,
+          "downloads": 1558,
+          "type": ".zip"
+        },
+        {
+          "filename": "bo2-360-nx-release-1.1.0-switch+windows-build-kit.zip",
+          "download_url": "https://github.com/AlvaroEPena/bo2-360-nx/releases/download/Release-1.1.0/bo2-360-nx-release-1.1.0-switch%2Bwindows-build-kit.zip",
+          "size": 154119392,
+          "downloads": 1584,
+          "type": ".zip"
+        },
+        {
+          "filename": "bo2-360-nx-switch-PGO-NRO.zip",
+          "download_url": "https://github.com/AlvaroEPena/bo2-360-nx/releases/download/Release-1.1.0/bo2-360-nx-switch-PGO-NRO.zip",
+          "size": 53910167,
+          "downloads": 1234,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Call of Duty: Modern Warfare 2",
@@ -4711,8 +4751,28 @@
       "project_url": "https://github.com/kyokoxdev/mw2nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.3",
+        "name": "mw2nx 1.0.3",
+        "url": "https://github.com/kyokoxdev/mw2nx/releases/tag/v1.0.3",
+        "published_at": "2026-11-29T23:53:29Z"
+      },
+      "release_assets": [
+        {
+          "filename": "mw2nx-1.0.3-01F2D6C0A9E40000.nsp",
+          "download_url": "https://github.com/kyokoxdev/mw2nx/releases/download/v1.0.3/mw2nx-1.0.3-01F2D6C0A9E40000.nsp",
+          "size": 55947592,
+          "downloads": 362,
+          "type": ".nsp"
+        },
+        {
+          "filename": "mw2nx-setup-1.0.3.zip",
+          "download_url": "https://github.com/kyokoxdev/mw2nx/releases/download/v1.0.3/mw2nx-setup-1.0.3.zip",
+          "size": 6272768,
+          "downloads": 419,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Call of Duty: Modern Warfare 3",
@@ -4723,8 +4783,28 @@
       "project_url": "https://github.com/BanhMi93P/mw3-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "Call of Duty: Modern Warfare 3 (Switch) v1.0.1",
+        "url": "https://github.com/BanhMi93P/mw3-nx/releases/tag/v1.0.1",
+        "published_at": "2026-12-02T19:22:22Z"
+      },
+      "release_assets": [
+        {
+          "filename": "COD_MW3.toml",
+          "download_url": "https://github.com/BanhMi93P/mw3-nx/releases/download/v1.0.1/COD_MW3.toml",
+          "size": 2430,
+          "downloads": 123,
+          "type": ".toml"
+        },
+        {
+          "filename": "mw3-nx-v1.0.1.zip",
+          "download_url": "https://github.com/BanhMi93P/mw3-nx/releases/download/v1.0.1/mw3-nx-v1.0.1.zip",
+          "size": 389211565,
+          "downloads": 259,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "CastleMiner Z",
@@ -4735,7 +4815,12 @@
       "project_url": "https://github.com/Bizzerowasnotavailable/castleminerz-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
+      "latest_release": {
+        "version": "v0.5.2",
+        "name": "castleminerZ-nx 0.5.2",
+        "url": "https://github.com/Bizzerowasnotavailable/castleminerZ-nx/releases/tag/v0.5.2",
+        "published_at": "2026-11-22T19:40:53Z"
+      },
       "release_assets": []
     },
     {
@@ -4747,8 +4832,21 @@
       "project_url": "https://github.com/FurryLilManChild/LoS1-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "LoS-nx-0.5.1",
+        "name": "LoS NX Build 0.5.1 - disc swapping fix",
+        "url": "https://github.com/FurryLilManChild/LoS1-nx/releases/tag/LoS-nx-0.5.1",
+        "published_at": "2026-11-19T15:22:22Z"
+      },
+      "release_assets": [
+        {
+          "filename": "LoS1-nx-0.5.1.zip",
+          "download_url": "https://github.com/FurryLilManChild/LoS1-nx/releases/download/LoS-nx-0.5.1/LoS1-nx-0.5.1.zip",
+          "size": 26235364,
+          "downloads": 267,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Culdcept Saga",
@@ -4759,8 +4857,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/culdcept-nx",
       "discussion_url": "https://gbatemp.net/threads/culdcept-saga-switch-port.686771/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "culdcept-nx 1.0.1",
+        "url": "https://github.com/ChanseyIsTheBest/culdcept-nx/releases/tag/v1.0.1",
+        "published_at": "2026-11-21T20:54:48Z"
+      },
+      "release_assets": [
+        {
+          "filename": "culdcept-nx.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/culdcept-nx/releases/download/v1.0.1/culdcept-nx.nro",
+          "size": 47845578,
+          "downloads": 33,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Dante's Inferno",
@@ -4783,8 +4894,49 @@
       "project_url": "https://github.com/XDASCATX/DS2_switch",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v121",
+        "name": "v121",
+        "url": "https://github.com/XDASCATX/DS2_switch/releases/tag/v121",
+        "published_at": "2026-11-06T16:15:26Z"
+      },
+      "release_assets": [
+        {
+          "filename": "DARK.SOULS.II.Scholar.of.the.First.Sin.port.0100D52000560000.v0.nsp",
+          "download_url": "https://github.com/XDASCATX/DS2_switch/releases/download/v121/DARK.SOULS.II.Scholar.of.the.First.Sin.port.0100D52000560000.v0.nsp",
+          "size": 294104,
+          "downloads": 298,
+          "type": ".nsp"
+        },
+        {
+          "filename": "ds2.nro",
+          "download_url": "https://github.com/XDASCATX/DS2_switch/releases/download/v121/ds2.nro",
+          "size": 100725072,
+          "downloads": 380,
+          "type": ".nro"
+        },
+        {
+          "filename": "ds2.toml",
+          "download_url": "https://github.com/XDASCATX/DS2_switch/releases/download/v121/ds2.toml",
+          "size": 8424,
+          "downloads": 265,
+          "type": ".toml"
+        },
+        {
+          "filename": "ds2_shaders.spvlib",
+          "download_url": "https://github.com/XDASCATX/DS2_switch/releases/download/v121/ds2_shaders.spvlib",
+          "size": 1722442548,
+          "downloads": 290,
+          "type": ".spvlib"
+        },
+        {
+          "filename": "ds2_shaders.spvlib.idx",
+          "download_url": "https://github.com/XDASCATX/DS2_switch/releases/download/v121/ds2_shaders.spvlib.idx",
+          "size": 1409968,
+          "downloads": 257,
+          "type": ".idx"
+        }
+      ]
     },
     {
       "name": "Dead Space 1",
@@ -4795,7 +4947,12 @@
       "project_url": "https://github.com/VasilkovND/ds1-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
+      "latest_release": {
+        "version": "v1.0.0",
+        "name": "ds1-nx 1.0.0",
+        "url": "https://github.com/VasilkovND/ds1-nx/releases/tag/v1.0.0",
+        "published_at": "2026-10-29T07:06:49Z"
+      },
       "release_assets": []
     },
     {
@@ -4807,7 +4964,12 @@
       "project_url": "https://github.com/VasilkovND/ds2-nx",
       "discussion_url": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10929994",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
+      "latest_release": {
+        "version": "v1.3.0",
+        "name": "ds2-nx 1.3.0 (TU2)",
+        "url": "https://github.com/VasilkovND/ds2-nx/releases/tag/v1.3.0",
+        "published_at": "2026-10-27T18:25:58Z"
+      },
       "release_assets": []
     },
     {
@@ -4819,7 +4981,12 @@
       "project_url": "https://github.com/VasilkovND/ds3-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "ds3-nx 1.0.1",
+        "url": "https://github.com/VasilkovND/ds3-nx/releases/tag/v1.0.1",
+        "published_at": "2026-10-27T20:52:28Z"
+      },
       "release_assets": []
     },
     {
@@ -4831,8 +4998,21 @@
       "project_url": "https://github.com/BanhMi93P/deadpool-nx",
       "discussion_url": "https://gbatemp.net/threads/deadpool-2013-native-nintendo-switch-port.686679/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.3",
+        "name": "Deadpool Switch Port v1.0.3",
+        "url": "https://github.com/BanhMi93P/deadpool-nx/releases/tag/v1.0.3",
+        "published_at": "2026-12-02T14:04:17Z"
+      },
+      "release_assets": [
+        {
+          "filename": "deadpool-nx-v1.0.3.zip",
+          "download_url": "https://github.com/BanhMi93P/deadpool-nx/releases/download/v1.0.3/deadpool-nx-v1.0.3.zip",
+          "size": 224994379,
+          "downloads": 536,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Devil May Cry",
@@ -4843,8 +5023,21 @@
       "project_url": "https://github.com/BanhMi93P/dmc_devil-nx",
       "discussion_url": "https://gbatemp.net/threads/dmc-devil-may-cry-2013-native-nintendo-switch-port.686910/unread",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "DmC: Devil May Cry Switch Port v1.0.1",
+        "url": "https://github.com/BanhMi93P/dmc_devil-nx/releases/tag/v1.0.1",
+        "published_at": "2026-12-02T00:21:54Z"
+      },
+      "release_assets": [
+        {
+          "filename": "dmc_devil-nx-v1.0.1.zip",
+          "download_url": "https://github.com/BanhMi93P/dmc_devil-nx/releases/download/v1.0.1/dmc_devil-nx-v1.0.1.zip",
+          "size": 228493947,
+          "downloads": 397,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Dishonored (cznn999)",
@@ -4855,8 +5048,21 @@
       "project_url": "https://github.com/cznn999/dishonored-nx",
       "discussion_url": "https://gbatemp.net/threads/release-dishonored-2012-xbox-360-nintendo-switch-native-port.686432/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v0.50",
+        "name": "Major update v0.50",
+        "url": "https://github.com/cznn999/dishonored-nx/releases/tag/v0.50",
+        "published_at": "2026-11-15T22:40:36Z"
+      },
+      "release_assets": [
+        {
+          "filename": "dishonored.nro",
+          "download_url": "https://github.com/cznn999/dishonored-nx/releases/download/v0.50/dishonored.nro",
+          "size": 118445955,
+          "downloads": 226,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Dishonored (VibePorter)",
@@ -4879,8 +5085,21 @@
       "project_url": "https://github.com/brickyup/raging-blast-2-switch",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v0.2.0",
+        "name": "v0.2.0: first public release",
+        "url": "https://github.com/brickyup/raging-blast-2-switch/releases/tag/v0.2.0",
+        "published_at": "2026-11-02T09:56:13Z"
+      },
+      "release_assets": [
+        {
+          "filename": "rb2-switch-installer-v0.2.0.zip",
+          "download_url": "https://github.com/brickyup/raging-blast-2-switch/releases/download/v0.2.0/rb2-switch-installer-v0.2.0.zip",
+          "size": 378868,
+          "downloads": 147,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Dragon Ball Z: Budokai 3 HD (alexyt2021es)",
@@ -4903,8 +5122,21 @@
       "project_url": "https://github.com/ramonDias07/Budokai3-nx",
       "discussion_url": "https://gbatemp.net/threads/release-dragon-ball-z-budokai-3-hd-for-nintendo-switch-budokai3-nx.686629/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v0.1.62-installer",
+        "name": "Budokai3-nx v0.1.62 – one-file installer",
+        "url": "https://github.com/ramonDias07/Budokai3-nx/releases/tag/v0.1.62-installer",
+        "published_at": "2026-11-26T22:39:11Z"
+      },
+      "release_assets": [
+        {
+          "filename": "B3deko-0.1.62.zip",
+          "download_url": "https://github.com/ramonDias07/Budokai3-nx/releases/download/v0.1.62-installer/B3deko-0.1.62.zip",
+          "size": 130118183,
+          "downloads": 102,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Dungeon Defenders",
@@ -4915,8 +5147,28 @@
       "project_url": "https://github.com/Zumoly/dungeon-defenders-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v0.1.0",
+        "name": "Dungeon Defenders NX v0.1.0",
+        "url": "https://github.com/Zumoly/dungeon-defenders-nx/releases/tag/v0.1.0",
+        "published_at": "2026-12-03T05:59:36Z"
+      },
+      "release_assets": [
+        {
+          "filename": "dungeon-defenders-nx-v0.1.0-port-source.zip",
+          "download_url": "https://github.com/Zumoly/dungeon-defenders-nx/releases/download/v0.1.0/dungeon-defenders-nx-v0.1.0-port-source.zip",
+          "size": 119629364,
+          "downloads": 12,
+          "type": ".zip"
+        },
+        {
+          "filename": "dungeon-defenders-nx-v0.1.0.zip",
+          "download_url": "https://github.com/Zumoly/dungeon-defenders-nx/releases/download/v0.1.0/dungeon-defenders-nx-v0.1.0.zip",
+          "size": 85392142,
+          "downloads": 26,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "F.E.A.R.",
@@ -4927,8 +5179,56 @@
       "project_url": "https://github.com/infriker/fear-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v0.2.1",
+        "name": "F.E.A.R. NX v0.2.1 — Vulkan shadow and depth optimizations",
+        "url": "https://github.com/infriker/fear-nx/releases/tag/v0.2.1",
+        "published_at": "2026-11-06T19:19:42Z"
+      },
+      "release_assets": [
+        {
+          "filename": "BUILD-INFO.json",
+          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/BUILD-INFO.json",
+          "size": 1680,
+          "downloads": 25,
+          "type": ".json"
+        },
+        {
+          "filename": "fear-nx-update.zip",
+          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/fear-nx-update.zip",
+          "size": 34543729,
+          "downloads": 122,
+          "type": ".zip"
+        },
+        {
+          "filename": "fear-nx.toml",
+          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/fear-nx.toml",
+          "size": 2804,
+          "downloads": 40,
+          "type": ".toml"
+        },
+        {
+          "filename": "fear_nx.nro",
+          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/fear_nx.nro",
+          "size": 91533426,
+          "downloads": 105,
+          "type": ".nro"
+        },
+        {
+          "filename": "LICENSES.txt",
+          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/LICENSES.txt",
+          "size": 187581,
+          "downloads": 20,
+          "type": ".txt"
+        },
+        {
+          "filename": "SHA256SUMS.txt",
+          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/SHA256SUMS.txt",
+          "size": 403,
+          "downloads": 24,
+          "type": ".txt"
+        }
+      ]
     },
     {
       "name": "FarCry 4",
@@ -4951,8 +5251,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy-nx",
       "discussion_url": "https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "1.0.1",
+        "url": "https://github.com/ChanseyIsTheBest/feedingfrenzy-nx/releases/tag/v1.0.1",
+        "published_at": "2026-11-25T04:49:31Z"
+      },
+      "release_assets": [
+        {
+          "filename": "feedingfrenzy.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy-nx/releases/download/v1.0.1/feedingfrenzy.nro",
+          "size": 23997268,
+          "downloads": 38,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Feeding Frenzy 2: Shipwreck Showdown",
@@ -4963,8 +5276,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx",
       "discussion_url": "https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "1.0.1",
+        "url": "https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx/releases/tag/v1.0.1",
+        "published_at": "2026-11-25T04:51:24Z"
+      },
+      "release_assets": [
+        {
+          "filename": "feedingfrenzy2.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx/releases/download/v1.0.1/feedingfrenzy2.nro",
+          "size": 30627215,
+          "downloads": 40,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Final Fantasy XIII",
@@ -4975,8 +5301,21 @@
       "project_url": "https://github.com/recomp-nx/fnxf_xiii",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "1.0.1",
+        "name": "FNXF 1.0.1",
+        "url": "https://github.com/recomp-nx/fnxf_xiii/releases/tag/1.0.1",
+        "published_at": "2026-11-20T15:17:18Z"
+      },
+      "release_assets": [
+        {
+          "filename": "fnxf_xiii.zip",
+          "download_url": "https://github.com/recomp-nx/fnxf_xiii/releases/download/1.0.1/fnxf_xiii.zip",
+          "size": 34883028,
+          "downloads": 528,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Final Fantasy XIII-2 (BlackDes1)",
@@ -4987,8 +5326,21 @@
       "project_url": "https://github.com/BlackDes1/FFXIII-2-NX",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "FinalFanatsyXIII2",
+        "name": "Update 1.1.1",
+        "url": "https://github.com/BlackDes1/FFXIII-2-NX/releases/tag/FinalFanatsyXIII2",
+        "published_at": "2026-11-20T03:29:45Z"
+      },
+      "release_assets": [
+        {
+          "filename": "FFXIII-2-NX-main.zip",
+          "download_url": "https://github.com/BlackDes1/FFXIII-2-NX/releases/download/FinalFanatsyXIII2/FFXIII-2-NX-main.zip",
+          "size": 125368243,
+          "downloads": 254,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Final Fantasy XIII-2 (recomp-nx)",
@@ -4999,8 +5351,21 @@
       "project_url": "https://github.com/recomp-nx/fnxf_xiii-2",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "1.0.1",
+        "name": "FNXF XIII-2 1.0.1",
+        "url": "https://github.com/recomp-nx/fnxf_xiii-2/releases/tag/1.0.1",
+        "published_at": "2026-12-05T06:39:36Z"
+      },
+      "release_assets": [
+        {
+          "filename": "fnxf_xiii-2.zip",
+          "download_url": "https://github.com/recomp-nx/fnxf_xiii-2/releases/download/1.0.1/fnxf_xiii-2.zip",
+          "size": 48068794,
+          "downloads": 83,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Gears of War",
@@ -5011,8 +5376,21 @@
       "project_url": "https://github.com/StevensND/Gears-NX",
       "discussion_url": "https://gbatemp.net/threads/release-gears-nx-gears-of-war-1-xbox-360-recomp-to-nintendo-switch.687065/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "1.0.1",
+        "name": "Gears-NX 1.0.1",
+        "url": "https://github.com/StevensND/Gears-NX/releases/tag/1.0.1",
+        "published_at": "2026-12-02T06:44:29Z"
+      },
+      "release_assets": [
+        {
+          "filename": "gears-nx.nro",
+          "download_url": "https://github.com/StevensND/Gears-NX/releases/download/1.0.1/gears-nx.nro",
+          "size": 72130043,
+          "downloads": 241,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Gears of War 2",
@@ -5023,7 +5401,12 @@
       "project_url": "https://github.com/VasilkovND/gears2-nx",
       "discussion_url": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10934260",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
+      "latest_release": {
+        "version": "v1.1.0",
+        "name": "gears2-nx 1.1.0",
+        "url": "https://github.com/VasilkovND/gears2-nx/releases/tag/v1.1.0",
+        "published_at": "2026-11-07T11:51:41Z"
+      },
       "release_assets": []
     },
     {
@@ -5035,8 +5418,49 @@
       "project_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public",
       "discussion_url": "https://gbatemp.net/threads/guardian-heroes-xbla-xbox-360-for-switch-static-recompilation-port.685995/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v0.118.8c36d23",
+        "name": "Guardian Heroes recompilation 0.118.8c36d23",
+        "url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/tag/v0.118.8c36d23",
+        "published_at": "2026-11-26T15:52:22Z"
+      },
+      "release_assets": [
+        {
+          "filename": "gh-0.118.8c36d23-linux-x86_64.tar.gz",
+          "download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/gh-0.118.8c36d23-linux-x86_64.tar.gz",
+          "size": 14747700,
+          "downloads": 69,
+          "type": ".gz"
+        },
+        {
+          "filename": "gh-0.118.8c36d23-switch.zip",
+          "download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/gh-0.118.8c36d23-switch.zip",
+          "size": 41264120,
+          "downloads": 68,
+          "type": ".zip"
+        },
+        {
+          "filename": "gh-0.118.8c36d23-windows-x86_64.zip",
+          "download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/gh-0.118.8c36d23-windows-x86_64.zip",
+          "size": 14556072,
+          "downloads": 405,
+          "type": ".zip"
+        },
+        {
+          "filename": "SHA1SUMS",
+          "download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/SHA1SUMS",
+          "size": 227,
+          "downloads": 12,
+          "type": ""
+        },
+        {
+          "filename": "SHA256SUMS",
+          "download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/SHA256SUMS",
+          "size": 299,
+          "downloads": 14,
+          "type": ""
+        }
+      ]
     },
     {
       "name": "Guitar Hero III: Legends of Rock",
@@ -5059,8 +5483,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/guwange-nx",
       "discussion_url": "https://gbatemp.net/threads/guwange-xbox-360-ver-switch-port.685699/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "1.0.1",
+        "url": "https://github.com/ChanseyIsTheBest/guwange-nx/releases/tag/v1.0.1",
+        "published_at": "2026-10-28T10:20:13Z"
+      },
+      "release_assets": [
+        {
+          "filename": "guwange.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/guwange-nx/releases/download/v1.0.1/guwange.nro",
+          "size": 88044872,
+          "downloads": 37,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Hard Corps: Uprising",
@@ -5071,8 +5508,35 @@
       "project_url": "https://github.com/rashevskyv/hard-corps-uprising-recompiled",
       "discussion_url": "https://gbatemp.net/threads/hard-corps-uprising-xbla-xbox-360-on-switch-windows-and-linux-static-recompilation-port.686230/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "switch-0.431.bd9f83f",
+        "name": "Hard Corps: Uprising on Nintendo Switch 0.431 (experimental)",
+        "url": "https://github.com/rashevskyv/hard-corps-uprising-recompiled/releases/tag/switch-0.431.bd9f83f",
+        "published_at": "2026-11-22T12:38:44Z"
+      },
+      "release_assets": [
+        {
+          "filename": "hcu-0.431.bd9f83f-switch.zip",
+          "download_url": "https://github.com/rashevskyv/hard-corps-uprising-recompiled/releases/download/switch-0.431.bd9f83f/hcu-0.431.bd9f83f-switch.zip",
+          "size": 23292920,
+          "downloads": 65,
+          "type": ".zip"
+        },
+        {
+          "filename": "SHA1SUMS",
+          "download_url": "https://github.com/rashevskyv/hard-corps-uprising-recompiled/releases/download/switch-0.431.bd9f83f/SHA1SUMS",
+          "size": 71,
+          "downloads": 5,
+          "type": ""
+        },
+        {
+          "filename": "SHA256SUMS",
+          "download_url": "https://github.com/rashevskyv/hard-corps-uprising-recompiled/releases/download/switch-0.431.bd9f83f/SHA256SUMS",
+          "size": 95,
+          "downloads": 5,
+          "type": ""
+        }
+      ]
     },
     {
       "name": "Hexic 2",
@@ -5083,8 +5547,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/hexic2-nx",
       "discussion_url": "https://gbatemp.net/threads/hexic-hd-hexic-2-switch-port.686206/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "1.0.1",
+        "url": "https://github.com/ChanseyIsTheBest/hexic2-nx/releases/tag/v1.0.1",
+        "published_at": "2026-11-05T01:23:26Z"
+      },
+      "release_assets": [
+        {
+          "filename": "hexic2-nx.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/hexic2-nx/releases/download/v1.0.1/hexic2-nx.nro",
+          "size": 51679676,
+          "downloads": 31,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Hexic HD",
@@ -5095,8 +5572,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/hexichd-nx",
       "discussion_url": "https://gbatemp.net/threads/hexic-hd-hexic-2-switch-port.686206/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.0",
+        "name": "1.0.0",
+        "url": "https://github.com/ChanseyIsTheBest/hexichd-nx/releases/tag/v1.0.0",
+        "published_at": "2026-11-04T06:33:34Z"
+      },
+      "release_assets": [
+        {
+          "filename": "hexichd-nx.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/hexichd-nx/releases/download/v1.0.0/hexichd-nx.nro",
+          "size": 32475145,
+          "downloads": 45,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Ilomilo",
@@ -5107,8 +5597,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/ilomilo-nx",
       "discussion_url": "https://gbatemp.net/threads/ilomilo-360-ver-switch-port.686923/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.0",
+        "name": "ilomilo-nx 1.0.0",
+        "url": "https://github.com/ChanseyIsTheBest/ilomilo-nx/releases/tag/v1.0.0",
+        "published_at": "2026-11-26T02:15:18Z"
+      },
+      "release_assets": [
+        {
+          "filename": "ilomilo-nx.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/ilomilo-nx/releases/download/v1.0.0/ilomilo-nx.nro",
+          "size": 51653553,
+          "downloads": 19,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Just Cause 2",
@@ -5131,8 +5634,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/kameo-nx",
       "discussion_url": "https://gbatemp.net/threads/kameo-elements-of-power-switch-port.686207/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "kameo-nx 1.0.1",
+        "url": "https://github.com/ChanseyIsTheBest/kameo-nx/releases/tag/v1.0.1",
+        "published_at": "2026-11-05T00:51:47Z"
+      },
+      "release_assets": [
+        {
+          "filename": "kameo-nx.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/kameo-nx/releases/download/v1.0.1/kameo-nx.nro",
+          "size": 58628092,
+          "downloads": 70,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Ketsui: Kizuna Jigoku Tachi Extra",
@@ -5143,8 +5659,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/ketsui-nx",
       "discussion_url": "https://gbatemp.net/threads/ketsui-xbox-360-ver-switch-port.685938/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.0",
+        "name": "1.0.0",
+        "url": "https://github.com/ChanseyIsTheBest/ketsui-nx/releases/tag/v1.0.0",
+        "published_at": "2026-10-28T09:53:56Z"
+      },
+      "release_assets": [
+        {
+          "filename": "ketsui.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/ketsui-nx/releases/download/v1.0.0/ketsui.nro",
+          "size": 37786467,
+          "downloads": 39,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "LEGO Batman: The Videogame",
@@ -5155,8 +5684,28 @@
       "project_url": "https://github.com/surblazer/legobatman-recomp",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v0.1.2",
+        "name": "LEGO Batman 0.1.2 (experimental): Switch",
+        "url": "https://github.com/surblazer/legobatman-recomp/releases/tag/v0.1.2",
+        "published_at": "2026-11-18T16:40:40Z"
+      },
+      "release_assets": [
+        {
+          "filename": "legobatman-0.1.2-switch.zip",
+          "download_url": "https://github.com/surblazer/legobatman-recomp/releases/download/v0.1.2/legobatman-0.1.2-switch.zip",
+          "size": 23789581,
+          "downloads": 205,
+          "type": ".zip"
+        },
+        {
+          "filename": "SHA256SUMS",
+          "download_url": "https://github.com/surblazer/legobatman-recomp/releases/download/v0.1.2/SHA256SUMS",
+          "size": 94,
+          "downloads": 30,
+          "type": ""
+        }
+      ]
     },
     {
       "name": "Lost Odyssey",
@@ -5167,8 +5716,21 @@
       "project_url": "https://github.com/Ad0ky/LostOdysseyRecomp",
       "discussion_url": "https://gbatemp.net/threads/lost-odyssey-nintendo-switch-port.685442/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.2.0_NX",
+        "name": "v1.2.0_NX",
+        "url": "https://github.com/Ad0ky/LostOdysseyRecomp/releases/tag/v1.2.0_NX",
+        "published_at": "2026-11-12T09:52:31Z"
+      },
+      "release_assets": [
+        {
+          "filename": "LostOdysseyRecomp-switch-v1.2.0.zip",
+          "download_url": "https://github.com/Ad0ky/LostOdysseyRecomp/releases/download/v1.2.0_NX/LostOdysseyRecomp-switch-v1.2.0.zip",
+          "size": 315277371,
+          "downloads": 262,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Madagascar: Escape 2 Africa",
@@ -5179,8 +5741,35 @@
       "project_url": "https://github.com/JohnJames29/ME2A-NX",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.2",
+        "name": "ME2A-NX v1.0.2 - Initial Release",
+        "url": "https://github.com/JohnJames29/ME2A-NX/releases/tag/v1.0.2",
+        "published_at": "2026-12-04T21:40:51Z"
+      },
+      "release_assets": [
+        {
+          "filename": "ME2A-NX-Packager.exe",
+          "download_url": "https://github.com/JohnJames29/ME2A-NX/releases/download/v1.0.2/ME2A-NX-Packager.exe",
+          "size": 80427354,
+          "downloads": 18,
+          "type": ".exe"
+        },
+        {
+          "filename": "ME2A-NX-v1.0.2-source.zip",
+          "download_url": "https://github.com/JohnJames29/ME2A-NX/releases/download/v1.0.2/ME2A-NX-v1.0.2-source.zip",
+          "size": 101952440,
+          "downloads": 22,
+          "type": ".zip"
+        },
+        {
+          "filename": "ME2A-NX.v1.0.2.zip",
+          "download_url": "https://github.com/JohnJames29/ME2A-NX/releases/download/v1.0.2/ME2A-NX.v1.0.2.zip",
+          "size": 23318914,
+          "downloads": 25,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Magic: The Gathering - Duels of the Planeswalkers 2012",
@@ -5191,8 +5780,28 @@
       "project_url": "https://github.com/IgnacioLeivaP/m12-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.1.1",
+        "name": "Magic 2012 v1.1.1",
+        "url": "https://github.com/IgnacioLeivaP/m12-nx/releases/tag/v1.1.1",
+        "published_at": "2026-12-06T16:59:38Z"
+      },
+      "release_assets": [
+        {
+          "filename": "mtg12-nx-v1.1.1.zip",
+          "download_url": "https://github.com/IgnacioLeivaP/m12-nx/releases/download/v1.1.1/mtg12-nx-v1.1.1.zip",
+          "size": 7561472,
+          "downloads": 19,
+          "type": ".zip"
+        },
+        {
+          "filename": "mtg12-nx-v1.1.1.zip.sha256",
+          "download_url": "https://github.com/IgnacioLeivaP/m12-nx/releases/download/v1.1.1/mtg12-nx-v1.1.1.zip.sha256",
+          "size": 86,
+          "downloads": 4,
+          "type": ".sha256"
+        }
+      ]
     },
     {
       "name": "Magic: The Gathering - Duels of the Planeswalkers 2013",
@@ -5203,8 +5812,28 @@
       "project_url": "https://github.com/IgnacioLeivaP/m13-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.1.1",
+        "name": "Magic 2013 v1.1.1",
+        "url": "https://github.com/IgnacioLeivaP/m13-nx/releases/tag/v1.1.1",
+        "published_at": "2026-12-06T16:59:43Z"
+      },
+      "release_assets": [
+        {
+          "filename": "mtg13-nx-v1.1.1.zip",
+          "download_url": "https://github.com/IgnacioLeivaP/m13-nx/releases/download/v1.1.1/mtg13-nx-v1.1.1.zip",
+          "size": 7559246,
+          "downloads": 13,
+          "type": ".zip"
+        },
+        {
+          "filename": "mtg13-nx-v1.1.1.zip.sha256",
+          "download_url": "https://github.com/IgnacioLeivaP/m13-nx/releases/download/v1.1.1/mtg13-nx-v1.1.1.zip.sha256",
+          "size": 86,
+          "downloads": 2,
+          "type": ".sha256"
+        }
+      ]
     },
     {
       "name": "Magic: The Gathering - Duels of the Planeswalkers 2014",
@@ -5215,8 +5844,28 @@
       "project_url": "https://github.com/IgnacioLeivaP/m14-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.1",
+        "name": "Magic 2014 v1.0.1",
+        "url": "https://github.com/IgnacioLeivaP/m14-nx/releases/tag/v1.0.1",
+        "published_at": "2026-12-06T16:59:47Z"
+      },
+      "release_assets": [
+        {
+          "filename": "mtg14-nx-v1.0.1.zip",
+          "download_url": "https://github.com/IgnacioLeivaP/m14-nx/releases/download/v1.0.1/mtg14-nx-v1.0.1.zip",
+          "size": 7607168,
+          "downloads": 12,
+          "type": ".zip"
+        },
+        {
+          "filename": "mtg14-nx-v1.0.1.zip.sha256",
+          "download_url": "https://github.com/IgnacioLeivaP/m14-nx/releases/download/v1.0.1/mtg14-nx-v1.0.1.zip.sha256",
+          "size": 86,
+          "downloads": 2,
+          "type": ".sha256"
+        }
+      ]
     },
     {
       "name": "Magic: The Gathering - Duels of the Planeswalkers 2015",
@@ -5227,8 +5876,28 @@
       "project_url": "https://github.com/IgnacioLeivaP/m15-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.1.1",
+        "name": "Magic 2015 v1.1.1",
+        "url": "https://github.com/IgnacioLeivaP/m15-nx/releases/tag/v1.1.1",
+        "published_at": "2026-12-06T16:59:51Z"
+      },
+      "release_assets": [
+        {
+          "filename": "mtg15-nx-v1.1.1.zip",
+          "download_url": "https://github.com/IgnacioLeivaP/m15-nx/releases/download/v1.1.1/mtg15-nx-v1.1.1.zip",
+          "size": 7611344,
+          "downloads": 18,
+          "type": ".zip"
+        },
+        {
+          "filename": "mtg15-nx-v1.1.1.zip.sha256",
+          "download_url": "https://github.com/IgnacioLeivaP/m15-nx/releases/download/v1.1.1/mtg15-nx-v1.1.1.zip.sha256",
+          "size": 86,
+          "downloads": 3,
+          "type": ".sha256"
+        }
+      ]
     },
     {
       "name": "Mass Effect",
@@ -5239,8 +5908,98 @@
       "project_url": "https://github.com/nebadasSwifty/masseffect-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v0.3.0",
+        "name": "Mass Effect NX v0.3.0 (final)",
+        "url": "https://github.com/nebadasSwifty/masseffect-nx/releases/tag/v0.3.0",
+        "published_at": "2026-12-10T21:15:59Z"
+      },
+      "release_assets": [
+        {
+          "filename": "masseffect-nx-forwarder.nsp",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect-nx-forwarder.nsp",
+          "size": 309976,
+          "downloads": 18,
+          "type": ".nsp"
+        },
+        {
+          "filename": "masseffect-nx-rus-switch2.nro",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect-nx-rus-switch2.nro",
+          "size": 113769683,
+          "downloads": 8,
+          "type": ".nro"
+        },
+        {
+          "filename": "masseffect-nx-rus.nro",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect-nx-rus.nro",
+          "size": 62725331,
+          "downloads": 13,
+          "type": ".nro"
+        },
+        {
+          "filename": "masseffect-nx-starter.zip",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect-nx-starter.zip",
+          "size": 25515623,
+          "downloads": 26,
+          "type": ".zip"
+        },
+        {
+          "filename": "masseffect-nx-switch2.nro",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect-nx-switch2.nro",
+          "size": 113769683,
+          "downloads": 9,
+          "type": ".nro"
+        },
+        {
+          "filename": "masseffect-nx.nro",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect-nx.nro",
+          "size": 62745811,
+          "downloads": 22,
+          "type": ".nro"
+        },
+        {
+          "filename": "masseffect-switch2.toml",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect-switch2.toml",
+          "size": 29289,
+          "downloads": 8,
+          "type": ".toml"
+        },
+        {
+          "filename": "masseffect.toml",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect.toml",
+          "size": 29149,
+          "downloads": 13,
+          "type": ".toml"
+        },
+        {
+          "filename": "masseffect_prewarm_list-en.bin",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect_prewarm_list-en.bin",
+          "size": 1840848,
+          "downloads": 10,
+          "type": ".bin"
+        },
+        {
+          "filename": "masseffect_prewarm_list-ru.bin",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/masseffect_prewarm_list-ru.bin",
+          "size": 1840848,
+          "downloads": 8,
+          "type": ".bin"
+        },
+        {
+          "filename": "PACKAGING_COMMIT",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/PACKAGING_COMMIT",
+          "size": 41,
+          "downloads": 5,
+          "type": ""
+        },
+        {
+          "filename": "SHA256SUMS",
+          "download_url": "https://github.com/nebadasSwifty/masseffect-nx/releases/download/v0.3.0/SHA256SUMS",
+          "size": 912,
+          "downloads": 8,
+          "type": ""
+        }
+      ]
     },
     {
       "name": "Mass Effect 2",
@@ -5275,8 +6034,21 @@
       "project_url": "https://github.com/Spawnn-7/Mgrr-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0",
+        "name": "Mgrr-nx v1.0 — Full DLC & Title Update 4 Support",
+        "url": "https://github.com/Spawnn-7/Mgrr-nx/releases/tag/v1.0",
+        "published_at": "2026-12-14T23:28:16Z"
+      },
+      "release_assets": [
+        {
+          "filename": "Mgrr-nx.nro",
+          "download_url": "https://github.com/Spawnn-7/Mgrr-nx/releases/download/v1.0/Mgrr-nx.nro",
+          "size": 65416096,
+          "downloads": 44,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Metal Gear Rising: Revengeance (tuacapoo)",
@@ -5287,8 +6059,21 @@
       "project_url": "https://github.com/tuancapoo/mgr-nx-deko",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v0.2.2",
+        "name": "v0.2.2 – Sundowner hotfix",
+        "url": "https://github.com/tuancapoo/mgr-nx-deko/releases/tag/v0.2.2",
+        "published_at": "2026-10-23T15:42:19Z"
+      },
+      "release_assets": [
+        {
+          "filename": "mgr.nro",
+          "download_url": "https://github.com/tuancapoo/mgr-nx-deko/releases/download/v0.2.2/mgr.nro",
+          "size": 57502624,
+          "downloads": 1017,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Midnight Club Los Angeles",
@@ -5299,8 +6084,21 @@
       "project_url": "https://github.com/Wivi2013/mcla-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "Beta-2",
+        "name": "0.3.0 c330 Beta 2",
+        "url": "https://github.com/Wivi2013/mcla-nx/releases/tag/Beta-2",
+        "published_at": "2026-11-30T15:58:27Z"
+      },
+      "release_assets": [
+        {
+          "filename": "MCLA-NX-c330.zip",
+          "download_url": "https://github.com/Wivi2013/mcla-nx/releases/download/Beta-2/MCLA-NX-c330.zip",
+          "size": 22231757,
+          "downloads": 177,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "Mini Ninjas",
@@ -5311,8 +6109,35 @@
       "project_url": "https://github.com/infriker/mini-ninjas-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.8",
+        "name": "Mini Ninjas NX v1.0.8 — MSAA and grass GPU optimizations",
+        "url": "https://github.com/infriker/mini-ninjas-nx/releases/tag/v1.0.8",
+        "published_at": "2026-11-05T12:22:38Z"
+      },
+      "release_assets": [
+        {
+          "filename": "mini-ninjas-runtime.zip",
+          "download_url": "https://github.com/infriker/mini-ninjas-nx/releases/download/v1.0.8/mini-ninjas-runtime.zip",
+          "size": 1209736,
+          "downloads": 90,
+          "type": ".zip"
+        },
+        {
+          "filename": "mini-ninjas.nro",
+          "download_url": "https://github.com/infriker/mini-ninjas-nx/releases/download/v1.0.8/mini-ninjas.nro",
+          "size": 42434209,
+          "downloads": 124,
+          "type": ".nro"
+        },
+        {
+          "filename": "SHA256SUMS.txt",
+          "download_url": "https://github.com/infriker/mini-ninjas-nx/releases/download/v1.0.8/SHA256SUMS.txt",
+          "size": 172,
+          "downloads": 33,
+          "type": ".txt"
+        }
+      ]
     },
     {
       "name": "Monster High: New Ghoul in School",
@@ -5335,8 +6160,21 @@
       "project_url": "https://github.com/Thorhax/mk9-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.6",
+        "name": "1.0.6",
+        "url": "https://github.com/Thorhax/mk9-nx/releases/tag/v1.0.6",
+        "published_at": "2026-11-08T11:17:12Z"
+      },
+      "release_assets": [
+        {
+          "filename": "mk9.nro",
+          "download_url": "https://github.com/Thorhax/mk9-nx/releases/download/v1.0.6/mk9.nro",
+          "size": 90657126,
+          "downloads": 1207,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Mushihimesama Futari",
@@ -5347,8 +6185,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/futari-nx",
       "discussion_url": "https://gbatemp.net/threads/mushihimesama-futari-xbox-360-ver-switch-port.685115/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.4",
+        "name": "1.0.4",
+        "url": "https://github.com/ChanseyIsTheBest/futari-nx/releases/tag/v1.0.4",
+        "published_at": "2026-10-28T10:08:44Z"
+      },
+      "release_assets": [
+        {
+          "filename": "futari.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/futari-nx/releases/download/v1.0.4/futari.nro",
+          "size": 56571931,
+          "downloads": 53,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Naruto: Rise of a Ninja",
@@ -5371,8 +6222,35 @@
       "project_url": "https://github.com/zofo007/NFS-Carbon-NX",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.1.0",
+        "name": "NFS Carbon NX 1.1.0 (Standard Edition)",
+        "url": "https://github.com/zofo007/NFS-Carbon-NX/releases/tag/v1.1.0",
+        "published_at": "2026-10-30T00:43:50Z"
+      },
+      "release_assets": [
+        {
+          "filename": "nfscarbon-1.1.0-src.zip",
+          "download_url": "https://github.com/zofo007/NFS-Carbon-NX/releases/download/v1.1.0/nfscarbon-1.1.0-src.zip",
+          "size": 438067,
+          "downloads": 88,
+          "type": ".zip"
+        },
+        {
+          "filename": "nfscarbon-1.1.0.zip",
+          "download_url": "https://github.com/zofo007/NFS-Carbon-NX/releases/download/v1.1.0/nfscarbon-1.1.0.zip",
+          "size": 25092603,
+          "downloads": 336,
+          "type": ".zip"
+        },
+        {
+          "filename": "SHA256SUMS.txt",
+          "download_url": "https://github.com/zofo007/NFS-Carbon-NX/releases/download/v1.1.0/SHA256SUMS.txt",
+          "size": 178,
+          "downloads": 27,
+          "type": ".txt"
+        }
+      ]
     },
     {
       "name": "Need for Speed: Most Wanted",
@@ -5383,8 +6261,84 @@
       "project_url": "https://github.com/StevensND/nfsmw-nx",
       "discussion_url": "https://gbatemp.net/threads/need-for-speed-most-wanted-2005-switch-port.684784/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.0",
+        "name": "NFSMW-NX v1.0.0",
+        "url": "https://github.com/StevensND/nfsmw-nx/releases/tag/v1.0.0",
+        "published_at": "2026-09-27T19:48:31Z"
+      },
+      "release_assets": [
+        {
+          "filename": "nfsmw-nx-cht.nro",
+          "download_url": "https://github.com/StevensND/nfsmw-nx/releases/download/v1.0.0/nfsmw-nx-cht.nro",
+          "size": 63596296,
+          "downloads": 551,
+          "type": ".nro"
+        },
+        {
+          "filename": "nfsmw-nx-jpn.nro",
+          "download_url": "https://github.com/StevensND/nfsmw-nx/releases/download/v1.0.0/nfsmw-nx-jpn.nro",
+          "size": 63588104,
+          "downloads": 86,
+          "type": ".nro"
+        },
+        {
+          "filename": "nfsmw-nx-kor.nro",
+          "download_url": "https://github.com/StevensND/nfsmw-nx/releases/download/v1.0.0/nfsmw-nx-kor.nro",
+          "size": 63592200,
+          "downloads": 58,
+          "type": ".nro"
+        },
+        {
+          "filename": "nfsmw-nx-pal-de.nro",
+          "download_url": "https://github.com/StevensND/nfsmw-nx/releases/download/v1.0.0/nfsmw-nx-pal-de.nro",
+          "size": 62985992,
+          "downloads": 204,
+          "type": ".nro"
+        },
+        {
+          "filename": "nfsmw-nx-pal-en.nro",
+          "download_url": "https://github.com/StevensND/nfsmw-nx/releases/download/v1.0.0/nfsmw-nx-pal-en.nro",
+          "size": 63031048,
+          "downloads": 1046,
+          "type": ".nro"
+        },
+        {
+          "filename": "nfsmw-nx-pal-es.nro",
+          "download_url": "https://github.com/StevensND/nfsmw-nx/releases/download/v1.0.0/nfsmw-nx-pal-es.nro",
+          "size": 62985992,
+          "downloads": 993,
+          "type": ".nro"
+        },
+        {
+          "filename": "nfsmw-nx-pal-fr.nro",
+          "download_url": "https://github.com/StevensND/nfsmw-nx/releases/download/v1.0.0/nfsmw-nx-pal-fr.nro",
+          "size": 62985992,
+          "downloads": 172,
+          "type": ".nro"
+        },
+        {
+          "filename": "nfsmw-nx-pal-it.nro",
+          "download_url": "https://github.com/StevensND/nfsmw-nx/releases/download/v1.0.0/nfsmw-nx-pal-it.nro",
+          "size": 62985992,
+          "downloads": 135,
+          "type": ".nro"
+        },
+        {
+          "filename": "nfsmw-nx-pal-pl.nro",
+          "download_url": "https://github.com/StevensND/nfsmw-nx/releases/download/v1.0.0/nfsmw-nx-pal-pl.nro",
+          "size": 63031048,
+          "downloads": 154,
+          "type": ".nro"
+        },
+        {
+          "filename": "nfsmw-nx-usa.nro",
+          "download_url": "https://github.com/StevensND/nfsmw-nx/releases/download/v1.0.0/nfsmw-nx-usa.nro",
+          "size": 63031048,
+          "downloads": 1561,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Nights into Dreams",
@@ -5395,8 +6349,21 @@
       "project_url": "https://github.com/ChanseyIsTheBest/nights-nx",
       "discussion_url": "https://gbatemp.net/threads/nights-into-dreams-xbox-360-ver-switch-port.685961/unread",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.3",
+        "name": "nights-nx 1.0.3",
+        "url": "https://github.com/ChanseyIsTheBest/nights-nx/releases/tag/v1.0.3",
+        "published_at": "2026-11-23T06:49:11Z"
+      },
+      "release_assets": [
+        {
+          "filename": "nights-nx.nro",
+          "download_url": "https://github.com/ChanseyIsTheBest/nights-nx/releases/download/v1.0.3/nights-nx.nro",
+          "size": 50981333,
+          "downloads": 44,
+          "type": ".nro"
+        }
+      ]
     },
     {
       "name": "Operation Darkness",
@@ -5407,8 +6374,21 @@
       "project_url": "https://github.com/liartes/operation-darkness-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": null,
-      "release_assets": []
+      "latest_release": {
+        "version": "v1.0.0",
+        "name": "Operation-darkness-nx 1.0.0",
+        "url": "https://github.com/liartes/operation-darkness-nx/releases/tag/v1.0.0",
+        "published_at": "2026-11-13T15:15:44Z"
+      },
+      "release_assets": [
+        {
+          "filename": "operation-darkness-nx-1.0.0.zip",
+          "download_url": "https://github.com/liartes/operation-darkness-nx/releases/download/v1.0.0/operation-darkness-nx-1.0.0.zip",
+          "size": 27434820,
+          "downloads": 20,
+          "type": ".zip"
+        }
+      ]
     },
     {
       "name": "PAC-MAN Championship Edition DX",
