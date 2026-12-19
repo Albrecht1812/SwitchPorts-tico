@@ -98,7 +98,7 @@
           "filename": "tasm2_nx.nro",
           "download_url": "https://github.com/boraeskicioglu/tasm2_nx/releases/download/1.0.0/tasm2_nx.nro",
           "size": 4150070,
-          "downloads": 597,
+          "downloads": 598,
           "type": ".nro"
         }
       ]
@@ -330,7 +330,7 @@
           "filename": "codboz.nro",
           "download_url": "https://github.com/r4lix/codboz-nx/releases/download/v1.0.0/codboz.nro",
           "size": 9128133,
-          "downloads": 577,
+          "downloads": 578,
           "type": ".nro"
         }
       ]
@@ -412,14 +412,14 @@
           "filename": "dantheman_nx-0.2.0.zip",
           "download_url": "https://github.com/hazevauks/dantheman_nx/releases/download/v0.2.0/dantheman_nx-0.2.0.zip",
           "size": 2970395,
-          "downloads": 96,
+          "downloads": 97,
           "type": ".zip"
         },
         {
           "filename": "dantheman_nx.nro",
           "download_url": "https://github.com/hazevauks/dantheman_nx/releases/download/v0.2.0/dantheman_nx.nro",
           "size": 4062868,
-          "downloads": 65,
+          "downloads": 66,
           "type": ".nro"
         }
       ]
@@ -640,14 +640,14 @@
           "filename": "gangstarmiami_nx.nro",
           "download_url": "https://github.com/iqbalriz/gangstarmiami_nx/releases/download/0.1.0/gangstarmiami_nx.nro",
           "size": 5075354,
-          "downloads": 23,
+          "downloads": 24,
           "type": ".nro"
         },
         {
           "filename": "gangstarmiami_nx_0.1.0.zip",
           "download_url": "https://github.com/iqbalriz/gangstarmiami_nx/releases/download/0.1.0/gangstarmiami_nx_0.1.0.zip",
           "size": 3741996,
-          "downloads": 26,
+          "downloads": 27,
           "type": ".zip"
         }
       ]
@@ -672,14 +672,14 @@
           "filename": "heroofsparta_nx.nro",
           "download_url": "https://github.com/iqbalriz/heroofsparta_nx/releases/download/0.1.0/heroofsparta_nx.nro",
           "size": 5053224,
-          "downloads": 6,
+          "downloads": 7,
           "type": ".nro"
         },
         {
           "filename": "heroofsparta_nx_0.1.0.zip",
           "download_url": "https://github.com/iqbalriz/heroofsparta_nx/releases/download/0.1.0/heroofsparta_nx_0.1.0.zip",
           "size": 3723920,
-          "downloads": 8,
+          "downloads": 9,
           "type": ".zip"
         }
       ]
@@ -811,7 +811,7 @@
           "filename": "mc3_nx.nro",
           "download_url": "https://github.com/Kaays/mc3_nx/releases/download/v1.0.1/mc3_nx.nro",
           "size": 5435339,
-          "downloads": 198,
+          "downloads": 200,
           "type": ".nro"
         }
       ]
@@ -836,7 +836,7 @@
           "filename": "mc4_nx.nro",
           "download_url": "https://github.com/Kaays/mc4_nx/releases/download/v1.0.1/mc4_nx.nro",
           "size": 5438367,
-          "downloads": 151,
+          "downloads": 152,
           "type": ".nro"
         }
       ]
@@ -943,21 +943,21 @@
           "filename": "NFSMostWanted2012-0.4.0-symbols.elf",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0-symbols.elf",
           "size": 15306344,
-          "downloads": 108,
+          "downloads": 121,
           "type": ".elf"
         },
         {
           "filename": "NFSMostWanted2012-0.4.0.nro",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.nro",
           "size": 12000173,
-          "downloads": 56,
+          "downloads": 64,
           "type": ".nro"
         },
         {
           "filename": "NFSMostWanted2012-0.4.0.zip",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.zip",
           "size": 5107662,
-          "downloads": 171,
+          "downloads": 186,
           "type": ".zip"
         }
       ]
@@ -1118,18 +1118,18 @@
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
       "latest_release": {
-        "version": "v0.1.0",
-        "name": "Samurai II Android NX v0.1.0",
-        "url": "https://github.com/Zumoly/samurai-ii-android-nx/releases/tag/v0.1.0",
-        "published_at": "2026-11-21T07:34:29Z"
+        "version": "v0.2.0",
+        "name": "Samurai II Android NX v0.2.0",
+        "url": "https://github.com/Zumoly/samurai-ii-android-nx/releases/tag/v0.2.0",
+        "published_at": "2026-12-19T17:17:55Z"
       },
       "release_assets": [
         {
-          "filename": "samurai-ii-android-nx-v0.1.0.zip",
-          "download_url": "https://github.com/Zumoly/samurai-ii-android-nx/releases/download/v0.1.0/samurai-ii-android-nx-v0.1.0.zip",
-          "size": 596096,
-          "downloads": 18,
-          "type": ".zip"
+          "filename": "samurai_ii_android.nro",
+          "download_url": "https://github.com/Zumoly/samurai-ii-android-nx/releases/download/v0.2.0/samurai_ii_android.nro",
+          "size": 722194,
+          "downloads": 1,
+          "type": ".nro"
         }
       ]
     },
@@ -1254,7 +1254,7 @@
           "filename": "stevenrpg_nx_0.1.0.zip",
           "download_url": "https://github.com/iqbalriz/stevenrpg_nx/releases/download/0.1.0/stevenrpg_nx_0.1.0.zip",
           "size": 4147630,
-          "downloads": 60,
+          "downloads": 61,
           "type": ".zip"
         }
       ]
@@ -1279,14 +1279,14 @@
           "filename": "teenyfigure_nx.nro",
           "download_url": "https://github.com/iqbalriz/teenyfigure_nx/releases/download/0.1.0/teenyfigure_nx.nro",
           "size": 5613354,
-          "downloads": 56,
+          "downloads": 58,
           "type": ".nro"
         },
         {
           "filename": "teenyfigure_nx_0.1.0.zip",
           "download_url": "https://github.com/iqbalriz/teenyfigure_nx/releases/download/0.1.0/teenyfigure_nx_0.1.0.zip",
           "size": 4133421,
-          "downloads": 53,
+          "downloads": 54,
           "type": ".zip"
         }
       ]
@@ -1311,14 +1311,14 @@
           "filename": "teenytitans_nx.nro",
           "download_url": "https://github.com/iqbalriz/teenytitans_nx/releases/download/0.1.0/teenytitans_nx.nro",
           "size": 5609263,
-          "downloads": 45,
+          "downloads": 47,
           "type": ".nro"
         },
         {
           "filename": "teenytitans_nx_0.1.0.zip",
           "download_url": "https://github.com/iqbalriz/teenytitans_nx/releases/download/0.1.0/teenytitans_nx_0.1.0.zip",
           "size": 4130363,
-          "downloads": 55,
+          "downloads": 57,
           "type": ".zip"
         }
       ]
@@ -1368,14 +1368,14 @@
           "filename": "hawx_nx.nro",
           "download_url": "https://github.com/iqbalriz/hawx_nx/releases/download/0.1.0/hawx_nx.nro",
           "size": 5062296,
-          "downloads": 5,
+          "downloads": 6,
           "type": ".nro"
         },
         {
           "filename": "hawx_nx_0.1.0.zip",
           "download_url": "https://github.com/iqbalriz/hawx_nx/releases/download/0.1.0/hawx_nx_0.1.0.zip",
           "size": 3730844,
-          "downloads": 7,
+          "downloads": 8,
           "type": ".zip"
         }
       ]
@@ -1513,21 +1513,8 @@
       "project_url": "https://github.com/aks796/abstarwars_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "v1.0.0",
-        "url": "https://github.com/aks796/abstarwars_nx/releases/tag/1.0.0",
-        "published_at": "2026-12-07T10:41:59Z"
-      },
-      "release_assets": [
-        {
-          "filename": "abstarwars_nx.zip",
-          "download_url": "https://github.com/aks796/abstarwars_nx/releases/download/1.0.0/abstarwars_nx.zip",
-          "size": 3100478,
-          "downloads": 34,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Gangstar: West Coast Hustle",
@@ -1538,28 +1525,8 @@
       "project_url": "https://github.com/iqbalriz/gangstarwch_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.1.0",
-        "name": "0.1.0",
-        "url": "https://github.com/iqbalriz/gangstarwch_nx/releases/tag/0.1.0",
-        "published_at": "2026-12-08T13:59:08Z"
-      },
-      "release_assets": [
-        {
-          "filename": "gangstarwch_nx.nro",
-          "download_url": "https://github.com/iqbalriz/gangstarwch_nx/releases/download/0.1.0/gangstarwch_nx.nro",
-          "size": 5057388,
-          "downloads": 9,
-          "type": ".nro"
-        },
-        {
-          "filename": "gangstarwch_nx_0.1.0.zip",
-          "download_url": "https://github.com/iqbalriz/gangstarwch_nx/releases/download/0.1.0/gangstarwch_nx_0.1.0.zip",
-          "size": 3726561,
-          "downloads": 13,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Mount & Blade: Warband",
@@ -1570,21 +1537,8 @@
       "project_url": "https://github.com/Kaays/warband_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.0.3",
-        "name": "warband_nx v1.0.3",
-        "url": "https://github.com/Kaays/warband_nx/releases/tag/v1.0.3",
-        "published_at": "2026-12-16T18:28:57Z"
-      },
-      "release_assets": [
-        {
-          "filename": "warband_nx.nro",
-          "download_url": "https://github.com/Kaays/warband_nx/releases/download/v1.0.3/warband_nx.nro",
-          "size": 7302608,
-          "downloads": 22,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Rainbow Six: Shadow Vanguard",
@@ -1595,28 +1549,8 @@
       "project_url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.0.1",
-        "name": "Rainbow Six: Shadow Vanguard — Nintendo Switch 1.0.1",
-        "url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx/releases/tag/v1.0.1",
-        "published_at": "2026-12-08T06:13:10Z"
-      },
-      "release_assets": [
-        {
-          "filename": "rainbowsix_shadow_vanguard_nx_sd_v1.0.1.zip",
-          "download_url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx/releases/download/v1.0.1/rainbowsix_shadow_vanguard_nx_sd_v1.0.1.zip",
-          "size": 6039446,
-          "downloads": 4,
-          "type": ".zip"
-        },
-        {
-          "filename": "rainbowsix_shadow_vanguard_nx_sd_v1.0.1_dkgl.zip",
-          "download_url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx/releases/download/v1.0.1/rainbowsix_shadow_vanguard_nx_sd_v1.0.1_dkgl.zip",
-          "size": 4498109,
-          "downloads": 3,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Salamander HD",
