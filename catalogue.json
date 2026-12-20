@@ -123,7 +123,7 @@
           "filename": "abforever_nx.zip",
           "download_url": "https://github.com/aks796/abforever_nx/releases/download/1.0.0/abforever_nx.zip",
           "size": 3075354,
-          "downloads": 161,
+          "downloads": 162,
           "type": ".zip"
         }
       ]
@@ -280,7 +280,7 @@
           "filename": "assassinscreed_nx_0.1.1.zip",
           "download_url": "https://github.com/iqbalriz/assassinscreed_nx/releases/download/0.1.1/assassinscreed_nx_0.1.1.zip",
           "size": 3696837,
-          "downloads": 67,
+          "downloads": 68,
           "type": ".zip"
         }
       ]
@@ -526,7 +526,7 @@
           "filename": "ducktales_nx.nro",
           "download_url": "https://github.com/Thorhax/Ducktales-NX/releases/download/v1.3.0/ducktales_nx.nro",
           "size": 4061583,
-          "downloads": 309,
+          "downloads": 310,
           "type": ".nro"
         }
       ]
@@ -736,7 +736,7 @@
           "filename": "JSR_NX.zip",
           "download_url": "https://github.com/lemasterxar5/jet-set-radio-nx/releases/download/1.2.0/JSR_NX.zip",
           "size": 2802488,
-          "downloads": 316,
+          "downloads": 317,
           "type": ".zip"
         }
       ]
@@ -811,7 +811,7 @@
           "filename": "mc3_nx.nro",
           "download_url": "https://github.com/Kaays/mc3_nx/releases/download/v1.0.1/mc3_nx.nro",
           "size": 5435339,
-          "downloads": 205,
+          "downloads": 208,
           "type": ".nro"
         }
       ]
@@ -918,7 +918,7 @@
           "filename": "nova3.nro",
           "download_url": "https://github.com/markaurel13/nova3-nx/releases/download/1.0.1/nova3.nro",
           "size": 4138677,
-          "downloads": 245,
+          "downloads": 246,
           "type": ".nro"
         }
       ]
@@ -943,21 +943,21 @@
           "filename": "NFSMostWanted2012-0.4.0-symbols.elf",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0-symbols.elf",
           "size": 15306344,
-          "downloads": 131,
+          "downloads": 138,
           "type": ".elf"
         },
         {
           "filename": "NFSMostWanted2012-0.4.0.nro",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.nro",
           "size": 12000173,
-          "downloads": 70,
+          "downloads": 73,
           "type": ".nro"
         },
         {
           "filename": "NFSMostWanted2012-0.4.0.zip",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.zip",
           "size": 5107662,
-          "downloads": 203,
+          "downloads": 209,
           "type": ".zip"
         }
       ]
@@ -1007,7 +1007,7 @@
           "filename": "pvz_touch_nx.zip",
           "download_url": "https://github.com/aks796/pvz_touch_nx/releases/download/1.0.2/pvz_touch_nx.zip",
           "size": 26592287,
-          "downloads": 208,
+          "downloads": 209,
           "type": ".zip"
         }
       ]
@@ -1185,7 +1185,7 @@
           "filename": "sonic_allstars_nx.zip",
           "download_url": "https://github.com/aks796/sonic_allstars_nx/releases/download/1.0.3/sonic_allstars_nx.zip",
           "size": 4387276,
-          "downloads": 189,
+          "downloads": 190,
           "type": ".zip"
         }
       ]
@@ -1222,7 +1222,7 @@
           "filename": "spacehulk_nx-v0.1.5.zip",
           "download_url": "https://github.com/liartes/spacehulk-nx/releases/download/0.1.5/spacehulk_nx-v0.1.5.zip",
           "size": 5953862,
-          "downloads": 75,
+          "downloads": 76,
           "type": ".zip"
         }
       ]
@@ -1467,7 +1467,7 @@
           "filename": "abseasons_nx.zip",
           "download_url": "https://github.com/aks796/abseasons_nx/releases/download/1.0.0/abseasons_nx.zip",
           "size": 3124958,
-          "downloads": 28,
+          "downloads": 29,
           "type": ".zip"
         }
       ]
@@ -1581,7 +1581,7 @@
           "filename": "warband_nx.nro",
           "download_url": "https://github.com/Kaays/warband_nx/releases/download/v1.0.3/warband_nx.nro",
           "size": 7302608,
-          "downloads": 26,
+          "downloads": 28,
           "type": ".nro"
         }
       ]
@@ -4927,56 +4927,8 @@
       "project_url": "https://github.com/infriker/fear-nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v0.2.1",
-        "name": "F.E.A.R. NX v0.2.1 — Vulkan shadow and depth optimizations",
-        "url": "https://github.com/infriker/fear-nx/releases/tag/v0.2.1",
-        "published_at": "2026-11-06T19:19:42Z"
-      },
-      "release_assets": [
-        {
-          "filename": "BUILD-INFO.json",
-          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/BUILD-INFO.json",
-          "size": 1680,
-          "downloads": 26,
-          "type": ".json"
-        },
-        {
-          "filename": "fear-nx-update.zip",
-          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/fear-nx-update.zip",
-          "size": 34543729,
-          "downloads": 123,
-          "type": ".zip"
-        },
-        {
-          "filename": "fear-nx.toml",
-          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/fear-nx.toml",
-          "size": 2804,
-          "downloads": 41,
-          "type": ".toml"
-        },
-        {
-          "filename": "fear_nx.nro",
-          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/fear_nx.nro",
-          "size": 91533426,
-          "downloads": 106,
-          "type": ".nro"
-        },
-        {
-          "filename": "LICENSES.txt",
-          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/LICENSES.txt",
-          "size": 187581,
-          "downloads": 21,
-          "type": ".txt"
-        },
-        {
-          "filename": "SHA256SUMS.txt",
-          "download_url": "https://github.com/infriker/fear-nx/releases/download/v0.2.1/SHA256SUMS.txt",
-          "size": 403,
-          "downloads": 25,
-          "type": ".txt"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "FarCry 4",
@@ -4999,21 +4951,8 @@
       "project_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy-nx",
       "discussion_url": "https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.0.1",
-        "name": "1.0.1",
-        "url": "https://github.com/ChanseyIsTheBest/feedingfrenzy-nx/releases/tag/v1.0.1",
-        "published_at": "2026-11-25T04:49:31Z"
-      },
-      "release_assets": [
-        {
-          "filename": "feedingfrenzy.nro",
-          "download_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy-nx/releases/download/v1.0.1/feedingfrenzy.nro",
-          "size": 23997268,
-          "downloads": 39,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Feeding Frenzy 2: Shipwreck Showdown",
@@ -5024,21 +4963,8 @@
       "project_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx",
       "discussion_url": "https://gbatemp.net/threads/feeding-frenzy-1-2-xbox-360-ver-switch-port.685866/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.0.1",
-        "name": "1.0.1",
-        "url": "https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx/releases/tag/v1.0.1",
-        "published_at": "2026-11-25T04:51:24Z"
-      },
-      "release_assets": [
-        {
-          "filename": "feedingfrenzy2.nro",
-          "download_url": "https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx/releases/download/v1.0.1/feedingfrenzy2.nro",
-          "size": 30627215,
-          "downloads": 41,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Final Fantasy XIII",
@@ -5049,21 +4975,8 @@
       "project_url": "https://github.com/recomp-nx/fnxf_xiii",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.2",
-        "name": "FNXF XIII 1.0.2",
-        "url": "https://github.com/recomp-nx/fnxf_xiii/releases/tag/1.0.2",
-        "published_at": "2026-12-19T19:19:56Z"
-      },
-      "release_assets": [
-        {
-          "filename": "fnxf_xiii.zip",
-          "download_url": "https://github.com/recomp-nx/fnxf_xiii/releases/download/1.0.2/fnxf_xiii.zip",
-          "size": 34863289,
-          "downloads": 8,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Final Fantasy XIII-2 (BlackDes1)",
@@ -5074,21 +4987,8 @@
       "project_url": "https://github.com/BlackDes1/FFXIII-2-NX",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "FinalFanatsyXIII2",
-        "name": "Update 1.1.1",
-        "url": "https://github.com/BlackDes1/FFXIII-2-NX/releases/tag/FinalFanatsyXIII2",
-        "published_at": "2026-11-20T03:29:45Z"
-      },
-      "release_assets": [
-        {
-          "filename": "FFXIII-2-NX-main.zip",
-          "download_url": "https://github.com/BlackDes1/FFXIII-2-NX/releases/download/FinalFanatsyXIII2/FFXIII-2-NX-main.zip",
-          "size": 125368243,
-          "downloads": 257,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Final Fantasy XIII-2 (recomp-nx)",
@@ -5099,21 +4999,8 @@
       "project_url": "https://github.com/recomp-nx/fnxf_xiii-2",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.2",
-        "name": "FNXF XIII-2 1.0.2",
-        "url": "https://github.com/recomp-nx/fnxf_xiii-2/releases/tag/1.0.2",
-        "published_at": "2026-12-19T16:15:22Z"
-      },
-      "release_assets": [
-        {
-          "filename": "fnxf_xiii-2.zip",
-          "download_url": "https://github.com/recomp-nx/fnxf_xiii-2/releases/download/1.0.2/fnxf_xiii-2.zip",
-          "size": 47835460,
-          "downloads": 10,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Gears of War",
@@ -5124,21 +5011,8 @@
       "project_url": "https://github.com/StevensND/Gears-NX",
       "discussion_url": "https://gbatemp.net/threads/release-gears-nx-gears-of-war-1-xbox-360-recomp-to-nintendo-switch.687065/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.1",
-        "name": "Gears-NX 1.0.1",
-        "url": "https://github.com/StevensND/Gears-NX/releases/tag/1.0.1",
-        "published_at": "2026-12-02T06:44:29Z"
-      },
-      "release_assets": [
-        {
-          "filename": "gears-nx.nro",
-          "download_url": "https://github.com/StevensND/Gears-NX/releases/download/1.0.1/gears-nx.nro",
-          "size": 72130043,
-          "downloads": 251,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Gears of War 2",
@@ -5149,12 +5023,7 @@
       "project_url": "https://github.com/VasilkovND/gears2-nx",
       "discussion_url": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/post-10934260",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.1.0",
-        "name": "gears2-nx 1.1.0",
-        "url": "https://github.com/VasilkovND/gears2-nx/releases/tag/v1.1.0",
-        "published_at": "2026-11-07T11:51:41Z"
-      },
+      "latest_release": null,
       "release_assets": []
     },
     {
@@ -5166,49 +5035,8 @@
       "project_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public",
       "discussion_url": "https://gbatemp.net/threads/guardian-heroes-xbla-xbox-360-for-switch-static-recompilation-port.685995/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v0.118.8c36d23",
-        "name": "Guardian Heroes recompilation 0.118.8c36d23",
-        "url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/tag/v0.118.8c36d23",
-        "published_at": "2026-11-26T15:52:22Z"
-      },
-      "release_assets": [
-        {
-          "filename": "gh-0.118.8c36d23-linux-x86_64.tar.gz",
-          "download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/gh-0.118.8c36d23-linux-x86_64.tar.gz",
-          "size": 14747700,
-          "downloads": 70,
-          "type": ".gz"
-        },
-        {
-          "filename": "gh-0.118.8c36d23-switch.zip",
-          "download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/gh-0.118.8c36d23-switch.zip",
-          "size": 41264120,
-          "downloads": 69,
-          "type": ".zip"
-        },
-        {
-          "filename": "gh-0.118.8c36d23-windows-x86_64.zip",
-          "download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/gh-0.118.8c36d23-windows-x86_64.zip",
-          "size": 14556072,
-          "downloads": 408,
-          "type": ".zip"
-        },
-        {
-          "filename": "SHA1SUMS",
-          "download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/SHA1SUMS",
-          "size": 227,
-          "downloads": 13,
-          "type": ""
-        },
-        {
-          "filename": "SHA256SUMS",
-          "download_url": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.118.8c36d23/SHA256SUMS",
-          "size": 299,
-          "downloads": 16,
-          "type": ""
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Guitar Hero III: Legends of Rock",
