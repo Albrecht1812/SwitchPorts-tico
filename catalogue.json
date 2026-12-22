@@ -148,7 +148,7 @@
           "filename": "abstarwars2_nx.nro",
           "download_url": "https://github.com/markaurel13/abstarwars2_nx/releases/download/1.0.2/abstarwars2_nx.nro",
           "size": 4208681,
-          "downloads": 225,
+          "downloads": 226,
           "type": ".nro"
         }
       ]
@@ -943,21 +943,21 @@
           "filename": "NFSMostWanted2012-0.4.0-symbols.elf",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0-symbols.elf",
           "size": 15306344,
-          "downloads": 183,
+          "downloads": 195,
           "type": ".elf"
         },
         {
           "filename": "NFSMostWanted2012-0.4.0.nro",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.nro",
           "size": 12000173,
-          "downloads": 96,
+          "downloads": 101,
           "type": ".nro"
         },
         {
           "filename": "NFSMostWanted2012-0.4.0.zip",
           "download_url": "https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/download/v0.4.0/NFSMostWanted2012-0.4.0.zip",
           "size": 5107662,
-          "downloads": 279,
+          "downloads": 292,
           "type": ".zip"
         }
       ]
@@ -1222,7 +1222,7 @@
           "filename": "spacehulk_nx-v0.1.5.zip",
           "download_url": "https://github.com/liartes/spacehulk-nx/releases/download/0.1.5/spacehulk_nx-v0.1.5.zip",
           "size": 5953862,
-          "downloads": 80,
+          "downloads": 81,
           "type": ".zip"
         }
       ]
@@ -1279,7 +1279,7 @@
           "filename": "teenyfigure_nx.nro",
           "download_url": "https://github.com/iqbalriz/teenyfigure_nx/releases/download/0.1.0/teenyfigure_nx.nro",
           "size": 5613354,
-          "downloads": 61,
+          "downloads": 62,
           "type": ".nro"
         },
         {
@@ -1311,7 +1311,7 @@
           "filename": "teenytitans_nx.nro",
           "download_url": "https://github.com/iqbalriz/teenytitans_nx/releases/download/0.1.0/teenytitans_nx.nro",
           "size": 5609263,
-          "downloads": 50,
+          "downloads": 51,
           "type": ".nro"
         },
         {
@@ -1357,28 +1357,8 @@
       "project_url": "https://github.com/iqbalriz/hawx_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.1.0",
-        "name": "0.1.0",
-        "url": "https://github.com/iqbalriz/hawx_nx/releases/tag/0.1.0",
-        "published_at": "2026-11-30T17:21:10Z"
-      },
-      "release_assets": [
-        {
-          "filename": "hawx_nx.nro",
-          "download_url": "https://github.com/iqbalriz/hawx_nx/releases/download/0.1.0/hawx_nx.nro",
-          "size": 5062296,
-          "downloads": 7,
-          "type": ".nro"
-        },
-        {
-          "filename": "hawx_nx_0.1.0.zip",
-          "download_url": "https://github.com/iqbalriz/hawx_nx/releases/download/0.1.0/hawx_nx_0.1.0.zip",
-          "size": 3730844,
-          "downloads": 8,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "Ultimate Spider-man: Total Mayhem",
@@ -1389,21 +1369,8 @@
       "project_url": "https://github.com/boraeskicioglu/spiderman_total_mayhem_nx",
       "discussion_url": "https://gbatemp.net/threads/ultimate-spider-man-total-mayhem-switch-port.685255/",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.0.0",
-        "name": "1.0.0",
-        "url": "https://github.com/boraeskicioglu/spiderman_total_mayhem_nx/releases/tag/v1.0.0",
-        "published_at": "2026-10-04T16:33:39Z"
-      },
-      "release_assets": [
-        {
-          "filename": "spiderman_total_mayhem_nx.nro",
-          "download_url": "https://github.com/boraeskicioglu/spiderman_total_mayhem_nx/releases/download/v1.0.0/spiderman_total_mayhem_nx.nro",
-          "size": 4042994,
-          "downloads": 224,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Angry Birds Go!",
@@ -1414,12 +1381,7 @@
       "project_url": "https://github.com/WarriorCrystal/ABGoNX",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.0.0",
-        "name": "ABGo!NX 1.0.0",
-        "url": "https://github.com/WarriorCrystal/ABGoNX/releases/tag/v1.0.0",
-        "published_at": "2026-12-15T18:03:36Z"
-      },
+      "latest_release": null,
       "release_assets": []
     },
     {
@@ -1431,21 +1393,8 @@
       "project_url": "https://github.com/aks796/abrio_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "v1.0.0",
-        "url": "https://github.com/aks796/abrio_nx/releases/tag/1.0.0",
-        "published_at": "2026-12-07T10:42:05Z"
-      },
-      "release_assets": [
-        {
-          "filename": "abrio_nx.zip",
-          "download_url": "https://github.com/aks796/abrio_nx/releases/download/1.0.0/abrio_nx.zip",
-          "size": 3078414,
-          "downloads": 42,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Angry Birds Seasons",
@@ -1456,21 +1405,8 @@
       "project_url": "https://github.com/aks796/abseasons_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "v1.0.0",
-        "url": "https://github.com/aks796/abseasons_nx/releases/tag/1.0.0",
-        "published_at": "2026-12-07T10:42:11Z"
-      },
-      "release_assets": [
-        {
-          "filename": "abseasons_nx.zip",
-          "download_url": "https://github.com/aks796/abseasons_nx/releases/download/1.0.0/abseasons_nx.zip",
-          "size": 3124958,
-          "downloads": 31,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Angry Birds Space HD",
@@ -1481,28 +1417,8 @@
       "project_url": "https://github.com/aks796/abspace_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.1.0",
-        "name": "1.1.0",
-        "url": "https://github.com/aks796/abspace_nx/releases/tag/1.1.0",
-        "published_at": "2026-12-10T02:58:46Z"
-      },
-      "release_assets": [
-        {
-          "filename": "abspace_nx.zip",
-          "download_url": "https://github.com/aks796/abspace_nx/releases/download/1.1.0/abspace_nx.zip",
-          "size": 4497923,
-          "downloads": 40,
-          "type": ".zip"
-        },
-        {
-          "filename": "abspace_nx_nro.zip",
-          "download_url": "https://github.com/aks796/abspace_nx/releases/download/1.1.0/abspace_nx_nro.zip",
-          "size": 4043015,
-          "downloads": 17,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Angry Birds: Star Wars",
@@ -1513,21 +1429,8 @@
       "project_url": "https://github.com/aks796/abstarwars_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "1.0.0",
-        "name": "v1.0.0",
-        "url": "https://github.com/aks796/abstarwars_nx/releases/tag/1.0.0",
-        "published_at": "2026-12-07T10:41:59Z"
-      },
-      "release_assets": [
-        {
-          "filename": "abstarwars_nx.zip",
-          "download_url": "https://github.com/aks796/abstarwars_nx/releases/download/1.0.0/abstarwars_nx.zip",
-          "size": 3100478,
-          "downloads": 36,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Gangstar: West Coast Hustle",
@@ -1538,28 +1441,8 @@
       "project_url": "https://github.com/iqbalriz/gangstarwch_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "0.1.0",
-        "name": "0.1.0",
-        "url": "https://github.com/iqbalriz/gangstarwch_nx/releases/tag/0.1.0",
-        "published_at": "2026-12-08T13:59:08Z"
-      },
-      "release_assets": [
-        {
-          "filename": "gangstarwch_nx.nro",
-          "download_url": "https://github.com/iqbalriz/gangstarwch_nx/releases/download/0.1.0/gangstarwch_nx.nro",
-          "size": 5057388,
-          "downloads": 13,
-          "type": ".nro"
-        },
-        {
-          "filename": "gangstarwch_nx_0.1.0.zip",
-          "download_url": "https://github.com/iqbalriz/gangstarwch_nx/releases/download/0.1.0/gangstarwch_nx_0.1.0.zip",
-          "size": 3726561,
-          "downloads": 15,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Mount & Blade: Warband",
@@ -1570,21 +1453,8 @@
       "project_url": "https://github.com/Kaays/warband_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.0.3",
-        "name": "warband_nx v1.0.3",
-        "url": "https://github.com/Kaays/warband_nx/releases/tag/v1.0.3",
-        "published_at": "2026-12-16T18:28:57Z"
-      },
-      "release_assets": [
-        {
-          "filename": "warband_nx.nro",
-          "download_url": "https://github.com/Kaays/warband_nx/releases/download/v1.0.3/warband_nx.nro",
-          "size": 7302608,
-          "downloads": 37,
-          "type": ".nro"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Rainbow Six: Shadow Vanguard",
@@ -1595,28 +1465,8 @@
       "project_url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx",
       "discussion_url": "",
       "source": "https://raw.githubusercontent.com/robzilla10001/SwitchPorts/main/README.md",
-      "latest_release": {
-        "version": "v1.0.1",
-        "name": "Rainbow Six: Shadow Vanguard — Nintendo Switch 1.0.1",
-        "url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx/releases/tag/v1.0.1",
-        "published_at": "2026-12-08T06:13:10Z"
-      },
-      "release_assets": [
-        {
-          "filename": "rainbowsix_shadow_vanguard_nx_sd_v1.0.1.zip",
-          "download_url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx/releases/download/v1.0.1/rainbowsix_shadow_vanguard_nx_sd_v1.0.1.zip",
-          "size": 6039446,
-          "downloads": 5,
-          "type": ".zip"
-        },
-        {
-          "filename": "rainbowsix_shadow_vanguard_nx_sd_v1.0.1_dkgl.zip",
-          "download_url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx/releases/download/v1.0.1/rainbowsix_shadow_vanguard_nx_sd_v1.0.1_dkgl.zip",
-          "size": 4498109,
-          "downloads": 3,
-          "type": ".zip"
-        }
-      ]
+      "latest_release": null,
+      "release_assets": []
     },
     {
       "name": "🟢 Salamander HD",
